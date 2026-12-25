@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: opens-with-scope-question
+expected_outcome: |
+  Starts the retrospective by agreeing the scope. Asks one question and does not score or conclude.
+context:
+  scaffold_script: place-files.sh

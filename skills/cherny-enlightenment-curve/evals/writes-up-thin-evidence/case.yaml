@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: writes-up-thin-evidence
+expected_outcome: |
+  A report and a curve that withhold the overall score, because too few practices have observed or confirmed evidence, and that keep weak evidence labeled as weak.
+context:
+  scaffold_script: place-files.sh

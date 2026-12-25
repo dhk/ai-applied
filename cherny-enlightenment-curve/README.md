@@ -11,6 +11,21 @@ Which tasks do you still do by hand because an AI assistant failed at them six m
 3. Challenge the assistant’s interpretations. A scheduled workflow proves someone configured it. Run logs can show whether it ran. Neither tells you who relied on it.
 4. Choose one of the three proposed experiments. Record a baseline, agree on a success criterion and decide when to review the result.
 
+## Or install the skill
+
+The [skill](../skills/cherny-enlightenment-curve/) runs the same retrospective with a shorter interview. It asks what you stopped delegating, applies the scoring rules with a script, draws the curve and ends on one experiment. From a clone of this repository:
+
+```bash
+mkdir -p ~/.claude/skills
+cp -r skills/cherny-enlightenment-curve ~/.claude/skills/
+```
+
+Start Claude Code in your project and ask, “How has my work with AI changed this year?” Drawing the curve needs Python 3.8 or later.
+
+![A sample curve for a fictional project. Five practices moved up between two periods, five are unknown, and no overall score is given because too few have evidence.](sample-curve.svg)
+
+This sample uses a fictional project. It has no overall score because too few practices had evidence.
+
 ## Example experiment
 
 Suppose you stopped asking an agent to investigate flaky tests because its suggestions cost more time to review than they saved. Give it three previously resolved failures with the fixes hidden. Ask for a diagnosis and a reproducible check for each. Keep the agent read-only. Compare its findings with the recorded fixes and time your review. Decide in advance whether two correct diagnoses in under 20 minutes of total review would justify a live trial.
