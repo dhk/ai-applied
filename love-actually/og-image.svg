@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#faf6ef"/>
+<path d="M0,430 C200,390 340,440 520,380 C700,320 900,300 1200,220 L1200,630 L0,630 Z" fill="#e0a02e"/>
+<path d="M0,470 C220,440 400,480 600,430 C800,380 980,360 1200,300 L1200,630 L0,630 Z" fill="#c94f6d"/>
+<path d="M0,520 C260,500 480,530 720,490 C920,455 1060,440 1200,400 L1200,630 L0,630 Z" fill="#353bb0"/>
+<text x="64" y="150" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="64" font-weight="700" fill="#211a12">Love Actually,</text>
+<text x="64" y="228" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="64" font-weight="700" fill="#211a12">explained with analytics</text>
+<text x="64" y="292" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="28" fill="#4a3f30">If you can measure a movie, you can measure an LLM.</text>
+<text x="64" y="580" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="24" fill="#faf6ef">www.dhk.io</text>
+</svg>

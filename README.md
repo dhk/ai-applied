@@ -12,6 +12,12 @@ Boris Cherny described twelve ways he uses Claude Code. How has your own way of 
 
 [Read the guide](cherny-enlightenment-curve/) · [Copy the prompt](cherny-enlightenment-curve/PROMPT.md) · [Install the skill](cherny-enlightenment-curve/README.md#or-install-the-skill)
 
+### [Love Actually, explained with analytics](love-actually/)
+
+What happens when a curiosity becomes a project? A relationship matrix grew a time dimension: 64 coded scenes, eight emotions drawn as a Minard-style river, an expanded matrix and a diff. If you can measure a movie, you can measure an LLM — define units, code consistently, version the dataset, diff the versions.
+
+[Play with it](https://love-actually.dhk.io) · [Read the method](love-actually/README.md)
+
 ## Record what you learned
 
 Keep a private note with four answers. What did you expect? What did you try? What evidence changed your mind? What will you do differently next time?
