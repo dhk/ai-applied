@@ -1,6 +1,8 @@
 # Review: does the prompt do what it sets out to do?
 
-Reviewed 25 December 2026, against [`PROMPT.md`](PROMPT.md) as launched.
+Reviewed 25 December 2026, against the [prompt as launched](https://github.com/dhk/ai-applied/blob/343c9f1/cherny-enlightenment-curve/PROMPT.md).
+
+**Update, 25 December 2026:** the [current prompt](PROMPT.md) applies the recommendations below. The exception is the scoring script, which comes with the [skill](../skills/cherny-enlightenment-curve/). The findings below describe the original version. In a rerun of the three situations, once each, the updated prompt fixed all the misses listed under “What happened when we ran it”.
 
 **Verdict:** the prompt is strong at stopping an assistant from overclaiming. It is weaker at the thing the [guide](README.md) promises, which is finding work you gave up delegating and choosing one task to try again. It never asks about that directly. Add the question, limit the interview and end on one experiment before promoting it widely.
 
