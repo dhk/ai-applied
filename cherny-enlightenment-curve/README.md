@@ -9,7 +9,7 @@ Which tasks do you still do by hand because an AI assistant failed at them six m
 ![An illustrative chart. What AI can do rises in steps while what you ask of it stays flat after a failed task. Cherny's practices expose the gap, retrying closes some of it, and the curve is your own dated path.](why-the-name.svg)
 
 - **Cherny:** his twelve practices show what someone else now asks of AI, which makes your own habits easier to see.
-- **Enlightenment:** you retry something you had written off and find that the limit was an old belief. Cherny’s last tip makes a similar point: people keep using AI the way they did when they started.
+- **Enlightenment:** a small joke. It’s a grand word for retrying something you gave up on and finding that it works now. Cherny’s last tip makes a similar point: people keep using AI the way they did when they started.
 - **Curve:** the result is your own path over time, with flat stretches and setbacks.
 
 ## Run the retrospective
