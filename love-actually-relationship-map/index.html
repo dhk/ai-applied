@@ -9,7 +9,7 @@ const nodes=data.nodes,links=data.links,col=data.types;
 const svg=d3.select("svg"),W=innerWidth,H=innerHeight*.88,color=d3.scaleOrdinal(d3.schemeTableau10);
 d3.select("#lg").html(Object.entries(col).map(([k,v])=>`<span><i style="background:${v}"></i>${k}</span>`).join(""));
 const hullG=svg.append("g"),link=svg.append("g").selectAll("line").data(links).join("line").attr("stroke",d=>col[d.type]).attr("stroke-width",4);
-link.append("title").text(d=>d.source.id+" - "+d.target.id+": "+d.type);
+link.append("title").text(d=>d.source+" - "+d.target+": "+d.type);
 const node=svg.append("g").selectAll("g").data(nodes).join("g").call(d3.drag().on("start",(e,d)=>{if(!e.active)sim.alphaTarget(.3).restart();d.fx=d.x;d.fy=d.y}).on("drag",(e,d)=>{d.fx=e.x;d.fy=e.y}).on("end",(e,d)=>{if(!e.active)sim.alphaTarget(0);d.fx=d.fy=null}));
 node.append("circle").attr("r",d=>d.id.length*3.6+8).attr("fill","#fff").attr("stroke","#333").attr("stroke-width",2);
 node.append("text").attr("text-anchor","middle").attr("dy",4).text(d=>d.id);
