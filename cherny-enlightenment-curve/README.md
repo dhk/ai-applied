@@ -17,11 +17,11 @@ Which tasks do you still do by hand because an AI assistant failed at them six m
 1. Pick a project you know well and two periods with comparable work. An earlier release and a recent one make a useful pair.
 2. Open the [prompt](PROMPT.md), copy its contents into an assistant with read-only access to the selected evidence, and answer its opening question. Use only material you have permission to share. Exclude secrets and private conversations.
 3. Challenge the assistant’s interpretations. A scheduled workflow proves someone configured it. Run logs can show whether it ran. Neither tells you who relied on it.
-4. Choose one of the three proposed experiments. Record a baseline, agree on a success criterion and decide when to review the result.
+4. Choose one of the proposed experiments. Record a baseline, agree on a success criterion and decide when to review the result.
 
 ## Or install the skill
 
-The [skill](../skills/cherny-enlightenment-curve/) runs the same retrospective with a shorter interview. It asks what you stopped delegating, applies the scoring rules with a script, draws the curve and ends on one experiment. From a clone of this repository:
+The [skill](../skills/cherny-enlightenment-curve/) runs the same retrospective without copying and pasting. It adds a script that applies the scoring rules and draws the curve the same way each time, and a guide to finding evidence in Git, GitHub and Claude Code. From a clone of this repository:
 
 ```bash
 mkdir -p ~/.claude/skills
