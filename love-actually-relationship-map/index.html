@@ -1,0 +1,29 @@
+<!doctype html><meta charset=utf-8><title>Love Actually clusters</title>
+<style>body{font-family:system-ui;margin:0}#bar{padding:10px}svg{width:100vw;height:88vh;background:#fafafa}.lg span{display:inline-block;margin-right:12px;font-size:12px}.lg i{display:inline-block;width:18px;height:4px;margin-right:4px;vertical-align:middle}text{pointer-events:none;font-size:11px}</style>
+<div id=bar><b>Love Actually</b> &nbsp; Group by: <select id=mode><option value=setting>Where they met / bond</option><option value=cluster>Connected storyline cluster</option><option value=none>No grouping</option></select><div class=lg id=lg></div></div><svg></svg>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script>
+fetch("relationships.json").then(r=>r.json()).then(go).catch(()=>document.body.insertAdjacentHTML("beforeend","<p style='padding:10px'>Serve this folder over HTTP (python -m http.server) so relationships.json can load.</p>"));
+function go(data){
+const nodes=data.nodes,links=data.links,col=data.types;
+const svg=d3.select("svg"),W=innerWidth,H=innerHeight*.88,color=d3.scaleOrdinal(d3.schemeTableau10);
+d3.select("#lg").html(Object.entries(col).map(([k,v])=>`<span><i style="background:${v}"></i>${k}</span>`).join(""));
+const hullG=svg.append("g"),link=svg.append("g").selectAll("line").data(links).join("line").attr("stroke",d=>col[d.type]).attr("stroke-width",4);
+link.append("title").text(d=>d.source.id+" - "+d.target.id+": "+d.type);
+const node=svg.append("g").selectAll("g").data(nodes).join("g").call(d3.drag().on("start",(e,d)=>{if(!e.active)sim.alphaTarget(.3).restart();d.fx=d.x;d.fy=d.y}).on("drag",(e,d)=>{d.fx=e.x;d.fy=e.y}).on("end",(e,d)=>{if(!e.active)sim.alphaTarget(0);d.fx=d.fy=null}));
+node.append("circle").attr("r",d=>d.id.length*3.6+8).attr("fill","#fff").attr("stroke","#333").attr("stroke-width",2);
+node.append("text").attr("text-anchor","middle").attr("dy",4).text(d=>d.id);
+const sim=d3.forceSimulation(nodes).force("link",d3.forceLink(links).id(d=>d.id).distance(60).strength(.15)).force("charge",d3.forceManyBody().strength(-250)).force("collide",d3.forceCollide(34)).on("tick",tick);
+let centers={};
+function setMode(){const m=mode.value;const keys=[...new Set(nodes.map(d=>d[m]))];centers={};
+ if(m!="none")keys.forEach((k,i)=>{const a=2*Math.PI*i/keys.length;centers[k]=[W/2+Math.cos(a)*W*.3,H/2+Math.sin(a)*H*.32]});
+ const s=m=="none"?.05:.25;
+ sim.force("x",d3.forceX(d=>m=="none"?W/2:centers[d[m]][0]).strength(s)).force("y",d3.forceY(d=>m=="none"?H/2:centers[d[m]][1]).strength(s)).alpha(1).restart();
+ node.select("circle").attr("stroke",d=>m=="none"?"#333":color(d[m])).attr("fill",d=>m=="none"?"#fff":d3.color(color(d[m])).copy({opacity:.25}));}
+function tick(){link.attr("x1",d=>d.source.x).attr("y1",d=>d.source.y).attr("x2",d=>d.target.x).attr("y2",d=>d.target.y);
+ node.attr("transform",d=>`translate(${d.x},${d.y})`);const m=mode.value;hullG.selectAll("*").remove();if(m=="none")return;
+ d3.group(nodes,d=>d[m]).forEach((v,k)=>{const pts=v.flatMap(d=>[[d.x-38,d.y-38],[d.x+38,d.y-38],[d.x-38,d.y+38],[d.x+38,d.y+38]]);const h=d3.polygonHull(pts);if(!h)return;
+ hullG.append("path").attr("d","M"+h.join("L")+"Z").attr("fill",color(k)).attr("fill-opacity",.12).attr("stroke",color(k)).attr("stroke-linejoin","round").attr("stroke-width",16).attr("stroke-opacity",.12);
+ hullG.append("text").attr("x",d3.mean(v,d=>d.x)).attr("y",d3.min(v,d=>d.y)-48).attr("text-anchor","middle").attr("font-weight","bold").attr("fill",color(k)).text(k);});}
+mode.onchange=setMode;setMode();}
+</script>
