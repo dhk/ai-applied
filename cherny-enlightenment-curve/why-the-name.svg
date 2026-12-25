@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 650" width="960" height="650" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 672" width="960" height="672" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
 <title id="t">Why it is called the Cherny Enlightenment Curve</title>
 <desc id="d">An illustrative chart. What AI can do rises in steps over time. What you ask it to do stays flat after an early failure, so a gap opens. Cherny's twelve practices make the gap visible. Enlightenment is a small joke: a grand word for retrying the task and finding that it works now, so what you ask for jumps. The curve is your own dated path, including a setback.</desc>
-<rect width="960" height="650" fill="#fff"/>
+<rect width="960" height="672" fill="#fff"/>
 <text x="40" y="44" font-size="24" font-weight="600" fill="#1f1f1d">Why “the Cherny Enlightenment Curve”?</text>
 <text x="40" y="69" font-size="15" fill="#5f5e59">AI keeps improving. What you ask of it often stays where your last failure left it.</text>
 <!-- gap between capability and habit -->
@@ -40,4 +40,5 @@
 <text x="632" y="534">Your own path, drawn from dated</text><text x="632" y="554">evidence. It has flat stretches,</text><text x="632" y="574">jumps and setbacks.</text>
 </g>
 <text x="40" y="622" font-size="13" fill="#5f5e59">Illustration only, not measured data. The name and the model are this project’s. Cherny did not propose or endorse them.</text>
+<text x="40" y="646" font-size="13" fill="#1f1f1d">github.com/dhk/ai-applied  ·  email@dhk.io</text>
 </svg>
