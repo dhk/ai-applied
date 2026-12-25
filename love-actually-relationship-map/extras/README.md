@@ -1,6 +1,6 @@
 # Extras: what the deleted scenes add
 
-The theatrical cut of *Love Actually* gives 25 relationships among 24 characters. Deleted scenes, DVD/Blu-ray extras and a fan-made extended edition add or deepen others. This folder records those changes as data, with the origin of each one and a schema.
+The theatrical cut of *Love Actually* gives 26 relationships among 24 characters. Deleted scenes, DVD/Blu-ray extras and a fan-made extended edition add or deepen others. This folder records those changes as data, with the origin of each one and a schema.
 
 ## Files
 
@@ -13,8 +13,10 @@ The theatrical cut of *Love Actually* gives 25 relationships among 24 characters
 | Status | Count |
 |---|---|
 | Unchanged (theatrical) | 19 |
-| Enhanced by extras | 6 |
-| New in extras | 5 |
+| Enhanced by extras | 7 |
+| New in extras | 4 |
+
+The original map recorded 24 pairs. Six pairs are new to the map. Two of those, Karen and her son Bernard and Sarah and her brother Michael, already exist in the film. Only four are new to the story. Excluding fan edits removes the Mia–Mark connection and leaves 29 ties. Keep existing relationships when their extra context is filtered out.
 
 ### New relationships
 
@@ -23,13 +25,13 @@ The theatrical cut of *Love Actually* gives 25 relationships among 24 characters
 | Headmistress and Geraldine | Romance | The film's only same-sex couple; Geraldine is terminally ill and dies before the concert | DVD deleted scene, press reports |
 | Karen and Headmistress | School | Karen is called in over Bernard's essay; at the concert she gives the condolence speech | DVD deleted scene, press reports |
 | Bernard and Headmistress | School | Bernard's rude Christmas wish starts the subplot | DVD deleted scene, press reports |
-| Karen and Bernard | Family | Extended opening where they discuss the nativity play | Fan edit |
 | Mia and Mark | Work | They handle artwork for the Christmas exhibition at the gallery | Fan edit |
 
 ### Enhanced relationships
 
 | Pair | What it adds | Origin |
 |---|---|---|
+| Karen and Bernard | Extended opening where they discuss the nativity play | Fan edit |
 | Sam and Joanna | The airport dash was meant to be a gymnastic stunt sequence | Deleted scene (press) |
 | Sarah and Michael | Hospital scene recalling their dad and the Christmas pudding | Deleted scene (press), fan edit |
 | Daniel and Sam | Longer bench and bedroom scenes; singing along to "Joanna" | Fan edit |
