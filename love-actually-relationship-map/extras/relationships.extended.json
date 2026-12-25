@@ -1,0 +1,112 @@
+{
+ "$schema": "./schema/relationships.schema.json",
+ "version": "1.0.0",
+ "film": {
+  "title": "Love Actually",
+  "year": 2003,
+  "director": "Richard Curtis"
+ },
+ "baseline": "Theatrical cut",
+ "types": {
+  "Romance / marriage": "#e0457b",
+  "Flirtation / affair": "#c0392b",
+  "Unrequited love": "#8e44ad",
+  "Family": "#2e86de",
+  "Friendship": "#27ae60",
+  "Work": "#f39c12",
+  "Acquaintance / school": "#7f8c8d"
+ },
+ "summary": {
+  "characters": 26,
+  "relationships": 30,
+  "theatrical": 19,
+  "enhanced": 6,
+  "new": 5
+ },
+ "cut_subplots": [
+  {
+   "name": "Headmistress subplot",
+   "cast": {
+    "Headmistress": "Anne Reid",
+    "Geraldine": "Frances de la Tour"
+   },
+   "why_cut": "It depended on the scene where Karen is called in over her son's essay; when that scene was removed the headmistress scenes lost their link to the rest of the film.",
+   "effect_if_kept": "Adds the film's only same-sex couple and a bereavement thread that pays off in Karen's condolence speech at the concert.",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ]
+  }
+ ],
+ "sources": [
+  {"id": "s1", "title": "Mirror (2021): Four Love Actually storylines that were cut", "url": "https://www.mirror.co.uk/tv/tv-news/four-love-actually-storylines-were-25770244.amp", "kind": "press_report", "published": "2021-12-23"},
+  {"id": "s2", "title": "Out (2023): Love Actually originally had a lesbian love story", "url": "https://www.out.com/film/love-actually-deleted-lesbian-scene", "kind": "press_report", "published": "2023-11-14"},
+  {"id": "s3", "title": "Woman & Home (2022): The deleted storyline fans all react to", "url": "https://www.womanandhome.com/life/the-love-actually-deleted-storyline-that-got-fans-all-saying-the-same-thing/", "kind": "press_report", "published": "2022-12-14"},
+  {"id": "s4", "title": "r/fanedits: Love Actually 20th Anniversary Extended Edition", "url": "https://www.reddit.com/r/fanedits/comments/18oyv39/love_actually_20th_anniversary_extended_edition/", "kind": "fan_edit"},
+  {"id": "s5", "title": "Why Now: An essay on farts and 7 other deleted scenes", "url": "https://whynow.co.uk/read/deleted-scenes-love-actually", "kind": "press_report", "published": "2022-12-22"},
+  {"id": "s6", "title": "Mirror (2026-12-24): deleted scene cut at last minute", "url": "https://www.mirror.co.uk/3am/celebrity-news/love-actually-deleted-scene-38011546", "kind": "press_report", "published": "2026-12-24"},
+  {"id": "s7", "title": "Wikipedia: Love Actually (theatrical plot)", "url": "https://en.wikipedia.org/wiki/Love_Actually", "kind": "reference", "published": "2003-11-17"},
+  {"id": "s8", "title": "Daily Record (2026-12-20): fans react to cut scene", "url": "https://www.dailyrecord.co.uk/news/uk-world-news/love-actually-fans-fury-after-37997308", "kind": "press_report", "published": "2026-12-20"}
+ ],
+ "nodes": [
+  {"id": "David", "setting": "10 Downing Street", "cluster": "Karen's web", "in_theatrical_cut": true},
+  {"id": "Natalie", "setting": "10 Downing Street", "cluster": "Karen's web", "in_theatrical_cut": true},
+  {"id": "Karen", "setting": "Karen's family & friends", "cluster": "Karen's web", "in_theatrical_cut": true},
+  {"id": "Bernard", "setting": "Karen's family & friends", "cluster": "Karen's web", "in_theatrical_cut": true},
+  {"id": "Harry", "setting": "Harry's design firm", "cluster": "Karen's web", "in_theatrical_cut": true},
+  {"id": "Mia", "setting": "Harry's design firm", "cluster": "Karen's web", "in_theatrical_cut": true},
+  {"id": "Daniel", "setting": "Karen's family & friends", "cluster": "Karen's web", "in_theatrical_cut": true},
+  {"id": "Sam", "setting": "School", "cluster": "Karen's web", "in_theatrical_cut": true},
+  {"id": "Joanna", "setting": "School", "cluster": "Karen's web", "in_theatrical_cut": true},
+  {"id": "Carol", "setting": "School", "cluster": "Karen's web", "in_theatrical_cut": true},
+  {"id": "Sarah", "setting": "Harry's design firm", "cluster": "Karen's web", "in_theatrical_cut": true},
+  {"id": "Karl", "setting": "Harry's design firm", "cluster": "Karen's web", "in_theatrical_cut": true},
+  {"id": "Michael", "setting": "Hospital", "cluster": "Karen's web", "in_theatrical_cut": true},
+  {"id": "Juliet", "setting": "The wedding", "cluster": "Wedding & France", "in_theatrical_cut": true},
+  {"id": "Peter", "setting": "The wedding", "cluster": "Wedding & France", "in_theatrical_cut": true},
+  {"id": "Mark", "setting": "The wedding", "cluster": "Wedding & France", "in_theatrical_cut": true},
+  {"id": "Jamie", "setting": "The wedding", "cluster": "Wedding & France", "in_theatrical_cut": true},
+  {"id": "Aurélia", "setting": "France cottage", "cluster": "Wedding & France", "in_theatrical_cut": true},
+  {"id": "John", "setting": "Film set", "cluster": "Colin / film set", "in_theatrical_cut": true},
+  {"id": "Judy", "setting": "Film set", "cluster": "Colin / film set", "in_theatrical_cut": true},
+  {"id": "Colin", "setting": "Wisconsin trip", "cluster": "Colin / film set", "in_theatrical_cut": true},
+  {"id": "Tony", "setting": "Film set", "cluster": "Colin / film set", "in_theatrical_cut": true},
+  {"id": "Billy", "setting": "Music business", "cluster": "Billy & Joe", "in_theatrical_cut": true},
+  {"id": "Joe", "setting": "Music business", "cluster": "Billy & Joe", "in_theatrical_cut": true},
+  {"id": "Headmistress", "setting": "School", "cluster": "Headmistress subplot (cut)", "in_theatrical_cut": false},
+  {"id": "Geraldine", "setting": "Headmistress's home", "cluster": "Headmistress subplot (cut)", "in_theatrical_cut": false}
+ ],
+ "edges": [
+  {"id": "e01", "source": "David", "target": "Natalie", "type": "Romance / marriage", "status": "theatrical"},
+  {"id": "e02", "source": "Karen", "target": "Harry", "type": "Romance / marriage", "status": "theatrical"},
+  {"id": "e03", "source": "Sam", "target": "Joanna", "type": "Romance / marriage", "status": "enhanced", "what_it_adds": "Airport dash was meant to be a gymnastic stunt sequence.", "evidence": [{"kind": "dvd_deleted_scene", "source_id": "s6"}], "confidence": "medium"},
+  {"id": "e04", "source": "Sarah", "target": "Karl", "type": "Romance / marriage", "status": "theatrical"},
+  {"id": "e05", "source": "Juliet", "target": "Peter", "type": "Romance / marriage", "status": "theatrical"},
+  {"id": "e06", "source": "Jamie", "target": "Aurélia", "type": "Romance / marriage", "status": "theatrical"},
+  {"id": "e07", "source": "John", "target": "Judy", "type": "Romance / marriage", "status": "enhanced", "what_it_adds": "Conversation about Christmas presents on set.", "evidence": [{"kind": "fan_edit", "source_id": "s4"}], "confidence": "medium"},
+  {"id": "e08", "source": "Daniel", "target": "Carol", "type": "Romance / marriage", "status": "theatrical"},
+  {"id": "e09", "source": "Harry", "target": "Mia", "type": "Flirtation / affair", "status": "enhanced", "what_it_adds": "Harry and Mia visit Mark's gallery together.", "evidence": [{"kind": "fan_edit", "source_id": "s4"}], "confidence": "medium"},
+  {"id": "e10", "source": "Mark", "target": "Juliet", "type": "Unrequited love", "status": "theatrical"},
+  {"id": "e11", "source": "Karen", "target": "David", "type": "Family", "status": "theatrical"},
+  {"id": "e12", "source": "Daniel", "target": "Sam", "type": "Family", "status": "enhanced", "what_it_adds": "Longer bench and bedroom scenes; singing along to 'Joanna'.", "evidence": [{"kind": "fan_edit", "source_id": "s4"}], "confidence": "medium"},
+  {"id": "e13", "source": "Harry", "target": "David", "type": "Family", "status": "theatrical"},
+  {"id": "e14", "source": "Karen", "target": "Daniel", "type": "Friendship", "status": "enhanced", "what_it_adds": "Karen recommends racy websites featuring Claudia Schiffer.", "evidence": [{"kind": "fan_edit", "source_id": "s4"}], "confidence": "medium"},
+  {"id": "e15", "source": "Mark", "target": "Peter", "type": "Friendship", "status": "theatrical"},
+  {"id": "e16", "source": "Colin", "target": "Tony", "type": "Friendship", "status": "theatrical"},
+  {"id": "e17", "source": "Billy", "target": "Joe", "type": "Friendship", "status": "theatrical"},
+  {"id": "e18", "source": "Jamie", "target": "Juliet", "type": "Friendship", "status": "theatrical"},
+  {"id": "e19", "source": "Jamie", "target": "Peter", "type": "Friendship", "status": "theatrical"},
+  {"id": "e20", "source": "Jamie", "target": "Mark", "type": "Friendship", "status": "theatrical"},
+  {"id": "e21", "source": "Harry", "target": "Sarah", "type": "Work", "status": "theatrical"},
+  {"id": "e22", "source": "Harry", "target": "Karl", "type": "Work", "status": "theatrical"},
+  {"id": "e23", "source": "Tony", "target": "John", "type": "Work", "status": "theatrical"},
+  {"id": "e24", "source": "Tony", "target": "Judy", "type": "Work", "status": "theatrical"},
+  {"id": "e25", "source": "Sarah", "target": "Michael", "type": "Family", "status": "enhanced", "what_it_adds": "Hospital scene: Sarah and Michael recall their dad and the Christmas pudding.", "evidence": [{"kind": "dvd_deleted_scene", "source_id": "s5"}, {"kind": "fan_edit", "source_id": "s4"}], "confidence": "medium"},
+  {"id": "e26", "source": "Karen", "target": "Bernard", "type": "Family", "status": "new", "what_it_adds": "Extended opening where Karen and Bernard discuss the nativity play.", "evidence": [{"kind": "fan_edit", "source_id": "s4"}], "confidence": "medium"},
+  {"id": "e27", "source": "Karen", "target": "Headmistress", "type": "Acquaintance / school", "status": "new", "what_it_adds": "Karen is called in over Bernard's essay; at the concert she gives the condolence speech.", "evidence": [{"kind": "dvd_deleted_scene", "source_id": "s3"}, {"kind": "dvd_deleted_scene", "source_id": "s8"}, {"kind": "dvd_deleted_scene", "source_id": "s1"}], "confidence": "high"},
+  {"id": "e28", "source": "Bernard", "target": "Headmistress", "type": "Acquaintance / school", "status": "new", "what_it_adds": "Bernard's rude Christmas wish is what starts the subplot.", "evidence": [{"kind": "dvd_deleted_scene", "source_id": "s3"}, {"kind": "dvd_deleted_scene", "source_id": "s1"}], "confidence": "high"},
+  {"id": "e29", "source": "Headmistress", "target": "Geraldine", "type": "Romance / marriage", "status": "new", "what_it_adds": "The film's only same-sex couple; Geraldine is terminally ill and dies before the concert.", "evidence": [{"kind": "dvd_deleted_scene", "source_id": "s1"}, {"kind": "dvd_deleted_scene", "source_id": "s2"}, {"kind": "dvd_deleted_scene", "source_id": "s3"}], "confidence": "high"},
+  {"id": "e30", "source": "Mia", "target": "Mark", "type": "Work", "status": "new", "what_it_adds": "Mia and Mark handle artwork for the Christmas exhibition at the gallery.", "evidence": [{"kind": "fan_edit", "source_id": "s4"}], "confidence": "medium"}
+ ]
+}
