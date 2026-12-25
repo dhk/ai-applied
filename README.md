@@ -15,3 +15,7 @@ Boris Cherny described twelve ways he uses Claude Code. How has your own way of 
 ## Record what you learned
 
 Keep a private note with four answers. What did you expect? What did you try? What evidence changed your mind? What will you do differently next time?
+
+## License
+
+[MIT](LICENSE)

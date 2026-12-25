@@ -1,5 +1,6 @@
 ---
 name: cherny-enlightenment-curve
+license: MIT
 description: Runs an evidence-based retrospective on how someone's work with AI coding agents has changed, comparing two periods of their own project history with the twelve practices Boris Cherny described for Claude Code. Interviews them one question at a time, finds tasks they stopped delegating because an older model failed, draws a dated maturity curve, and ends with one experiment to run. Use this skill whenever someone mentions the Cherny Enlightenment Curve or Cherny's practices in relation to their own work, or asks how their AI or Claude Code usage has evolved, how mature their agent workflow is, what they should be delegating by now, whether they are using AI the way they did a year ago, or how they compare with how Claude Code's creator works. Not for simply summarizing Cherny's posts, reviewing code, or setting up one specific Claude Code feature.
 ---
 
