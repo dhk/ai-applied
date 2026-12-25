@@ -1,0 +1,20 @@
+# The Cherny Enlightenment Curve
+
+Which tasks do you still do by hand because an AI assistant failed at them six months ago?
+
+[Boris Cherny’s account of how he uses Claude Code](https://www.threads.com/@boris_cherny/post/DhTZKwek_om) offers twelve starting points for investigating that question. The [prompt](PROMPT.md) summarizes his practices and adds an interview, a five-level delegation scale and a historical comparison. The scale is an experimental interpretation. Cherny did not propose it.
+
+## Run the retrospective
+
+1. Pick a project you know well and two periods with comparable work. An earlier release and a recent one make a useful pair.
+2. Open the [prompt](PROMPT.md), copy its contents into an assistant with read-only access to the selected evidence, and answer its opening question. Use only material you have permission to share. Exclude secrets and private conversations.
+3. Challenge the assistant’s interpretations. A scheduled workflow proves someone configured it. Run logs can show whether it ran. Neither tells you who relied on it.
+4. Choose one of the three proposed experiments. Record a baseline, agree on a success criterion and decide when to review the result.
+
+## Example experiment
+
+Suppose you stopped asking an agent to investigate flaky tests because its suggestions cost more time to review than they saved. Give it three previously resolved failures with the fixes hidden. Ask for a diagnosis and a reproducible check for each. Keep the agent read-only. Compare its findings with the recorded fixes and time your review. Decide in advance whether two correct diagnoses in under 20 minutes of total review would justify a live trial.
+
+## Interpret the result
+
+Treat the scores as conversation starters. A higher level describes broader delegation, which may or may not improve outcomes. Compare the same practices across both periods and leave gaps where evidence is missing. For practices such as explaining complex systems, a concrete example of a better decision may tell you more than a score.
