@@ -4,6 +4,14 @@ Which tasks do you still do by hand because an AI assistant failed at them six m
 
 [Boris Cherny’s account of how he uses Claude Code](https://www.threads.com/@boris_cherny/post/DhTZKwek_om) offers twelve starting points for investigating that question. The [prompt](PROMPT.md) summarizes his practices and adds an interview, a five-level delegation scale and a historical comparison. The scale is an experimental interpretation. Cherny did not propose it.
 
+## Why the name
+
+![An illustrative chart. What AI can do rises in steps while what you ask of it stays flat after a failed task. Cherny's practices expose the gap, retrying closes some of it, and the curve is your own dated path.](why-the-name.svg)
+
+- **Cherny:** his twelve practices show what someone else now asks of AI, which makes your own habits easier to see.
+- **Enlightenment:** you retry something you had written off and find that the limit was an old belief. Cherny’s last tip makes a similar point: people keep using AI the way they did when they started.
+- **Curve:** the result is your own path over time, with flat stretches and setbacks.
+
 ## Run the retrospective
 
 1. Pick a project you know well and two periods with comparable work. An earlier release and a recent one make a useful pair.

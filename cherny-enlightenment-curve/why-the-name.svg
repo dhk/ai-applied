@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 650" width="960" height="650" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Why it is called the Cherny Enlightenment Curve</title>
+<desc id="d">An illustrative chart. What AI can do rises in steps over time. What you ask it to do stays flat after an early failure, so a gap opens. Cherny's twelve practices make the gap visible. Enlightenment is the moment you retry the task and what you ask for jumps. The curve is your own dated path, including a setback.</desc>
+<rect width="960" height="650" fill="#fff"/>
+<text x="40" y="44" font-size="24" font-weight="600" fill="#1f1f1d">Why “the Cherny Enlightenment Curve”?</text>
+<text x="40" y="69" font-size="15" fill="#5f5e59">AI keeps improving. What you ask of it often stays where your last failure left it.</text>
+<!-- gap between capability and habit -->
+<path d="M230 330H390V270H550V210H600V400H230Z" fill="#f3efe3"/>
+<!-- axes -->
+<path d="M70 110V430H900" fill="none" stroke="#b9b7af" stroke-width="1.5"/>
+<text x="900" y="452" font-size="13" fill="#5f5e59" text-anchor="end">Time →</text>
+<text x="56" y="270" font-size="13" fill="#5f5e59" text-anchor="middle" transform="rotate(-90 56 270)">Size of the work →</text>
+<!-- capability -->
+<path d="M70 385H230V330H390V270H550V210H710V150H890" fill="none" stroke="#8a8880" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="700" y="138" font-size="14" fill="#1f1f1d">What AI can do</text>
+<!-- habit, then the jump, a setback, and a further rise -->
+<path d="M70 415C110 415 120 400 150 400H600C630 400 620 255 655 255H700C725 255 722 290 745 290H775C805 290 800 190 835 190H890" fill="none" stroke="#1c5cab" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="150" cy="400" r="6" fill="#fff" stroke="#1c5cab" stroke-width="3"/>
+<text x="150" y="422" font-size="13" fill="#1f1f1d" text-anchor="middle">A task fails</text>
+<text x="265" y="390" font-size="14" fill="#1f1f1d">What you ask it to do</text>
+<text x="415" y="335" font-size="14" fill="#1f1f1d">The gap you</text>
+<text x="415" y="353" font-size="14" fill="#1f1f1d">can’t see</text>
+<!-- numbered marks -->
+<g font-size="15" font-weight="600" fill="#fff" text-anchor="middle">
+<circle cx="575" cy="305" r="14" fill="#1c5cab"/><text x="575" y="310.5">1</text>
+<circle cx="655" cy="325" r="14" fill="#1c5cab"/><text x="655" y="330.5">2</text>
+<circle cx="850" cy="222" r="14" fill="#1c5cab"/><text x="850" y="227.5">3</text>
+</g>
+<text x="757" y="314" font-size="13" fill="#1f1f1d" text-anchor="middle">A setback</text>
+<!-- the three words -->
+<g font-size="15" font-weight="600" fill="#fff" text-anchor="middle">
+<circle cx="54" cy="497" r="14" fill="#1c5cab"/><text x="54" y="502.5">1</text>
+<circle cx="350" cy="497" r="14" fill="#1c5cab"/><text x="350" y="502.5">2</text>
+<circle cx="646" cy="497" r="14" fill="#1c5cab"/><text x="646" y="502.5">3</text>
+</g>
+<g font-size="18" font-weight="600" fill="#1f1f1d"><text x="78" y="503">Cherny</text><text x="374" y="503">Enlightenment</text><text x="670" y="503">Curve</text></g>
+<g font-size="14" fill="#1f1f1d">
+<text x="40" y="534">Boris Cherny’s twelve practices</text><text x="40" y="554">show what someone else now asks</text><text x="40" y="574">of AI. That exposes the gap.</text>
+<text x="336" y="534">You retry something you had written</text><text x="336" y="554">off, and find that the limit was</text><text x="336" y="574">an old belief.</text>
+<text x="632" y="534">Your own path, drawn from dated</text><text x="632" y="554">evidence. It has flat stretches,</text><text x="632" y="574">jumps and setbacks.</text>
+</g>
+<text x="40" y="622" font-size="13" fill="#5f5e59">Illustration only, not measured data. The name and the model are this project’s. Cherny did not propose or endorse them.</text>
+</svg>
