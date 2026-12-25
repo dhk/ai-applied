@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 893" width="920" height="893" role="img" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif"><title>The Cherny Enlightenment Curve</title><desc>Early 2026: no overall score (5 of 12 applicable practices have observed or confirmed evidence; 9 are needed). Late 2026: no overall score (7 of 12 applicable practices have observed or confirmed evidence; 9 are needed). No overall change is given: 5 practices are supported in both the first and last periods; 9 are needed.</desc><rect width="100%" height="100%" fill="#fff"/><text x="40.0" y="42.0" font-size="22" fill="#1f1f1d" text-anchor="start" font-weight="600" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">The Cherny Enlightenment Curve</text>
+<text x="40.0" y="64.0" font-size="14" fill="#5f5e59" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Sam, checkout service</text>
+<circle cx="46" cy="88" r="6" fill="#6da7ec"/>
+<text x="58.0" y="92.5" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Early 2026</text>
+<circle cx="165.0" cy="88" r="6" fill="#104281"/>
+<text x="177.0" y="92.5" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Late 2026</text>
+<circle cx="276.5" cy="88" r="5" fill="#fff" stroke="#5f5e59" stroke-width="2" stroke-dasharray="3 2"/>
+<text x="288.5" y="92.5" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Low confidence</text>
+<text x="40.0" y="132.0" font-size="15" fill="#1f1f1d" text-anchor="start" font-weight="600" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Overall, over time</text>
+<line x1="300.0" y1="290.0" x2="860.0" y2="290.0" stroke="#dedcd5" stroke-width="1" />
+<text x="288.0" y="294.0" font-size="12" fill="#5f5e59" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">1 Assistance</text>
+<line x1="300.0" y1="255.0" x2="860.0" y2="255.0" stroke="#dedcd5" stroke-width="1" />
+<text x="288.0" y="259.0" font-size="12" fill="#5f5e59" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">2 Directed</text>
+<line x1="300.0" y1="220.0" x2="860.0" y2="220.0" stroke="#dedcd5" stroke-width="1" />
+<text x="288.0" y="224.0" font-size="12" fill="#5f5e59" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">3 Outcome</text>
+<line x1="300.0" y1="185.0" x2="860.0" y2="185.0" stroke="#dedcd5" stroke-width="1" />
+<text x="288.0" y="189.0" font-size="12" fill="#5f5e59" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">4 Orchestrated</text>
+<line x1="300.0" y1="150.0" x2="860.0" y2="150.0" stroke="#dedcd5" stroke-width="1" />
+<text x="288.0" y="154.0" font-size="12" fill="#5f5e59" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">5 Sustained</text>
+<line x1="729.2" y1="144.0" x2="729.2" y2="162.0" stroke="#5f5e59" stroke-width="2" />
+<text x="729.2" y="138.0" font-size="11" fill="#5f5e59" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">1</text>
+<line x1="772.0" y1="144.0" x2="772.0" y2="162.0" stroke="#5f5e59" stroke-width="2" />
+<text x="772.0" y="127.0" font-size="11" fill="#5f5e59" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">2</text>
+<line x1="804.1" y1="144.0" x2="804.1" y2="162.0" stroke="#5f5e59" stroke-width="2" />
+<text x="804.1" y="138.0" font-size="11" fill="#5f5e59" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">3</text>
+<line x1="310.0" y1="296.0" x2="446.1" y2="296.0" stroke="#6da7ec" stroke-width="4" stroke-linecap="round"/>
+<text x="378.1" y="316.0" font-size="12" fill="#1f1f1d" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Early 2026</text>
+<text x="378.1" y="216.5" font-size="12" fill="#5f5e59" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">No overall score: 5</text>
+<text x="378.1" y="231.5" font-size="12" fill="#5f5e59" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">supported, 9 needed</text>
+<line x1="727.6" y1="296.0" x2="850.0" y2="296.0" stroke="#104281" stroke-width="4" stroke-linecap="round"/>
+<text x="788.8" y="316.0" font-size="12" fill="#1f1f1d" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Late 2026</text>
+<text x="788.8" y="216.5" font-size="12" fill="#5f5e59" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">No overall score: 7</text>
+<text x="788.8" y="231.5" font-size="12" fill="#5f5e59" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">supported, 9 needed</text>
+<text x="300.0" y="348.0" font-size="12" fill="#5f5e59" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">1. 2026-10-02 Outage leads to the screenshots rule (self-reported)</text>
+<text x="300.0" y="365.0" font-size="12" fill="#5f5e59" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">2. 2026-10-30 Security principles written down</text>
+<text x="300.0" y="382.0" font-size="12" fill="#5f5e59" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">3. 2026-11-20 Lead agent coordinates three subagent branches</text>
+<text x="40.0" y="423.0" font-size="15" fill="#1f1f1d" text-anchor="start" font-weight="600" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">By practice</text>
+<text x="350.0" y="423.0" font-size="12" fill="#5f5e59" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">1 Assistance</text>
+<text x="465.0" y="423.0" font-size="12" fill="#5f5e59" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">2 Directed</text>
+<text x="580.0" y="423.0" font-size="12" fill="#5f5e59" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">3 Outcome</text>
+<text x="695.0" y="423.0" font-size="12" fill="#5f5e59" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">4 Orchestrated</text>
+<text x="810.0" y="423.0" font-size="12" fill="#5f5e59" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">5 Sustained</text>
+<line x1="350.0" y1="435.0" x2="350.0" y2="819.0" stroke="#dedcd5" stroke-width="1" />
+<line x1="465.0" y1="435.0" x2="465.0" y2="819.0" stroke="#dedcd5" stroke-width="1" />
+<line x1="580.0" y1="435.0" x2="580.0" y2="819.0" stroke="#dedcd5" stroke-width="1" />
+<line x1="695.0" y1="435.0" x2="695.0" y2="819.0" stroke="#dedcd5" stroke-width="1" />
+<line x1="810.0" y1="435.0" x2="810.0" y2="819.0" stroke="#dedcd5" stroke-width="1" />
+<text x="40.0" y="455.5" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">1. Work through projects</text>
+<line x1="465.0" y1="451.0" x2="695.0" y2="451.0" stroke="#b9b7af" stroke-width="2" />
+<circle cx="465.0" cy="451.0" r="11.0" fill="#6da7ec" stroke="#fff" stroke-width="2"><title>Early 2026: level 2, medium confidence</title></circle>
+<circle cx="695.0" cy="451.0" r="6.0" fill="#104281" stroke="#fff" stroke-width="2"><title>Late 2026: level 4, medium confidence</title></circle>
+<text x="40.0" y="487.5" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">2. Run in the cloud</text>
+<rect x="304" y="471.0" width="110" height="24" fill="#fff"/>
+<text x="308.0" y="487.5" font-size="12" fill="#5f5e59" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Unknown</text>
+<text x="40.0" y="519.5" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">3. Automate permissions</text>
+<circle cx="580.0" cy="515.0" r="6.0" fill="#104281" stroke="#fff" stroke-width="2"><title>Late 2026: level 3, medium confidence</title></circle>
+<rect x="595.0" y="506.0" width="123.8" height="18" fill="#fff"/>
+<text x="598.0" y="519.0" font-size="11" fill="#5f5e59" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Early 2026: unknown</text>
+<text x="40.0" y="551.5" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">4. Let the agent check its work</text>
+<line x1="350.0" y1="547.0" x2="580.0" y2="547.0" stroke="#b9b7af" stroke-width="2" />
+<circle cx="350.0" cy="547.0" r="11.0" fill="#6da7ec" stroke="#fff" stroke-width="2"><title>Early 2026: level 1, medium confidence</title></circle>
+<circle cx="580.0" cy="547.0" r="6.0" fill="#104281" stroke="#fff" stroke-width="2"><title>Late 2026: level 3, medium confidence</title></circle>
+<text x="40.0" y="583.5" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">5. Schedule recurring work</text>
+<rect x="304" y="567.0" width="110" height="24" fill="#fff"/>
+<text x="308.0" y="583.5" font-size="12" fill="#5f5e59" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Unknown</text>
+<text x="40.0" y="615.5" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">6. Say what, not how</text>
+<line x1="465.0" y1="611.0" x2="580.0" y2="611.0" stroke="#b9b7af" stroke-width="2" />
+<circle cx="465.0" cy="611.0" r="11.0" fill="#6da7ec" stroke="#fff" stroke-width="2"><title>Early 2026: level 2, high confidence</title></circle>
+<circle cx="580.0" cy="611.0" r="6.0" fill="#104281" stroke="#fff" stroke-width="2"><title>Late 2026: level 3, high confidence</title></circle>
+<text x="40.0" y="647.5" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">7. Share tools and context</text>
+<circle cx="580.0" cy="643.0" r="6.0" fill="#fff" stroke="#104281" stroke-width="2.5" stroke-dasharray="3 2"><title>Late 2026: level 3, low confidence</title></circle>
+<rect x="595.0" y="634.0" width="123.8" height="18" fill="#fff"/>
+<text x="598.0" y="647.0" font-size="11" fill="#5f5e59" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Early 2026: unknown</text>
+<text x="40.0" y="679.5" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">8. Write principles down</text>
+<line x1="350.0" y1="675.0" x2="465.0" y2="675.0" stroke="#b9b7af" stroke-width="2" />
+<circle cx="350.0" cy="675.0" r="11.0" fill="#6da7ec" stroke="#fff" stroke-width="2"><title>Early 2026: level 1, medium confidence</title></circle>
+<circle cx="465.0" cy="675.0" r="6.0" fill="#fff" stroke="#104281" stroke-width="2.5" stroke-dasharray="3 2"><title>Late 2026: level 2, low confidence</title></circle>
+<text x="40.0" y="711.5" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">9. Automate review and landing</text>
+<line x1="350.0" y1="707.0" x2="580.0" y2="707.0" stroke="#b9b7af" stroke-width="2" />
+<circle cx="350.0" cy="707.0" r="11.0" fill="#6da7ec" stroke="#fff" stroke-width="2"><title>Early 2026: level 1, medium confidence</title></circle>
+<circle cx="580.0" cy="707.0" r="6.0" fill="#104281" stroke="#fff" stroke-width="2"><title>Late 2026: level 3, medium confidence</title></circle>
+<text x="40.0" y="743.5" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">10. Delegate optimization</text>
+<rect x="304" y="727.0" width="110" height="24" fill="#fff"/>
+<text x="308.0" y="743.5" font-size="12" fill="#5f5e59" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Unknown</text>
+<text x="40.0" y="775.5" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">11. Ask for explanations</text>
+<rect x="304" y="759.0" width="110" height="24" fill="#fff"/>
+<text x="308.0" y="775.5" font-size="12" fill="#5f5e59" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Unknown</text>
+<text x="40.0" y="807.5" font-size="13" fill="#1f1f1d" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">12. Ask for hard things</text>
+<rect x="304" y="791.0" width="110" height="24" fill="#fff"/>
+<text x="308.0" y="807.5" font-size="12" fill="#5f5e59" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Unknown</text>
+<text x="40.0" y="847.0" font-size="12" fill="#5f5e59" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">A higher level means broader delegation, not better work. Unknown means no evidence, not a low level.</text>
+<text x="40.0" y="864.0" font-size="12" fill="#5f5e59" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">The scale is an experimental interpretation. Boris Cherny did not propose or endorse it.</text></svg>
