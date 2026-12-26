@@ -1,0 +1,77 @@
+{
+  "target": 0.8,
+  "design": {
+    "runs": 5,
+    "paraphrases": 3
+  },
+  "passes": 15,
+  "models": [
+    "synthetic-model-a"
+  ],
+  "gaps": [],
+  "run_to_run": {
+    "p1": {
+      "joy": 0.926,
+      "love": 0.936,
+      "hope": 0.927,
+      "humour": 0.938,
+      "grief": 0.855,
+      "anger": 0.71,
+      "shame": 0.873,
+      "fear": 0.927,
+      "closeness": 0.936,
+      "tension": 0.904
+    },
+    "p2": {
+      "joy": 0.937,
+      "love": 0.925,
+      "hope": 0.937,
+      "humour": 0.941,
+      "grief": 0.883,
+      "anger": 0.732,
+      "shame": 0.871,
+      "fear": 0.895,
+      "closeness": 0.936,
+      "tension": 0.899
+    },
+    "p3": {
+      "joy": 0.933,
+      "love": 0.927,
+      "hope": 0.931,
+      "humour": 0.938,
+      "grief": 0.893,
+      "anger": 0.679,
+      "shame": 0.889,
+      "fear": 0.914,
+      "closeness": 0.944,
+      "tension": 0.933
+    }
+  },
+  "paraphrase": {
+    "joy": 0.928,
+    "love": 0.924,
+    "hope": 0.926,
+    "humour": 0.943,
+    "grief": 0.732,
+    "anger": 0.689,
+    "shame": 0.874,
+    "fear": 0.906,
+    "closeness": 0.94,
+    "tension": 0.904
+  },
+  "overall": {
+    "joy": 0.931,
+    "love": 0.93,
+    "hope": 0.931,
+    "humour": 0.939,
+    "grief": 0.766,
+    "anger": 0.702,
+    "shame": 0.878,
+    "fear": 0.912,
+    "closeness": 0.939,
+    "tension": 0.914
+  },
+  "below_target_run_to_run": [
+    "anger"
+  ]
+}

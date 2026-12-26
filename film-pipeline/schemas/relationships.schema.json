@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dhk/ai-applied/film-pipeline/schemas/relationships.schema.json",
+  "title": "Relationship graph for one film: baseline and expanded edges",
+  "description": "Generalized from love-actually-relationship-map/extras/schema/relationships.schema.json. Types are codebook keys, every edge has a description, and edges outside the cut coded carry evidence and confidence.",
+  "type": "object",
+  "required": ["film_id", "dataset_version", "codebook_version", "characters", "sources", "edges", "summary"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "film_id": {"type": "string"},
+    "dataset_version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+    "codebook_version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+    "baseline_note": {"type": "string"},
+    "characters": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/character"}},
+    "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}},
+    "edges": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/edge"}},
+    "summary": {
+      "type": "object",
+      "required": ["characters", "edges", "baseline", "added", "changed"],
+      "additionalProperties": false,
+      "properties": {"characters": {"type": "integer"}, "edges": {"type": "integer"}, "baseline": {"type": "integer"}, "added": {"type": "integer"}, "changed": {"type": "integer"}}
+    }
+  },
+  "$defs": {
+    "character": {
+      "type": "object",
+      "required": ["id", "in_baseline", "in_cut_coded"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string"},
+        "in_baseline": {"type": "boolean", "description": "In the first published grid."},
+        "in_cut_coded": {"type": "boolean", "description": "Appears in the cut the timestamps refer to."},
+        "storyline": {"type": "string"}
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["id", "title", "url", "kind"],
+      "additionalProperties": false,
+      "properties": {"id": {"type": "string", "pattern": "^s\\d+$"}, "title": {"type": "string"}, "url": {"type": "string", "format": "uri"}, "kind": {"enum": ["press_report", "fan_edit", "reference", "official_extra"]}, "published": {"type": "string", "format": "date"}}
+    },
+    "evidence": {
+      "type": "object",
+      "required": ["kind", "source_id"],
+      "additionalProperties": false,
+      "properties": {"kind": {"enum": ["dvd_deleted_scene", "director_commentary", "fan_edit", "press_report"]}, "source_id": {"type": "string", "pattern": "^s\\d+$"}}
+    },
+    "edge": {
+      "type": "object",
+      "required": ["a", "b", "types", "description", "status", "in_cut_coded"],
+      "additionalProperties": false,
+      "properties": {
+        "a": {"type": "string"},
+        "b": {"type": "string"},
+        "types": {"type": "array", "minItems": 1, "maxItems": 2, "uniqueItems": true, "items": {"type": "string"}, "description": "Primary type first, then an optional secondary type."},
+        "description": {"type": "string", "minLength": 1, "maxLength": 240},
+        "status": {"enum": ["baseline", "added", "changed"]},
+        "baseline_types": {"type": "array", "items": {"type": "string"}},
+        "in_cut_coded": {"type": "boolean"},
+        "directed_from": {"type": "string"},
+        "note": {"type": "string"},
+        "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/evidence"}},
+        "confidence": {"enum": ["high", "medium", "low"]}
+      },
+      "if": {"properties": {"in_cut_coded": {"const": false}}},
+      "then": {"required": ["evidence", "confidence"]}
+    }
+  }
+}

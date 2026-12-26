@@ -1,0 +1,9 @@
+kind,scene_id,field,a,b,difference
+emotion,5,humour_start,4,2,-2
+emotion,10,hope_start,1,3,2
+emotion,10,love_end,1,3,2
+emotion,17,grief_end,1,3,2
+emotion,25,fear_end,1,3,2
+emotion,51,joy_turn,4,2,-2
+emotion,63,fear_start,0,2,2
+edge,,Daisy – Karen,family,work,

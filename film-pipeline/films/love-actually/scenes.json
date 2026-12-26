@@ -1,0 +1,3853 @@
+{
+  "film_id": "love-actually",
+  "dataset_version": "1.2.0",
+  "codebook_version": "0.9.0",
+  "uncertainty_notice": "Scores are interpretive coding on a 0-5 scale, not measurements of the film. Timestamps are approximate and editions vary. Per-scene confidence was not recorded for this dataset, and no blind double-code has been done yet.",
+  "scenes": [
+    {
+      "id": 1,
+      "title": "Heathrow, arrivals",
+      "storyline": "david",
+      "start_min": 0,
+      "normalized_time": 0.0,
+      "characters": [
+        "David (voice)",
+        "travellers"
+      ],
+      "description": "Over reunion embraces at the airport, the narrator argues that love is everywhere if you look for it.",
+      "relationship_state": "Not yet met",
+      "closeness": 0,
+      "tension": 0,
+      "emotions_start": [
+        3,
+        4,
+        4,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "emotions_turn": [
+        4,
+        5,
+        4,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "emotions_end": [
+        4,
+        5,
+        5,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Delight": 3,
+        "Relief": 4,
+        "Warmth": 4
+      },
+      "audience_sentiment": {
+        "Hope": 4,
+        "Recognition": 4,
+        "Warmth": 5
+      },
+      "arc_note": "Grief is named, then outvoted: love and hope widen until they carry the whole band.",
+      "verdict": "The thesis statement, delivered as a hug montage — disarming before we can resist.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 2,
+      "title": "Billy records the single",
+      "storyline": "billy",
+      "start_min": 2,
+      "normalized_time": 0.0149,
+      "characters": [
+        "Billy Mack",
+        "Joe"
+      ],
+      "description": "A washed-up rocker records a cynical Christmas cash-in and cheerfully insults his own record on mic.",
+      "relationship_state": "Old pros, bickering",
+      "closeness": 3,
+      "tension": 2,
+      "emotions_start": [
+        2,
+        0,
+        2,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "emotions_turn": [
+        2,
+        0,
+        3,
+        5,
+        1,
+        1,
+        2,
+        1
+      ],
+      "emotions_end": [
+        3,
+        1,
+        3,
+        5,
+        1,
+        0,
+        1,
+        1
+      ],
+      "expressed_sentiment": {
+        "Cynicism": 5,
+        "Hope of a hit": 3,
+        "Mischief": 4
+      },
+      "audience_sentiment": {
+        "Affection": 3,
+        "Amusement": 5
+      },
+      "arc_note": "Humour dominates throughout; a thin thread of hope thickens as the take lands.",
+      "verdict": "The chorus enters: Billy says the quiet part loud so nobody else has to.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 3,
+      "title": "Jamie leaves alone",
+      "storyline": "jamie",
+      "start_min": 5,
+      "normalized_time": 0.0373,
+      "characters": [
+        "Jamie",
+        "his girlfriend"
+      ],
+      "description": "Jamie's girlfriend is too ill for the wedding, so he heads off solo, fond and unsuspecting.",
+      "relationship_state": "Content, trusting",
+      "closeness": 4,
+      "tension": 0,
+      "emotions_start": [
+        3,
+        3,
+        3,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "emotions_turn": [
+        3,
+        3,
+        3,
+        3,
+        0,
+        0,
+        0,
+        1
+      ],
+      "emotions_end": [
+        3,
+        2,
+        3,
+        3,
+        0,
+        0,
+        0,
+        1
+      ],
+      "expressed_sentiment": {
+        "Affection": 3,
+        "Good humour": 3
+      },
+      "audience_sentiment": {
+        "Ease": 3,
+        "Foreboding": 2
+      },
+      "arc_note": "A calm, even band. The stillness is the point: nothing here warns him.",
+      "verdict": "Warmth with a trapdoor under it — we just don't know where yet.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 4,
+      "title": "The wedding surprise",
+      "storyline": "mark",
+      "start_min": 7,
+      "normalized_time": 0.0522,
+      "characters": [
+        "Peter",
+        "Juliet",
+        "Mark"
+      ],
+      "description": "Peter and Juliet marry; hidden musicians swell into a full celebration while best man Mark films, stone-faced.",
+      "relationship_state": "Guarded",
+      "closeness": 2,
+      "tension": 3,
+      "emotions_start": [
+        4,
+        4,
+        4,
+        2,
+        0,
+        0,
+        1,
+        1
+      ],
+      "emotions_turn": [
+        5,
+        5,
+        5,
+        3,
+        0,
+        0,
+        1,
+        1
+      ],
+      "emotions_end": [
+        5,
+        5,
+        4,
+        3,
+        1,
+        0,
+        2,
+        2
+      ],
+      "expressed_sentiment": {
+        "Celebration": 4,
+        "Joy": 5,
+        "Love": 5
+      },
+      "audience_sentiment": {
+        "Curiosity about Mark": 3,
+        "Delight": 4,
+        "Joy": 5
+      },
+      "arc_note": "Joy and love crest together; shame and fear quietly enter at the edge, attached to Mark.",
+      "verdict": "Pure surge — and one man refusing to surf it, which tells its own story.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 5,
+      "title": "Mia arrives at the office",
+      "storyline": "harry",
+      "start_min": 11,
+      "normalized_time": 0.0821,
+      "characters": [
+        "Harry",
+        "Mia",
+        "Sarah"
+      ],
+      "description": "Harry runs his design office with easy charm; new secretary Mia makes her interest plain from day one.",
+      "relationship_state": "Collegial, convivial",
+      "closeness": 2,
+      "tension": 1,
+      "emotions_start": [
+        3,
+        1,
+        2,
+        3,
+        0,
+        0,
+        0,
+        1
+      ],
+      "emotions_turn": [
+        3,
+        2,
+        2,
+        3,
+        0,
+        0,
+        1,
+        1
+      ],
+      "emotions_end": [
+        3,
+        2,
+        2,
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "expressed_sentiment": {
+        "Charm": 4,
+        "Confidence": 4,
+        "Flirtation": 3
+      },
+      "audience_sentiment": {
+        "Amusement": 3,
+        "Unease": 3
+      },
+      "arc_note": "Love/longing and fear both creep up while humour holds the scene's cover.",
+      "verdict": "Convivial on the surface; the temperature is already a degree too high.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 6,
+      "title": "Sarah's open secret",
+      "storyline": "sarah",
+      "start_min": 13,
+      "normalized_time": 0.097,
+      "characters": [
+        "Sarah",
+        "Harry",
+        "Karl"
+      ],
+      "description": "Harry gently names what the whole office knows: Sarah has loved Karl, silently, for years.",
+      "relationship_state": "Longing, unspoken",
+      "closeness": 1,
+      "tension": 2,
+      "emotions_start": [
+        2,
+        4,
+        2,
+        2,
+        1,
+        0,
+        2,
+        2
+      ],
+      "emotions_turn": [
+        2,
+        4,
+        3,
+        3,
+        1,
+        0,
+        3,
+        3
+      ],
+      "emotions_end": [
+        3,
+        4,
+        4,
+        2,
+        1,
+        0,
+        2,
+        2
+      ],
+      "expressed_sentiment": {
+        "Embarrassment": 3,
+        "Hope": 3,
+        "Longing": 4
+      },
+      "audience_sentiment": {
+        "Hope": 4,
+        "Tenderness": 4
+      },
+      "arc_note": "Shame spikes when the secret is spoken, then hope takes the band back.",
+      "verdict": "The film's most honest crush: everyone can see it except the man it's aimed at.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 7,
+      "title": "The Prime Minister arrives",
+      "storyline": "david",
+      "start_min": 15,
+      "normalized_time": 0.1119,
+      "characters": [
+        "David",
+        "Natalie",
+        "staff"
+      ],
+      "description": "New PM David moves into Downing Street and is immediately, inconveniently charmed by Natalie, who brings the tea.",
+      "relationship_state": "Formal, then charmed",
+      "closeness": 2,
+      "tension": 1,
+      "emotions_start": [
+        3,
+        1,
+        3,
+        3,
+        0,
+        0,
+        0,
+        2
+      ],
+      "emotions_turn": [
+        3,
+        3,
+        3,
+        4,
+        0,
+        0,
+        1,
+        2
+      ],
+      "emotions_end": [
+        4,
+        3,
+        4,
+        4,
+        0,
+        0,
+        1,
+        1
+      ],
+      "expressed_sentiment": {
+        "Attraction": 3,
+        "Charm": 4,
+        "Nerves": 3
+      },
+      "audience_sentiment": {
+        "Delight": 4,
+        "Hope": 4
+      },
+      "arc_note": "Fear of the job gives way to humour and the first real width of longing.",
+      "verdict": "Power meets its match in a tea tray.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 8,
+      "title": "The funeral",
+      "storyline": "daniel",
+      "start_min": 18,
+      "normalized_time": 0.1343,
+      "characters": [
+        "Daniel",
+        "Sam",
+        "Joanna"
+      ],
+      "description": "Daniel buries his wife Joanna; his stepson Sam withdraws into silence, and Daniel doesn't know how to reach him.",
+      "relationship_state": "Grieving, apart",
+      "closeness": 2,
+      "tension": 2,
+      "emotions_start": [
+        0,
+        2,
+        1,
+        0,
+        5,
+        1,
+        1,
+        2
+      ],
+      "emotions_turn": [
+        1,
+        3,
+        1,
+        1,
+        5,
+        1,
+        1,
+        2
+      ],
+      "emotions_end": [
+        1,
+        3,
+        2,
+        1,
+        4,
+        0,
+        1,
+        2
+      ],
+      "expressed_sentiment": {
+        "Grief": 5,
+        "Helplessness": 3,
+        "Love": 3
+      },
+      "audience_sentiment": {
+        "Grief": 5,
+        "Tenderness": 4
+      },
+      "arc_note": "Grief floods the band; love persists inside it rather than replacing it.",
+      "verdict": "The river's coldest water, early — everything after is measured against this.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 9,
+      "title": "Colin, undeterred",
+      "storyline": "colin",
+      "start_min": 21,
+      "normalized_time": 0.1567,
+      "characters": [
+        "Colin",
+        "Tony"
+      ],
+      "description": "Colin strikes out with women in London and announces his theory: in America, his accent will do the work.",
+      "relationship_state": "Mocked, determined",
+      "closeness": 1,
+      "tension": 1,
+      "emotions_start": [
+        2,
+        2,
+        2,
+        4,
+        1,
+        1,
+        2,
+        1
+      ],
+      "emotions_turn": [
+        2,
+        2,
+        3,
+        5,
+        1,
+        0,
+        2,
+        1
+      ],
+      "emotions_end": [
+        3,
+        2,
+        4,
+        5,
+        0,
+        0,
+        1,
+        1
+      ],
+      "expressed_sentiment": {
+        "Confidence": 4,
+        "Delusion": 4,
+        "Hope": 3
+      },
+      "audience_sentiment": {
+        "Amusement": 5,
+        "Scepticism": 4
+      },
+      "arc_note": "Humour and hope widen together; shame shrinks as the plan forms.",
+      "verdict": "A man whose self-belief is load-bearing. The film will reward it, absurdly.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 10,
+      "title": "Body doubles, first day",
+      "storyline": "john",
+      "start_min": 23,
+      "normalized_time": 0.1716,
+      "characters": [
+        "John",
+        "Judy"
+      ],
+      "description": "John and Judy meet at work — standing in for actors in intimate scenes, chatting politely between takes.",
+      "relationship_state": "Professional, easy",
+      "closeness": 2,
+      "tension": 0,
+      "emotions_start": [
+        2,
+        1,
+        2,
+        4,
+        0,
+        0,
+        2,
+        2
+      ],
+      "emotions_turn": [
+        3,
+        2,
+        3,
+        4,
+        0,
+        0,
+        1,
+        1
+      ],
+      "emotions_end": [
+        3,
+        2,
+        3,
+        4,
+        0,
+        0,
+        1,
+        0
+      ],
+      "expressed_sentiment": {
+        "Nerves": 2,
+        "Politeness": 4,
+        "Warmth": 3
+      },
+      "audience_sentiment": {
+        "Affection": 3,
+        "Amusement": 5
+      },
+      "arc_note": "Shame and fear drain away as ordinary conversation wins.",
+      "verdict": "The sweetest meet-cute in the film, conducted at maximum awkwardness.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 11,
+      "title": "The betrayal",
+      "storyline": "jamie",
+      "start_min": 26,
+      "normalized_time": 0.194,
+      "characters": [
+        "Jamie",
+        "his girlfriend",
+        "his brother"
+      ],
+      "description": "Jamie comes home early and finds his girlfriend in bed with his own brother.",
+      "relationship_state": "Betrayed",
+      "closeness": 0,
+      "tension": 5,
+      "emotions_start": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "emotions_turn": [
+        0,
+        1,
+        0,
+        0,
+        4,
+        5,
+        3,
+        2
+      ],
+      "emotions_end": [
+        0,
+        0,
+        0,
+        0,
+        5,
+        4,
+        3,
+        1
+      ],
+      "expressed_sentiment": {
+        "Anger": 5,
+        "Grief": 4,
+        "Shock": 5
+      },
+      "audience_sentiment": {
+        "Shock": 5,
+        "Sympathy": 5
+      },
+      "arc_note": "A cliff edge: joy and hope vanish mid-scene, grief takes the whole width.",
+      "verdict": "The band collapses to grief and anger in seconds — the film's sharpest drop.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 12,
+      "title": "Juliet asks for the video",
+      "storyline": "mark",
+      "start_min": 28,
+      "normalized_time": 0.209,
+      "characters": [
+        "Juliet",
+        "Mark"
+      ],
+      "description": "Juliet asks Mark for his wedding footage; he is curt to the point of rudeness, and she can't work out why.",
+      "relationship_state": "Distant, misread",
+      "closeness": 1,
+      "tension": 3,
+      "emotions_start": [
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "emotions_turn": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "emotions_end": [
+        1,
+        3,
+        1,
+        0,
+        1,
+        2,
+        3,
+        3
+      ],
+      "expressed_sentiment": {
+        "Coldness": 4,
+        "Frustration": 3,
+        "Longing": 3
+      },
+      "audience_sentiment": {
+        "Puzzlement": 4,
+        "Suspicion": 3
+      },
+      "arc_note": "Humour drains out; shame and fear — his, hidden — widen instead.",
+      "verdict": "He's not cold because he feels nothing. The audience starts to clock it.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 13,
+      "title": "Home with Karen",
+      "storyline": "harry",
+      "start_min": 29,
+      "normalized_time": 0.2164,
+      "characters": [
+        "Harry",
+        "Karen",
+        "the children"
+      ],
+      "description": "Domestic chaos with Karen and the kids: warm, funny, lived-in — a marriage with deep roots.",
+      "relationship_state": "Married, rooted",
+      "closeness": 5,
+      "tension": 1,
+      "emotions_start": [
+        4,
+        4,
+        3,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_turn": [
+        4,
+        4,
+        3,
+        4,
+        0,
+        1,
+        0,
+        0
+      ],
+      "emotions_end": [
+        3,
+        4,
+        3,
+        3,
+        0,
+        1,
+        1,
+        1
+      ],
+      "expressed_sentiment": {
+        "Affection": 4,
+        "Exasperation": 3,
+        "Humour": 3
+      },
+      "audience_sentiment": {
+        "Protectiveness": 3,
+        "Warmth": 4
+      },
+      "arc_note": "A broad, warm band; a hairline of shame appears at the end.",
+      "verdict": "This is what's at stake, and the film makes sure we feel its weight.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 14,
+      "title": "Michael calls",
+      "storyline": "sarah",
+      "start_min": 31,
+      "normalized_time": 0.2313,
+      "characters": [
+        "Sarah",
+        "Michael (phone)"
+      ],
+      "description": "Sarah's brother Michael, who lives in care, calls in distress; she drops everything to talk him down.",
+      "relationship_state": "Devoted, on call",
+      "closeness": 4,
+      "tension": 3,
+      "emotions_start": [
+        2,
+        3,
+        2,
+        1,
+        2,
+        0,
+        1,
+        3
+      ],
+      "emotions_turn": [
+        1,
+        4,
+        2,
+        0,
+        3,
+        1,
+        1,
+        4
+      ],
+      "emotions_end": [
+        2,
+        4,
+        2,
+        1,
+        2,
+        0,
+        1,
+        3
+      ],
+      "expressed_sentiment": {
+        "Anxiety": 4,
+        "Love": 4,
+        "Patience": 4
+      },
+      "audience_sentiment": {
+        "Tenderness": 4,
+        "Worry": 4
+      },
+      "arc_note": "Fear surges with the call; love is the constant underneath.",
+      "verdict": "Sarah's real love story is already spoken for, and she never resents it.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 15,
+      "title": "Tea, and a warning",
+      "storyline": "david",
+      "start_min": 33,
+      "normalized_time": 0.2463,
+      "characters": [
+        "David",
+        "Natalie",
+        "Karen (phone)"
+      ],
+      "description": "David finds excuses to see Natalie; his sister Karen teases him down the phone about exactly that.",
+      "relationship_state": "Charmed, teased",
+      "closeness": 3,
+      "tension": 1,
+      "emotions_start": [
+        3,
+        3,
+        3,
+        3,
+        0,
+        0,
+        1,
+        1
+      ],
+      "emotions_turn": [
+        4,
+        3,
+        4,
+        4,
+        0,
+        0,
+        1,
+        1
+      ],
+      "emotions_end": [
+        4,
+        4,
+        4,
+        3,
+        0,
+        0,
+        1,
+        2
+      ],
+      "expressed_sentiment": {
+        "Amusement": 4,
+        "Attraction": 4
+      },
+      "audience_sentiment": {
+        "Delight": 4,
+        "Hope": 4
+      },
+      "arc_note": "Hope and humour widen; fear flickers as the President's visit looms.",
+      "verdict": "Everyone can see it. He is the last to admit it, as is tradition.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 16,
+      "title": "Small talk, no clothes",
+      "storyline": "john",
+      "start_min": 35,
+      "normalized_time": 0.2612,
+      "characters": [
+        "John",
+        "Judy"
+      ],
+      "description": "Between takes, John and Judy discuss traffic and Christmas plans with perfect, absurd courtesy.",
+      "relationship_state": "Easy rapport",
+      "closeness": 3,
+      "tension": 0,
+      "emotions_start": [
+        3,
+        2,
+        3,
+        4,
+        0,
+        0,
+        1,
+        1
+      ],
+      "emotions_turn": [
+        3,
+        3,
+        3,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_end": [
+        4,
+        3,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Humour": 4,
+        "Warmth": 4
+      },
+      "audience_sentiment": {
+        "Affection": 4,
+        "Amusement": 5
+      },
+      "arc_note": "A steady warm band; longing grows inside the humour.",
+      "verdict": "Intimacy by politeness — the film's gentlest argument about how people connect.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 17,
+      "title": "Sam's secret",
+      "storyline": "daniel",
+      "start_min": 36,
+      "normalized_time": 0.2687,
+      "characters": [
+        "Daniel",
+        "Sam"
+      ],
+      "description": "Sam finally confesses: he isn't only grieving — he's in love with a girl at school, also called Joanna.",
+      "relationship_state": "Confiding",
+      "closeness": 4,
+      "tension": 1,
+      "emotions_start": [
+        1,
+        3,
+        2,
+        1,
+        4,
+        0,
+        1,
+        2
+      ],
+      "emotions_turn": [
+        2,
+        4,
+        3,
+        2,
+        3,
+        0,
+        1,
+        2
+      ],
+      "emotions_end": [
+        3,
+        4,
+        4,
+        3,
+        2,
+        0,
+        0,
+        1
+      ],
+      "expressed_sentiment": {
+        "Grief": 3,
+        "Love": 4,
+        "Relief": 3
+      },
+      "audience_sentiment": {
+        "Hope": 4,
+        "Tenderness": 5
+      },
+      "arc_note": "The crossover scene: grief narrows as hope and humour widen past it.",
+      "verdict": "Grief makes room for first love, and father and son find each other in it.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 18,
+      "title": "Billy on the radio",
+      "storyline": "billy",
+      "start_min": 38,
+      "normalized_time": 0.2836,
+      "characters": [
+        "Billy Mack",
+        "Joe",
+        "presenter"
+      ],
+      "description": "Promoting the single, Billy is magnificently, commercially honest about how bad it is.",
+      "relationship_state": "Old pros, bickering",
+      "closeness": 3,
+      "tension": 1,
+      "emotions_start": [
+        3,
+        0,
+        3,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_turn": [
+        3,
+        1,
+        3,
+        5,
+        0,
+        0,
+        1,
+        0
+      ],
+      "emotions_end": [
+        3,
+        1,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Honesty": 4,
+        "Mischief": 5
+      },
+      "audience_sentiment": {
+        "Amusement": 5
+      },
+      "arc_note": "Humour saturates the band; hope quietly thickens underneath.",
+      "verdict": "Honesty as marketing: the worse he says it is, the better it sells.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 19,
+      "title": "Retreat to France",
+      "storyline": "jamie",
+      "start_min": 40,
+      "normalized_time": 0.2985,
+      "characters": [
+        "Jamie",
+        "Aurelia"
+      ],
+      "description": "Jamie hides in a French cottage to write; Aurelia, the Portuguese housekeeper, arrives — neither speaks the other's language.",
+      "relationship_state": "Retreat, guarded",
+      "closeness": 1,
+      "tension": 2,
+      "emotions_start": [
+        1,
+        0,
+        1,
+        1,
+        4,
+        2,
+        2,
+        1
+      ],
+      "emotions_turn": [
+        2,
+        1,
+        2,
+        3,
+        3,
+        1,
+        2,
+        2
+      ],
+      "emotions_end": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        0,
+        1,
+        2
+      ],
+      "expressed_sentiment": {
+        "Curiosity": 3,
+        "Grief": 3,
+        "Guardedness": 3
+      },
+      "audience_sentiment": {
+        "Hope": 3,
+        "Sympathy": 4
+      },
+      "arc_note": "Grief still leads, but humour and hope start carving into it.",
+      "verdict": "Two people, no shared words: the film strips romance down to attention.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 20,
+      "title": "The America plan",
+      "storyline": "colin",
+      "start_min": 43,
+      "normalized_time": 0.3209,
+      "characters": [
+        "Colin",
+        "Tony"
+      ],
+      "description": "Colin buys his ticket to Wisconsin, utterly certain that geography is his only problem.",
+      "relationship_state": "Determined",
+      "closeness": 1,
+      "tension": 1,
+      "emotions_start": [
+        3,
+        2,
+        4,
+        4,
+        0,
+        0,
+        1,
+        1
+      ],
+      "emotions_turn": [
+        3,
+        2,
+        5,
+        5,
+        0,
+        0,
+        1,
+        2
+      ],
+      "emotions_end": [
+        4,
+        3,
+        5,
+        5,
+        0,
+        0,
+        0,
+        2
+      ],
+      "expressed_sentiment": {
+        "Confidence": 5,
+        "Hope": 5
+      },
+      "audience_sentiment": {
+        "Amusement": 5,
+        "Disbelief": 4
+      },
+      "arc_note": "Hope reaches its widest yet in this lane; fear trails behind it.",
+      "verdict": "Faith, of a kind. The river is already laughing with him, not at him.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 21,
+      "title": "Joe keeps the show on the road",
+      "storyline": "billy",
+      "start_min": 44,
+      "normalized_time": 0.3284,
+      "characters": [
+        "Billy Mack",
+        "Joe"
+      ],
+      "description": "Manager Joe absorbs Billy's chaos and keeps the campaign alive, unthanked and unbothered.",
+      "relationship_state": "Loyal, unthanked",
+      "closeness": 4,
+      "tension": 1,
+      "emotions_start": [
+        3,
+        1,
+        3,
+        4,
+        1,
+        0,
+        1,
+        0
+      ],
+      "emotions_turn": [
+        3,
+        2,
+        3,
+        4,
+        1,
+        0,
+        1,
+        0
+      ],
+      "emotions_end": [
+        3,
+        2,
+        4,
+        4,
+        0,
+        0,
+        1,
+        0
+      ],
+      "expressed_sentiment": {
+        "Exasperation": 3,
+        "Loyalty": 4
+      },
+      "audience_sentiment": {
+        "Affection": 4,
+        "Respect": 3
+      },
+      "arc_note": "A warm, stable band — love here is loyalty, and it never narrows.",
+      "verdict": "The film's truest long-term relationship, hiding in plain sight.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 22,
+      "title": "Judy's Christmas plans",
+      "storyline": "john",
+      "start_min": 45,
+      "normalized_time": 0.3358,
+      "characters": [
+        "John",
+        "Judy"
+      ],
+      "description": "More courteous chat in impossible circumstances; something real is forming inside the joke.",
+      "relationship_state": "Easy rapport",
+      "closeness": 3,
+      "tension": 0,
+      "emotions_start": [
+        3,
+        3,
+        3,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_turn": [
+        4,
+        3,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_end": [
+        4,
+        4,
+        4,
+        3,
+        0,
+        0,
+        0,
+        1
+      ],
+      "expressed_sentiment": {
+        "Attraction": 3,
+        "Warmth": 4
+      },
+      "audience_sentiment": {
+        "Affection": 5,
+        "Hope": 4
+      },
+      "arc_note": "Longing steadily widens; only a flicker of fear about asking her out.",
+      "verdict": "The healthiest courtship in the film, and it's not close.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 23,
+      "title": "Mia makes it plain",
+      "storyline": "harry",
+      "start_min": 47,
+      "normalized_time": 0.3507,
+      "characters": [
+        "Harry",
+        "Mia"
+      ],
+      "description": "Mia stops hinting and tells Harry, in so many words, that she is his for the taking.",
+      "relationship_state": "Flirtatious, propositioned",
+      "closeness": 3,
+      "tension": 4,
+      "emotions_start": [
+        3,
+        2,
+        2,
+        2,
+        0,
+        0,
+        1,
+        2
+      ],
+      "emotions_turn": [
+        2,
+        4,
+        2,
+        1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "emotions_end": [
+        2,
+        4,
+        1,
+        0,
+        0,
+        1,
+        3,
+        3
+      ],
+      "expressed_sentiment": {
+        "Desire": 4,
+        "Excitement": 5,
+        "Flattery": 3
+      },
+      "audience_sentiment": {
+        "Disapproval": 4,
+        "Dread": 5
+      },
+      "arc_note": "Longing surges while humour dies — the scene stops being funny on purpose.",
+      "verdict": "The clearest expressed/audience split in the film: he feels chosen, we feel the floor tilt.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 24,
+      "title": "The President arrives",
+      "storyline": "david",
+      "start_min": 49,
+      "normalized_time": 0.3657,
+      "characters": [
+        "David",
+        "Natalie",
+        "the President"
+      ],
+      "description": "The US President visits; David finds him alone with Natalie and something in him snaps into place.",
+      "relationship_state": "Protective, jealous",
+      "closeness": 3,
+      "tension": 4,
+      "emotions_start": [
+        2,
+        3,
+        2,
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "emotions_turn": [
+        1,
+        3,
+        1,
+        0,
+        0,
+        4,
+        2,
+        3
+      ],
+      "emotions_end": [
+        1,
+        3,
+        2,
+        0,
+        0,
+        5,
+        2,
+        2
+      ],
+      "expressed_sentiment": {
+        "Anger": 4,
+        "Jealousy": 4,
+        "Politeness": 3
+      },
+      "audience_sentiment": {
+        "Protectiveness": 4,
+        "Tension": 4
+      },
+      "arc_note": "Anger floods in and pushes humour clean out of the band.",
+      "verdict": "Jealousy does what principle couldn't: it gives him a spine.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 25,
+      "title": "The press conference",
+      "storyline": "david",
+      "start_min": 52,
+      "normalized_time": 0.3881,
+      "characters": [
+        "David",
+        "the President",
+        "press"
+      ],
+      "description": "David publicly stands up to the President — then, rattled by his own feelings, has Natalie moved away.",
+      "relationship_state": "Defiant, then distant",
+      "closeness": 2,
+      "tension": 4,
+      "emotions_start": [
+        2,
+        3,
+        3,
+        2,
+        0,
+        4,
+        1,
+        3
+      ],
+      "emotions_turn": [
+        4,
+        3,
+        4,
+        3,
+        0,
+        3,
+        1,
+        2
+      ],
+      "emotions_end": [
+        2,
+        3,
+        2,
+        1,
+        2,
+        1,
+        3,
+        2
+      ],
+      "expressed_sentiment": {
+        "Defiance": 5,
+        "Guilt": 3,
+        "Pride": 4
+      },
+      "audience_sentiment": {
+        "Dismay": 4,
+        "Elation": 4
+      },
+      "arc_note": "Joy and hope crest at the speech, then shame takes the band as he retreats.",
+      "verdict": "His finest hour and his cowardliest, back to back.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 26,
+      "title": "Dancing alone",
+      "storyline": "david",
+      "start_min": 53.5,
+      "normalized_time": 0.3993,
+      "characters": [
+        "David"
+      ],
+      "description": "Alone in Downing Street, David dances to an old record — pure, private release.",
+      "relationship_state": "Alone, elated",
+      "closeness": 1,
+      "tension": 0,
+      "emotions_start": [
+        4,
+        2,
+        3,
+        3,
+        0,
+        0,
+        1,
+        0
+      ],
+      "emotions_turn": [
+        5,
+        2,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_end": [
+        4,
+        3,
+        3,
+        3,
+        1,
+        0,
+        1,
+        0
+      ],
+      "expressed_sentiment": {
+        "Joy": 5,
+        "Release": 4
+      },
+      "audience_sentiment": {
+        "Affection": 4,
+        "Delight": 5
+      },
+      "arc_note": "Joy saturates; a thin line of grief returns as the song ends.",
+      "verdict": "The river's happiest solo: power, briefly, as a man in his socks.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 27,
+      "title": "The drums plan",
+      "storyline": "daniel",
+      "start_min": 54,
+      "normalized_time": 0.403,
+      "characters": [
+        "Daniel",
+        "Sam"
+      ],
+      "description": "Sam decides to learn drums to impress Joanna at the school concert; Daniel backs the madness completely.",
+      "relationship_state": "Allies",
+      "closeness": 5,
+      "tension": 0,
+      "emotions_start": [
+        3,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        1
+      ],
+      "emotions_turn": [
+        4,
+        4,
+        5,
+        3,
+        1,
+        0,
+        0,
+        1
+      ],
+      "emotions_end": [
+        4,
+        4,
+        5,
+        3,
+        1,
+        0,
+        0,
+        1
+      ],
+      "expressed_sentiment": {
+        "Determination": 4,
+        "Hope": 5,
+        "Love": 4
+      },
+      "audience_sentiment": {
+        "Hope": 5,
+        "Tenderness": 4
+      },
+      "arc_note": "Hope widens to its maximum; grief is present but no longer leading.",
+      "verdict": "Fatherhood as backing band. This lane is the film's warm centre.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 28,
+      "title": "The wedding video",
+      "storyline": "mark",
+      "start_min": 56,
+      "normalized_time": 0.4179,
+      "characters": [
+        "Juliet",
+        "Mark"
+      ],
+      "description": "Juliet watches Mark's footage and sees only close-ups of herself; the truth lands, and he walks out into the cold.",
+      "relationship_state": "Exposed",
+      "closeness": 2,
+      "tension": 5,
+      "emotions_start": [
+        2,
+        3,
+        2,
+        1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "emotions_turn": [
+        1,
+        5,
+        1,
+        0,
+        2,
+        1,
+        4,
+        4
+      ],
+      "emotions_end": [
+        0,
+        5,
+        0,
+        0,
+        3,
+        0,
+        5,
+        3
+      ],
+      "expressed_sentiment": {
+        "Longing": 5,
+        "Panic": 4,
+        "Shame": 5
+      },
+      "audience_sentiment": {
+        "Ache": 5,
+        "Sympathy": 5
+      },
+      "arc_note": "Longing and shame surge together until they are the whole river.",
+      "verdict": "Love as evidence: every frame an admission he never meant to make.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 29,
+      "title": "The lake",
+      "storyline": "jamie",
+      "start_min": 59,
+      "normalized_time": 0.4403,
+      "characters": [
+        "Jamie",
+        "Aurelia"
+      ],
+      "description": "Jamie's manuscript blows into the lake; Aurelia wades in after it, and something unspoken shifts between them.",
+      "relationship_state": "Curious, thawing",
+      "closeness": 3,
+      "tension": 1,
+      "emotions_start": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "emotions_turn": [
+        3,
+        3,
+        3,
+        4,
+        1,
+        0,
+        1,
+        2
+      ],
+      "emotions_end": [
+        3,
+        4,
+        4,
+        3,
+        1,
+        0,
+        0,
+        1
+      ],
+      "expressed_sentiment": {
+        "Amusement": 3,
+        "Attraction": 3,
+        "Gratitude": 4
+      },
+      "audience_sentiment": {
+        "Hope": 4,
+        "Warmth": 4
+      },
+      "arc_note": "Grief recedes as longing and hope cross over it.",
+      "verdict": "She saves the book; he notices the person. The thaw begins.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 30,
+      "title": "Karl, after hours",
+      "storyline": "sarah",
+      "start_min": 61,
+      "normalized_time": 0.4552,
+      "characters": [
+        "Sarah",
+        "Karl"
+      ],
+      "description": "Working late, Sarah and Karl circle each other; the moment is there, and neither quite takes it.",
+      "relationship_state": "Hopeful, hesitant",
+      "closeness": 2,
+      "tension": 2,
+      "emotions_start": [
+        2,
+        4,
+        3,
+        2,
+        1,
+        0,
+        2,
+        3
+      ],
+      "emotions_turn": [
+        3,
+        4,
+        4,
+        2,
+        0,
+        0,
+        2,
+        3
+      ],
+      "emotions_end": [
+        3,
+        5,
+        4,
+        2,
+        0,
+        0,
+        1,
+        2
+      ],
+      "expressed_sentiment": {
+        "Hope": 4,
+        "Longing": 5,
+        "Nerves": 3
+      },
+      "audience_sentiment": {
+        "Frustration": 3,
+        "Hope": 5
+      },
+      "arc_note": "Longing widens to maximum while fear refuses to leave the band.",
+      "verdict": "Years of longing, one held breath. We are willing her to speak.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 31,
+      "title": "The chart race",
+      "storyline": "billy",
+      "start_min": 63,
+      "normalized_time": 0.4701,
+      "characters": [
+        "Billy Mack",
+        "Joe"
+      ],
+      "description": "Billy's single climbs against a boy band; he promises outrageous stunts if it reaches number one.",
+      "relationship_state": "Loyal, unthanked",
+      "closeness": 4,
+      "tension": 1,
+      "emotions_start": [
+        3,
+        1,
+        4,
+        5,
+        0,
+        0,
+        0,
+        1
+      ],
+      "emotions_turn": [
+        4,
+        1,
+        4,
+        5,
+        0,
+        0,
+        0,
+        1
+      ],
+      "emotions_end": [
+        4,
+        2,
+        5,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Hope": 4,
+        "Mischief": 5
+      },
+      "audience_sentiment": {
+        "Amusement": 5,
+        "Hope": 3
+      },
+      "arc_note": "Hope and humour together make this lane's widest band yet.",
+      "verdict": "The chorus gets a plot: will cynicism win Christmas?",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 32,
+      "title": "John asks Judy out",
+      "storyline": "john",
+      "start_min": 65,
+      "normalized_time": 0.4851,
+      "characters": [
+        "John",
+        "Judy"
+      ],
+      "description": "John finally, clumsily, asks Judy for a proper date — clothes, coffee, the works.",
+      "relationship_state": "Dating, hopeful",
+      "closeness": 4,
+      "tension": 1,
+      "emotions_start": [
+        3,
+        3,
+        3,
+        3,
+        0,
+        0,
+        1,
+        3
+      ],
+      "emotions_turn": [
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        1,
+        2
+      ],
+      "emotions_end": [
+        5,
+        4,
+        5,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Hope": 4,
+        "Joy": 4,
+        "Nerves": 3
+      },
+      "audience_sentiment": {
+        "Delight": 5
+      },
+      "arc_note": "Fear drains as joy and hope surge on her yes.",
+      "verdict": "The bravest ask in the film is also the most ordinary. That's the point.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 33,
+      "title": "Daniel and Karen talk",
+      "storyline": "daniel",
+      "start_min": 66,
+      "normalized_time": 0.4925,
+      "characters": [
+        "Daniel",
+        "Karen"
+      ],
+      "description": "Daniel confides in his friend Karen about Sam, grief, and whether love gets a second act.",
+      "relationship_state": "Confiding",
+      "closeness": 4,
+      "tension": 1,
+      "emotions_start": [
+        2,
+        3,
+        3,
+        2,
+        3,
+        0,
+        1,
+        1
+      ],
+      "emotions_turn": [
+        2,
+        3,
+        4,
+        3,
+        2,
+        0,
+        0,
+        1
+      ],
+      "emotions_end": [
+        3,
+        3,
+        4,
+        3,
+        2,
+        0,
+        0,
+        1
+      ],
+      "expressed_sentiment": {
+        "Grief": 3,
+        "Hope": 4,
+        "Humour": 3
+      },
+      "audience_sentiment": {
+        "Hope": 4,
+        "Tenderness": 4
+      },
+      "arc_note": "Grief and hope share the band evenly — the film's thesis in one scene.",
+      "verdict": "Two adults carrying losses, comparing notes. Quietly essential.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 34,
+      "title": "Colin departs",
+      "storyline": "colin",
+      "start_min": 67,
+      "normalized_time": 0.5,
+      "characters": [
+        "Colin",
+        "Tony"
+      ],
+      "description": "Colin boards for America, waving off Tony's scepticism like weather.",
+      "relationship_state": "Determined",
+      "closeness": 1,
+      "tension": 1,
+      "emotions_start": [
+        4,
+        2,
+        5,
+        4,
+        0,
+        0,
+        0,
+        2
+      ],
+      "emotions_turn": [
+        4,
+        3,
+        5,
+        5,
+        0,
+        0,
+        0,
+        2
+      ],
+      "emotions_end": [
+        4,
+        3,
+        5,
+        4,
+        0,
+        0,
+        0,
+        3
+      ],
+      "expressed_sentiment": {
+        "Confidence": 5,
+        "Hope": 5
+      },
+      "audience_sentiment": {
+        "Amusement": 5,
+        "Hope": 3
+      },
+      "arc_note": "Hope saturates; fear grows only as the plane door closes.",
+      "verdict": "Off he goes, armed with an accent and absolute certainty.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 35,
+      "title": "The office party",
+      "storyline": "harry",
+      "start_min": 69,
+      "normalized_time": 0.5149,
+      "characters": [
+        "Harry",
+        "Mia",
+        "Karen"
+      ],
+      "description": "At the Christmas party Mia dances with Harry while Karen watches from across the room, reading it perfectly.",
+      "relationship_state": "Tempted, watched",
+      "closeness": 3,
+      "tension": 4,
+      "emotions_start": [
+        3,
+        2,
+        2,
+        3,
+        0,
+        0,
+        1,
+        1
+      ],
+      "emotions_turn": [
+        2,
+        4,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "emotions_end": [
+        1,
+        3,
+        0,
+        0,
+        2,
+        1,
+        3,
+        4
+      ],
+      "expressed_sentiment": {
+        "Desire": 4,
+        "Excitement": 4
+      },
+      "audience_sentiment": {
+        "Anger": 3,
+        "Dread": 5,
+        "Protectiveness": 4
+      },
+      "arc_note": "Fear and shame overtake longing as Karen's gaze enters the frame.",
+      "verdict": "We watch Karen watch him. The audience sentiment is the scene.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 36,
+      "title": "Sarah and Karl dance",
+      "storyline": "sarah",
+      "start_min": 71,
+      "normalized_time": 0.5299,
+      "characters": [
+        "Sarah",
+        "Karl"
+      ],
+      "description": "At the same party, Karl asks Sarah to dance, then drives her home; years of waiting narrow to one doorway.",
+      "relationship_state": "Chosen, at last",
+      "closeness": 4,
+      "tension": 2,
+      "emotions_start": [
+        3,
+        5,
+        4,
+        2,
+        0,
+        0,
+        1,
+        2
+      ],
+      "emotions_turn": [
+        4,
+        5,
+        5,
+        2,
+        0,
+        0,
+        1,
+        2
+      ],
+      "emotions_end": [
+        5,
+        5,
+        5,
+        3,
+        0,
+        0,
+        0,
+        1
+      ],
+      "expressed_sentiment": {
+        "Hope": 5,
+        "Joy": 5,
+        "Longing": 5
+      },
+      "audience_sentiment": {
+        "Elation": 5,
+        "Relief": 4
+      },
+      "arc_note": "Joy, love and hope crest together — this lane's widest, brightest band.",
+      "verdict": "The surge we've waited an hour for. Hold onto it.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 37,
+      "title": "The phone rings",
+      "storyline": "sarah",
+      "start_min": 73,
+      "normalized_time": 0.5448,
+      "characters": [
+        "Sarah",
+        "Karl",
+        "Michael (phone)"
+      ],
+      "description": "At the threshold, Michael calls in crisis; Sarah takes it, and takes it, and Karl quietly leaves.",
+      "relationship_state": "Interrupted, devoted",
+      "closeness": 2,
+      "tension": 4,
+      "emotions_start": [
+        5,
+        5,
+        5,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "emotions_turn": [
+        2,
+        4,
+        2,
+        0,
+        2,
+        1,
+        2,
+        4
+      ],
+      "emotions_end": [
+        1,
+        3,
+        1,
+        0,
+        4,
+        0,
+        3,
+        3
+      ],
+      "expressed_sentiment": {
+        "Distress": 4,
+        "Duty": 5,
+        "Love": 4
+      },
+      "audience_sentiment": {
+        "Frustration": 4,
+        "Heartbreak": 5
+      },
+      "arc_note": "A collapse in real time — joy and hope drain, grief and fear refill the band.",
+      "verdict": "The cruellest cut in the film: love, interrupted by love.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 38,
+      "title": "The necklace shop",
+      "storyline": "harry",
+      "start_min": 75,
+      "normalized_time": 0.5597,
+      "characters": [
+        "Harry",
+        "Rufus"
+      ],
+      "description": "Harry buys Mia an expensive necklace while the shop assistant gift-wraps it with agonising, comic slowness.",
+      "relationship_state": "Secret purchase",
+      "closeness": 3,
+      "tension": 4,
+      "emotions_start": [
+        2,
+        3,
+        1,
+        3,
+        0,
+        1,
+        2,
+        3
+      ],
+      "emotions_turn": [
+        1,
+        3,
+        1,
+        4,
+        0,
+        2,
+        3,
+        4
+      ],
+      "emotions_end": [
+        1,
+        2,
+        0,
+        2,
+        1,
+        2,
+        4,
+        4
+      ],
+      "expressed_sentiment": {
+        "Excitement": 3,
+        "Guilt": 3,
+        "Impatience": 4
+      },
+      "audience_sentiment": {
+        "Amusement": 4,
+        "Dread": 5
+      },
+      "arc_note": "Humour spikes from the wrapping, but shame and fear own the edges.",
+      "verdict": "Farce in service of tragedy: we laugh while he digs the hole.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 39,
+      "title": "Language lessons",
+      "storyline": "jamie",
+      "start_min": 78,
+      "normalized_time": 0.5821,
+      "characters": [
+        "Jamie",
+        "Aurelia"
+      ],
+      "description": "Apart, each secretly learns the other's language — Jamie Portuguese, Aurelia English — for a conversation neither has planned.",
+      "relationship_state": "Longing, preparing",
+      "closeness": 4,
+      "tension": 1,
+      "emotions_start": [
+        3,
+        4,
+        4,
+        3,
+        1,
+        0,
+        1,
+        1
+      ],
+      "emotions_turn": [
+        3,
+        5,
+        5,
+        3,
+        1,
+        0,
+        0,
+        2
+      ],
+      "emotions_end": [
+        4,
+        5,
+        5,
+        3,
+        0,
+        0,
+        0,
+        2
+      ],
+      "expressed_sentiment": {
+        "Determination": 4,
+        "Hope": 5,
+        "Longing": 5
+      },
+      "audience_sentiment": {
+        "Hope": 5,
+        "Tenderness": 5
+      },
+      "arc_note": "Longing and hope widen together; grief has finally left this lane.",
+      "verdict": "He grows, in Dave's phrase, a little sack of balls — one verb at a time.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 40,
+      "title": "Mark, rehearsing honesty",
+      "storyline": "mark",
+      "start_min": 80,
+      "normalized_time": 0.597,
+      "characters": [
+        "Mark",
+        "Peter"
+      ],
+      "description": "Mark keeps his distance from the couple and decides the only honest move left is to say it once, then stop.",
+      "relationship_state": "Resolved, aching",
+      "closeness": 2,
+      "tension": 3,
+      "emotions_start": [
+        1,
+        4,
+        2,
+        1,
+        2,
+        0,
+        3,
+        2
+      ],
+      "emotions_turn": [
+        1,
+        4,
+        3,
+        1,
+        2,
+        0,
+        3,
+        3
+      ],
+      "emotions_end": [
+        2,
+        4,
+        3,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "expressed_sentiment": {
+        "Longing": 4,
+        "Resolve": 3,
+        "Shame": 3
+      },
+      "audience_sentiment": {
+        "Apprehension": 4,
+        "Sympathy": 4
+      },
+      "arc_note": "Longing holds steady while hope — of relief, not success — grows.",
+      "verdict": "A man planning the most romantic and least appropriate gesture available.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 41,
+      "title": "Natalie's card",
+      "storyline": "david",
+      "start_min": 82,
+      "normalized_time": 0.6119,
+      "characters": [
+        "David",
+        "Natalie (card)"
+      ],
+      "description": "David reads Natalie's Christmas card and understands, late, what he threw away.",
+      "relationship_state": "Regretful, searching",
+      "closeness": 3,
+      "tension": 2,
+      "emotions_start": [
+        1,
+        4,
+        2,
+        0,
+        2,
+        1,
+        3,
+        1
+      ],
+      "emotions_turn": [
+        2,
+        4,
+        3,
+        1,
+        1,
+        0,
+        3,
+        1
+      ],
+      "emotions_end": [
+        3,
+        4,
+        4,
+        2,
+        1,
+        0,
+        2,
+        2
+      ],
+      "expressed_sentiment": {
+        "Hope": 3,
+        "Longing": 4,
+        "Regret": 4
+      },
+      "audience_sentiment": {
+        "Hope": 4,
+        "Impatience": 3
+      },
+      "arc_note": "Shame narrows as hope widens — regret converting into resolve.",
+      "verdict": "The card does what courage should have. Now he has to move.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 42,
+      "title": "Rehearsing for Joanna",
+      "storyline": "daniel",
+      "start_min": 84,
+      "normalized_time": 0.6269,
+      "characters": [
+        "Daniel",
+        "Sam"
+      ],
+      "description": "Sam practises drums obsessively for the concert; Daniel watches his son aim his whole heart at one song.",
+      "relationship_state": "Allies",
+      "closeness": 5,
+      "tension": 1,
+      "emotions_start": [
+        3,
+        4,
+        5,
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      "emotions_turn": [
+        4,
+        4,
+        5,
+        3,
+        1,
+        0,
+        0,
+        2
+      ],
+      "emotions_end": [
+        4,
+        5,
+        5,
+        2,
+        1,
+        0,
+        0,
+        3
+      ],
+      "expressed_sentiment": {
+        "Determination": 5,
+        "Hope": 5
+      },
+      "audience_sentiment": {
+        "Hope": 5,
+        "Nerves": 3
+      },
+      "arc_note": "Hope saturates; fear rises as the concert approaches.",
+      "verdict": "First love with a deadline. The drums are a countdown.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 43,
+      "title": "Cue cards",
+      "storyline": "mark",
+      "start_min": 86,
+      "normalized_time": 0.6418,
+      "characters": [
+        "Mark",
+        "Juliet"
+      ],
+      "description": "On Christmas Eve Mark stands at Juliet's door with handwritten cards, says everything, asks for nothing, and walks away.",
+      "relationship_state": "Confessed, letting go",
+      "closeness": 3,
+      "tension": 3,
+      "emotions_start": [
+        1,
+        5,
+        2,
+        1,
+        2,
+        0,
+        3,
+        4
+      ],
+      "emotions_turn": [
+        2,
+        5,
+        2,
+        2,
+        2,
+        0,
+        2,
+        3
+      ],
+      "emotions_end": [
+        3,
+        4,
+        3,
+        1,
+        3,
+        0,
+        1,
+        1
+      ],
+      "expressed_sentiment": {
+        "Courage": 4,
+        "Grief": 3,
+        "Love": 5
+      },
+      "audience_sentiment": {
+        "Ache": 5,
+        "Admiration": 4,
+        "Unease": 3
+      },
+      "arc_note": "Fear drains as he speaks; grief and a small, real joy remain.",
+      "verdict": "Beautiful and boundary-crossing at once — the film knows, and so do we.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 44,
+      "title": "Jamie goes back",
+      "storyline": "jamie",
+      "start_min": 88,
+      "normalized_time": 0.6567,
+      "characters": [
+        "Jamie",
+        "his family"
+      ],
+      "description": "Home for Christmas, Jamie can't settle; he leaves the family table and heads for the airport and Marseille.",
+      "relationship_state": "Committed, in motion",
+      "closeness": 4,
+      "tension": 2,
+      "emotions_start": [
+        2,
+        4,
+        3,
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "emotions_turn": [
+        3,
+        5,
+        4,
+        2,
+        0,
+        0,
+        0,
+        3
+      ],
+      "emotions_end": [
+        3,
+        5,
+        5,
+        3,
+        0,
+        0,
+        0,
+        3
+      ],
+      "expressed_sentiment": {
+        "Longing": 5,
+        "Resolve": 5
+      },
+      "audience_sentiment": {
+        "Elation": 4,
+        "Hope": 5
+      },
+      "arc_note": "Hope surges past fear as he commits to the journey.",
+      "verdict": "The retreat is over. Watch him choose, out loud, in public.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 45,
+      "title": "Number one, alone",
+      "storyline": "billy",
+      "start_min": 90,
+      "normalized_time": 0.6716,
+      "characters": [
+        "Billy Mack",
+        "Joe"
+      ],
+      "description": "Billy tops the chart and is invited to a star's party — then realises he'd rather be with Joe.",
+      "relationship_state": "Chooses Joe",
+      "closeness": 5,
+      "tension": 0,
+      "emotions_start": [
+        5,
+        1,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_turn": [
+        4,
+        2,
+        3,
+        3,
+        1,
+        0,
+        1,
+        0
+      ],
+      "emotions_end": [
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Gratitude": 4,
+        "Loneliness": 3,
+        "Triumph": 5
+      },
+      "audience_sentiment": {
+        "Delight": 4,
+        "Warmth": 5
+      },
+      "arc_note": "Joy dips into loneliness, then love — loyalty — refills the band.",
+      "verdict": "The chorus learns the thesis: the hit was never the point.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 46,
+      "title": "The necklace discovery",
+      "storyline": "harry",
+      "start_min": 92,
+      "normalized_time": 0.6866,
+      "characters": [
+        "Karen",
+        "Harry"
+      ],
+      "description": "Karen finds the necklace's box, then opens her own present — a CD — and understands everything in silence.",
+      "relationship_state": "Exposed",
+      "closeness": 2,
+      "tension": 5,
+      "emotions_start": [
+        3,
+        3,
+        3,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "emotions_turn": [
+        1,
+        2,
+        1,
+        0,
+        3,
+        2,
+        2,
+        3
+      ],
+      "emotions_end": [
+        0,
+        2,
+        0,
+        0,
+        5,
+        3,
+        2,
+        2
+      ],
+      "expressed_sentiment": {
+        "Grief": 5,
+        "Restraint": 5,
+        "Shock": 4
+      },
+      "audience_sentiment": {
+        "Anger": 4,
+        "Heartbreak": 5
+      },
+      "arc_note": "The band turns cold: grief floods, joy and hope are extinguished.",
+      "verdict": "The film's finest acting, in a bedroom, alone, to a Joni Mitchell record.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 47,
+      "title": "Wisconsin",
+      "storyline": "colin",
+      "start_min": 95,
+      "normalized_time": 0.709,
+      "characters": [
+        "Colin",
+        "Stacey",
+        "Jeannie",
+        "Carol-Anne"
+      ],
+      "description": "In a Wisconsin bar, Colin's accent works exactly as prophesied; three women invite him home.",
+      "relationship_state": "Desired, triumphant",
+      "closeness": 3,
+      "tension": 0,
+      "emotions_start": [
+        4,
+        3,
+        5,
+        4,
+        0,
+        0,
+        0,
+        2
+      ],
+      "emotions_turn": [
+        5,
+        4,
+        5,
+        5,
+        0,
+        0,
+        0,
+        1
+      ],
+      "emotions_end": [
+        5,
+        4,
+        5,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Confidence": 5,
+        "Desire": 4,
+        "Joy": 5
+      },
+      "audience_sentiment": {
+        "Amusement": 5,
+        "Delight": 4,
+        "Disbelief": 5
+      },
+      "arc_note": "Every warm emotion at maximum; fear exits entirely.",
+      "verdict": "The joke pays off so completely it becomes sincere.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 48,
+      "title": "A proper date",
+      "storyline": "john",
+      "start_min": 97,
+      "normalized_time": 0.7239,
+      "characters": [
+        "John",
+        "Judy"
+      ],
+      "description": "Clothed, at a table, John and Judy kiss — the most conventional scene in the film, earned the strangest way.",
+      "relationship_state": "Together",
+      "closeness": 5,
+      "tension": 0,
+      "emotions_start": [
+        4,
+        4,
+        4,
+        3,
+        0,
+        0,
+        0,
+        1
+      ],
+      "emotions_turn": [
+        5,
+        5,
+        4,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_end": [
+        5,
+        5,
+        5,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Joy": 5,
+        "Love": 5
+      },
+      "audience_sentiment": {
+        "Delight": 5,
+        "Warmth": 5
+      },
+      "arc_note": "A full, warm band with nothing cold in it at all.",
+      "verdict": "No obstacles, no triangles: proof the film can do simple.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 49,
+      "title": "Searching Wandsworth",
+      "storyline": "david",
+      "start_min": 99,
+      "normalized_time": 0.7388,
+      "characters": [
+        "David",
+        "carol singers",
+        "Natalie"
+      ],
+      "description": "David knocks on doors along Natalie's street, singing carols at strangers, until he finds her family.",
+      "relationship_state": "Searching, humbled",
+      "closeness": 4,
+      "tension": 2,
+      "emotions_start": [
+        2,
+        4,
+        3,
+        3,
+        0,
+        0,
+        2,
+        3
+      ],
+      "emotions_turn": [
+        3,
+        4,
+        4,
+        4,
+        0,
+        0,
+        2,
+        2
+      ],
+      "emotions_end": [
+        4,
+        5,
+        5,
+        3,
+        0,
+        0,
+        1,
+        2
+      ],
+      "expressed_sentiment": {
+        "Hope": 4,
+        "Humility": 4,
+        "Longing": 5
+      },
+      "audience_sentiment": {
+        "Amusement": 4,
+        "Hope": 5
+      },
+      "arc_note": "Hope widens door by door; shame shrinks as he persists.",
+      "verdict": "The Prime Minister, door to door, like everyone else who messed up.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 50,
+      "title": "The school concert",
+      "storyline": "daniel",
+      "start_min": 101,
+      "normalized_time": 0.7537,
+      "characters": [
+        "Sam",
+        "Joanna",
+        "Daniel"
+      ],
+      "description": "Joanna sings, Sam drums his heart out behind her, and Daniel watches from the audience, undone.",
+      "relationship_state": "Brave, together",
+      "closeness": 5,
+      "tension": 1,
+      "emotions_start": [
+        3,
+        5,
+        5,
+        1,
+        1,
+        0,
+        0,
+        3
+      ],
+      "emotions_turn": [
+        5,
+        5,
+        5,
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      "emotions_end": [
+        5,
+        5,
+        4,
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "expressed_sentiment": {
+        "Joy": 5,
+        "Love": 5,
+        "Pride": 5
+      },
+      "audience_sentiment": {
+        "Elation": 5,
+        "Tears": 4
+      },
+      "arc_note": "Joy and love crest together; grief threads through, for Joanna the mother.",
+      "verdict": "The concert is the film's engine room: every storyline passes through it.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 51,
+      "title": "Christmas with Michael",
+      "storyline": "sarah",
+      "start_min": 103,
+      "normalized_time": 0.7687,
+      "characters": [
+        "Sarah",
+        "Michael"
+      ],
+      "description": "Sarah spends Christmas with her brother in care; Karl is gone, and she chooses, again, to be there.",
+      "relationship_state": "Devoted, letting go",
+      "closeness": 5,
+      "tension": 1,
+      "emotions_start": [
+        2,
+        4,
+        2,
+        1,
+        3,
+        0,
+        1,
+        1
+      ],
+      "emotions_turn": [
+        3,
+        5,
+        2,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      "emotions_end": [
+        3,
+        5,
+        3,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Acceptance": 4,
+        "Grief": 3,
+        "Love": 5
+      },
+      "audience_sentiment": {
+        "Sorrow": 4,
+        "Tenderness": 5
+      },
+      "arc_note": "Love leads, grief beside it — neither cancels the other.",
+      "verdict": "The one storyline the film refuses to fix. It honours her instead.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 52,
+      "title": "Karen confronts Harry",
+      "storyline": "harry",
+      "start_min": 105,
+      "normalized_time": 0.7836,
+      "characters": [
+        "Karen",
+        "Harry"
+      ],
+      "description": "After the concert Karen asks Harry directly what the necklace meant, and what their marriage is now.",
+      "relationship_state": "Confronted, contrite",
+      "closeness": 2,
+      "tension": 5,
+      "emotions_start": [
+        0,
+        2,
+        1,
+        0,
+        4,
+        3,
+        2,
+        2
+      ],
+      "emotions_turn": [
+        0,
+        2,
+        1,
+        0,
+        4,
+        4,
+        4,
+        2
+      ],
+      "emotions_end": [
+        0,
+        2,
+        1,
+        0,
+        4,
+        2,
+        5,
+        2
+      ],
+      "expressed_sentiment": {
+        "Anger": 4,
+        "Grief": 4,
+        "Shame": 5
+      },
+      "audience_sentiment": {
+        "Anger": 4,
+        "Sorrow": 5
+      },
+      "arc_note": "Shame surges to maximum; the band is all cold colours.",
+      "verdict": "No shouting, no scene — just the arithmetic of betrayal, done aloud.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 53,
+      "title": "The proposal",
+      "storyline": "jamie",
+      "start_min": 107,
+      "normalized_time": 0.7985,
+      "characters": [
+        "Jamie",
+        "Aurelia",
+        "her family"
+      ],
+      "description": "In a Marseille restaurant, in front of her whole family, Jamie proposes in broken Portuguese — and Aurelia answers in broken English.",
+      "relationship_state": "Committed",
+      "closeness": 5,
+      "tension": 1,
+      "emotions_start": [
+        3,
+        5,
+        4,
+        3,
+        0,
+        0,
+        0,
+        4
+      ],
+      "emotions_turn": [
+        4,
+        5,
+        5,
+        4,
+        0,
+        0,
+        0,
+        3
+      ],
+      "emotions_end": [
+        5,
+        5,
+        5,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Courage": 5,
+        "Joy": 5,
+        "Love": 5
+      },
+      "audience_sentiment": {
+        "Elation": 5,
+        "Tears": 4
+      },
+      "arc_note": "Fear drains as joy, love, hope and humour all hit maximum together.",
+      "verdict": "The betrayed man, speaking badly and meaning it completely. Balls: grown.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 54,
+      "title": "Backstage, then the curtain",
+      "storyline": "david",
+      "start_min": 110,
+      "normalized_time": 0.8209,
+      "characters": [
+        "David",
+        "Natalie"
+      ],
+      "description": "David and Natalie kiss backstage at the concert — as the curtain rises on them in front of everyone.",
+      "relationship_state": "Together, public",
+      "closeness": 5,
+      "tension": 1,
+      "emotions_start": [
+        3,
+        5,
+        4,
+        2,
+        0,
+        0,
+        1,
+        2
+      ],
+      "emotions_turn": [
+        5,
+        5,
+        5,
+        3,
+        0,
+        0,
+        1,
+        1
+      ],
+      "emotions_end": [
+        5,
+        5,
+        5,
+        5,
+        0,
+        0,
+        2,
+        1
+      ],
+      "expressed_sentiment": {
+        "Joy": 5,
+        "Love": 5,
+        "Relief": 4
+      },
+      "audience_sentiment": {
+        "Amusement": 4,
+        "Elation": 5
+      },
+      "arc_note": "Joy and love crest; embarrassment adds the humour spike at the end.",
+      "verdict": "Private feeling, public office: the curtain is the joke and the point.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 55,
+      "title": "The airport chase",
+      "storyline": "daniel",
+      "start_min": 112,
+      "normalized_time": 0.8358,
+      "characters": [
+        "Sam",
+        "Joanna",
+        "Daniel"
+      ],
+      "description": "Sam races through Heathrow security to tell Joanna he loves her before her flight; Daniel runs interference.",
+      "relationship_state": "Brave, together",
+      "closeness": 5,
+      "tension": 2,
+      "emotions_start": [
+        3,
+        5,
+        4,
+        2,
+        1,
+        0,
+        0,
+        4
+      ],
+      "emotions_turn": [
+        4,
+        5,
+        5,
+        3,
+        0,
+        1,
+        0,
+        4
+      ],
+      "emotions_end": [
+        5,
+        5,
+        5,
+        4,
+        0,
+        0,
+        0,
+        1
+      ],
+      "expressed_sentiment": {
+        "Courage": 5,
+        "Love": 5,
+        "Urgency": 5
+      },
+      "audience_sentiment": {
+        "Elation": 5,
+        "Nerves": 4
+      },
+      "arc_note": "Fear rides high until the kiss, then joy takes the whole band.",
+      "verdict": "Everyone runs at the end of this film; Sam runs hardest.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 56,
+      "title": "Colin returns, with Harriet",
+      "storyline": "colin",
+      "start_min": 114,
+      "normalized_time": 0.8507,
+      "characters": [
+        "Colin",
+        "Harriet",
+        "Tony"
+      ],
+      "description": "Colin comes home with Harriet — and introduces Tony to her sister. Vindication, complete.",
+      "relationship_state": "Triumphant, together",
+      "closeness": 4,
+      "tension": 0,
+      "emotions_start": [
+        5,
+        4,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_turn": [
+        5,
+        4,
+        5,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_end": [
+        5,
+        5,
+        5,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Joy": 5,
+        "Triumph": 5
+      },
+      "audience_sentiment": {
+        "Amusement": 5,
+        "Delight": 4
+      },
+      "arc_note": "Maximum warmth across the board; nothing cold survives.",
+      "verdict": "The silliest lane ends with the broadest grin in the film.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 57,
+      "title": "Christmas with Joe",
+      "storyline": "billy",
+      "start_min": 116,
+      "normalized_time": 0.8657,
+      "characters": [
+        "Billy Mack",
+        "Joe"
+      ],
+      "description": "Billy spends Christmas with Joe, admits what the friendship means, and they get cheerfully drunk.",
+      "relationship_state": "Grateful, chosen family",
+      "closeness": 5,
+      "tension": 0,
+      "emotions_start": [
+        4,
+        3,
+        3,
+        4,
+        1,
+        0,
+        1,
+        0
+      ],
+      "emotions_turn": [
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_end": [
+        5,
+        5,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Gratitude": 5,
+        "Humour": 5,
+        "Love": 4
+      },
+      "audience_sentiment": {
+        "Delight": 4,
+        "Warmth": 5
+      },
+      "arc_note": "Love widens to match the humour — Billy finally says it straight.",
+      "verdict": "The chorus sings the thesis one last time: love, actually, is this too.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 58,
+      "title": "John and Judy, one month on",
+      "storyline": "john",
+      "start_min": 118,
+      "normalized_time": 0.8806,
+      "characters": [
+        "John",
+        "Judy"
+      ],
+      "description": "At Heathrow a month later, John and Judy are simply, happily a couple.",
+      "relationship_state": "Together",
+      "closeness": 5,
+      "tension": 0,
+      "emotions_start": [
+        5,
+        5,
+        4,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_turn": [
+        5,
+        5,
+        5,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_end": [
+        5,
+        5,
+        5,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Joy": 5,
+        "Love": 5
+      },
+      "audience_sentiment": {
+        "Warmth": 5
+      },
+      "arc_note": "A steady, full band — the river at its calmest and widest.",
+      "verdict": "The lane that never hurt anyone. A control group for happiness.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 59,
+      "title": "Mark at the airport",
+      "storyline": "mark",
+      "start_min": 119,
+      "normalized_time": 0.8881,
+      "characters": [
+        "Mark",
+        "Juliet",
+        "Peter"
+      ],
+      "description": "Juliet kisses Mark on the cheek in greeting; he smiles, and lets the moment be only that.",
+      "relationship_state": "Letting go",
+      "closeness": 3,
+      "tension": 1,
+      "emotions_start": [
+        3,
+        4,
+        3,
+        1,
+        2,
+        0,
+        1,
+        1
+      ],
+      "emotions_turn": [
+        4,
+        4,
+        3,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "emotions_end": [
+        4,
+        3,
+        4,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Acceptance": 4,
+        "Joy": 3,
+        "Love": 4
+      },
+      "audience_sentiment": {
+        "Relief": 4,
+        "Tenderness": 4
+      },
+      "arc_note": "Grief and shame narrow; hope, of a general kind, widens.",
+      "verdict": "Not cured, not rewarded — just able to stand in the same room. Growth.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 60,
+      "title": "Harry comes home",
+      "storyline": "harry",
+      "start_min": 121,
+      "normalized_time": 0.903,
+      "characters": [
+        "Harry",
+        "Karen",
+        "the children"
+      ],
+      "description": "Karen greets Harry at Heathrow with the children; the embrace is real, and so is the distance inside it.",
+      "relationship_state": "Unresolved repair",
+      "closeness": 3,
+      "tension": 3,
+      "emotions_start": [
+        2,
+        3,
+        2,
+        1,
+        3,
+        1,
+        3,
+        2
+      ],
+      "emotions_turn": [
+        3,
+        3,
+        2,
+        2,
+        3,
+        0,
+        2,
+        2
+      ],
+      "emotions_end": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        0,
+        2,
+        1
+      ],
+      "expressed_sentiment": {
+        "Grief": 3,
+        "Love": 3,
+        "Shame": 3
+      },
+      "audience_sentiment": {
+        "Sorrow": 4,
+        "Uncertainty": 5
+      },
+      "arc_note": "Warm and cold colours share the band to the last frame of this lane.",
+      "verdict": "The only ending the film leaves open — deliberately, and honestly.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 61,
+      "title": "Jamie and Aurelia, one month on",
+      "storyline": "jamie",
+      "start_min": 123,
+      "normalized_time": 0.9179,
+      "characters": [
+        "Jamie",
+        "Aurelia"
+      ],
+      "description": "Aurelia arrives at Heathrow into Jamie's arms, the two of them now fluent in each other.",
+      "relationship_state": "Together",
+      "closeness": 5,
+      "tension": 0,
+      "emotions_start": [
+        5,
+        5,
+        5,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_turn": [
+        5,
+        5,
+        5,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_end": [
+        5,
+        5,
+        5,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Joy": 5,
+        "Love": 5
+      },
+      "audience_sentiment": {
+        "Elation": 5,
+        "Warmth": 5
+      },
+      "arc_note": "The widest warm band in Jamie's lane — grief fully gone.",
+      "verdict": "Betrayal to this, in five weeks and two languages.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 62,
+      "title": "David and Natalie, one month on",
+      "storyline": "david",
+      "start_min": 125,
+      "normalized_time": 0.9328,
+      "characters": [
+        "David",
+        "Natalie"
+      ],
+      "description": "Natalie meets David at arrivals and launches herself at him, protocol be damned.",
+      "relationship_state": "Together",
+      "closeness": 5,
+      "tension": 0,
+      "emotions_start": [
+        5,
+        5,
+        5,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_turn": [
+        5,
+        5,
+        5,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_end": [
+        5,
+        5,
+        5,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Joy": 5,
+        "Love": 5
+      },
+      "audience_sentiment": {
+        "Delight": 5
+      },
+      "arc_note": "Every warm emotion at maximum — the river at full flood.",
+      "verdict": "The hug the opening promised, delivered by the narrator himself.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 63,
+      "title": "Daniel meets Carol",
+      "storyline": "daniel",
+      "start_min": 127,
+      "normalized_time": 0.9478,
+      "characters": [
+        "Daniel",
+        "Carol",
+        "Sam"
+      ],
+      "description": "Waiting with Sam, Daniel meets Carol — a spark, a shared joke, the first hint of a second act.",
+      "relationship_state": "New beginning",
+      "closeness": 3,
+      "tension": 0,
+      "emotions_start": [
+        4,
+        3,
+        4,
+        3,
+        1,
+        0,
+        0,
+        1
+      ],
+      "emotions_turn": [
+        4,
+        4,
+        5,
+        4,
+        1,
+        0,
+        0,
+        0
+      ],
+      "emotions_end": [
+        5,
+        4,
+        5,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Attraction": 4,
+        "Hope": 5,
+        "Joy": 4
+      },
+      "audience_sentiment": {
+        "Hope": 5,
+        "Warmth": 5
+      },
+      "arc_note": "The last trace of grief leaves the band as hope saturates.",
+      "verdict": "Grief's lane ends in hope, which is the film's whole argument.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    },
+    {
+      "id": 64,
+      "title": "Heathrow, everyone",
+      "storyline": "billy",
+      "start_min": 129,
+      "normalized_time": 0.9627,
+      "characters": [
+        "Everyone"
+      ],
+      "description": "The arrivals hall fills with every storyline at once — embraces in every direction as the film lets go.",
+      "relationship_state": "Everyone, arriving",
+      "closeness": 5,
+      "tension": 0,
+      "emotions_start": [
+        5,
+        5,
+        5,
+        4,
+        1,
+        0,
+        0,
+        0
+      ],
+      "emotions_turn": [
+        5,
+        5,
+        5,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emotions_end": [
+        5,
+        5,
+        5,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expressed_sentiment": {
+        "Hope": 5,
+        "Joy": 5,
+        "Love": 5
+      },
+      "audience_sentiment": {
+        "Elation": 5,
+        "Tears": 3,
+        "Warmth": 5
+      },
+      "arc_note": "Total intensity peaks at the close — the Minard band, swollen with everyone home.",
+      "verdict": "The river reaches the sea: every band, every colour, at full width.",
+      "confidence": {
+        "level": null,
+        "basis": "not recorded in dataset 1.1.0"
+      }
+    }
+  ]
+}

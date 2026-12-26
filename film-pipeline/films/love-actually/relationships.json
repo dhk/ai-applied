@@ -1,0 +1,643 @@
+{
+  "film_id": "love-actually",
+  "dataset_version": "1.2.0",
+  "codebook_version": "0.9.0",
+  "baseline_note": "Baseline is the original 22-character grid as first posted on Dec 25. All 30 characters appear in the theatrical cut per the source data, so no edge needs evidence. Deleted-scene and fan-edit ties live in love-actually-relationship-map/extras/.",
+  "characters": [
+    {
+      "id": "David",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "david"
+    },
+    {
+      "id": "Natalie",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "david"
+    },
+    {
+      "id": "Karen",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "harry"
+    },
+    {
+      "id": "Harry",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "harry"
+    },
+    {
+      "id": "Mia",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "harry"
+    },
+    {
+      "id": "Daniel",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "daniel"
+    },
+    {
+      "id": "Sam",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "daniel"
+    },
+    {
+      "id": "Joanna",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "daniel"
+    },
+    {
+      "id": "Carol",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "daniel"
+    },
+    {
+      "id": "Sarah",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "sarah"
+    },
+    {
+      "id": "Karl",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "sarah"
+    },
+    {
+      "id": "Juliet",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "mark"
+    },
+    {
+      "id": "Peter",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "mark"
+    },
+    {
+      "id": "Mark",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "mark"
+    },
+    {
+      "id": "Jamie",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "jamie"
+    },
+    {
+      "id": "Aurélia",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "jamie"
+    },
+    {
+      "id": "John",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "john"
+    },
+    {
+      "id": "Judy",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "john"
+    },
+    {
+      "id": "Colin",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "colin"
+    },
+    {
+      "id": "Tony",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "colin"
+    },
+    {
+      "id": "Billy",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "billy"
+    },
+    {
+      "id": "Joe",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "billy"
+    },
+    {
+      "id": "Rufus",
+      "in_baseline": false,
+      "in_cut_coded": true,
+      "storyline": "harry"
+    },
+    {
+      "id": "Michael",
+      "in_baseline": false,
+      "in_cut_coded": true,
+      "storyline": "sarah"
+    },
+    {
+      "id": "Bernie",
+      "in_baseline": false,
+      "in_cut_coded": true
+    },
+    {
+      "id": "Daisy",
+      "in_baseline": false,
+      "in_cut_coded": true
+    },
+    {
+      "id": "Annie",
+      "in_baseline": false,
+      "in_cut_coded": true
+    },
+    {
+      "id": "President",
+      "in_baseline": false,
+      "in_cut_coded": true,
+      "storyline": "david"
+    },
+    {
+      "id": "Jamie's ex",
+      "in_baseline": false,
+      "in_cut_coded": true,
+      "storyline": "jamie"
+    },
+    {
+      "id": "Stacey",
+      "in_baseline": false,
+      "in_cut_coded": true,
+      "storyline": "colin"
+    }
+  ],
+  "sources": [],
+  "edges": [
+    {
+      "a": "David",
+      "b": "Natalie",
+      "types": [
+        "romance"
+      ],
+      "description": "Prime Minister and the Downing Street staffer he falls for at first sight, loses to a misunderstanding, then finds again door to door on Christmas Eve.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "David",
+      "b": "Karen",
+      "types": [
+        "family"
+      ],
+      "description": "Brother and sister — she is the one person who can tease the Prime Minister and mean it as care.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "David",
+      "b": "Harry",
+      "types": [
+        "family"
+      ],
+      "description": "In-laws: Harry is married to David's sister Karen, which puts the necklace inside the Prime Minister's family too.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "Karen",
+      "b": "Harry",
+      "types": [
+        "romance"
+      ],
+      "description": "Married, with Bernie and Daisy; the necklace missing from her Christmas present tells Karen what Harry has done.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "Karen",
+      "b": "Daniel",
+      "types": [
+        "friendship"
+      ],
+      "description": "Old friends who tell each other the truth — Daniel about grief and Sam, Karen about Harry.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "Harry",
+      "b": "Mia",
+      "types": [
+        "flirtation",
+        "work"
+      ],
+      "description": "Boss and secretary; convivial flirtation becomes a proposition and a secret necklace, and Karen finds the empty box.",
+      "in_cut_coded": true,
+      "status": "changed",
+      "baseline_types": [
+        "flirtation"
+      ],
+      "note": "She is his secretary — the affair runs through the office."
+    },
+    {
+      "a": "Harry",
+      "b": "Sarah",
+      "types": [
+        "work"
+      ],
+      "description": "Boss and employee at the same agency; he knows about Karl and pushes her, kindly and bluntly, to act.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "Harry",
+      "b": "Karl",
+      "types": [
+        "work"
+      ],
+      "description": "Boss and employee; Karl is the man Sarah loves, which Harry knows before Karl does.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "Daniel",
+      "b": "Sam",
+      "types": [
+        "family"
+      ],
+      "description": "Stepfather and stepson, newly alone after Sam's mother dies; Daniel backs Sam's pursuit of Joanna rather than just sharing the grief.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "Daniel",
+      "b": "Carol",
+      "types": [
+        "romance"
+      ],
+      "description": "A brief school-concert meeting with another parent that hints Daniel's life might restart.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "Sam",
+      "b": "Joanna",
+      "types": [
+        "romance",
+        "unrequited"
+      ],
+      "description": "Schoolboy love at a distance: he learns drums to be seen by her, then runs through Heathrow to say goodbye before she flies home.",
+      "in_cut_coded": true,
+      "status": "changed",
+      "baseline_types": [
+        "romance"
+      ],
+      "note": "Starts unrequited, ends in a kiss at Heathrow — recategorised to romance, with unrequited kept as where it begins."
+    },
+    {
+      "a": "Sarah",
+      "b": "Karl",
+      "types": [
+        "romance",
+        "work"
+      ],
+      "description": "Years of silent office longing become one interrupted night; her brother's calls end it, and they settle back into being almost-colleagues.",
+      "in_cut_coded": true,
+      "status": "changed",
+      "baseline_types": [
+        "romance"
+      ],
+      "note": "Colleagues first; the romance has to survive the office."
+    },
+    {
+      "a": "Juliet",
+      "b": "Peter",
+      "types": [
+        "romance"
+      ],
+      "description": "Newly married; their wedding opens the film's web of friendships, and Peter never learns what Mark feels.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "Juliet",
+      "b": "Mark",
+      "types": [
+        "unrequited"
+      ],
+      "description": "Mark loves his best friend's wife in silence, confesses with cue cards on her doorstep, then lets her go.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "Juliet",
+      "b": "Jamie",
+      "types": [
+        "friendship"
+      ],
+      "description": "Friends in the Peter-and-Mark circle, connected mostly through the wedding and the group.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "Peter",
+      "b": "Mark",
+      "types": [
+        "friendship"
+      ],
+      "description": "Best friends since childhood; Mark was best man and filmed the wedding, which is exactly how his secret stays hidden.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "Peter",
+      "b": "Jamie",
+      "types": [
+        "friendship"
+      ],
+      "description": "Old friends in the same circle; Jamie's betrayal and flight to France happen just outside Peter's wedding story.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "Mark",
+      "b": "Jamie",
+      "types": [
+        "friendship"
+      ],
+      "description": "Old friends in the same wedding circle, each carrying a love problem the other cannot fix.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "Jamie",
+      "b": "Aurélia",
+      "types": [
+        "romance"
+      ],
+      "description": "Writer and housekeeper in France who share no language; he learns Portuguese and proposes in her family's restaurant.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "John",
+      "b": "Judy",
+      "types": [
+        "romance"
+      ],
+      "description": "Stand-ins who meet naked on a film set and court each other with complete politeness — the shyest romance in the film.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "John",
+      "b": "Tony",
+      "types": [
+        "work"
+      ],
+      "description": "Workmates on the film set where John is a stand-in.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "Judy",
+      "b": "Tony",
+      "types": [
+        "work"
+      ],
+      "description": "Workmates on the film set where Judy is a stand-in.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "Colin",
+      "b": "Tony",
+      "types": [
+        "friendship"
+      ],
+      "description": "Flatmates; Tony hears Colin's Wisconsin theory, then watches him actually go.",
+      "in_cut_coded": true,
+      "status": "baseline"
+    },
+    {
+      "a": "Billy",
+      "b": "Joe",
+      "types": [
+        "friendship",
+        "work"
+      ],
+      "description": "Washed-up rocker and his manager; Joe is who Billy chooses to spend Christmas with, and it is the film's truest love story.",
+      "in_cut_coded": true,
+      "status": "changed",
+      "baseline_types": [
+        "friendship"
+      ],
+      "note": "Manager and act, as well as chosen family."
+    },
+    {
+      "a": "Sarah",
+      "b": "Mia",
+      "types": [
+        "work"
+      ],
+      "description": "Same office; Mia's confidence with Harry is the opposite of Sarah's silence with Karl.",
+      "in_cut_coded": true,
+      "status": "added",
+      "note": "Same office."
+    },
+    {
+      "a": "Karl",
+      "b": "Mia",
+      "types": [
+        "work"
+      ],
+      "description": "Same office; both are on the receiving end of someone else's office longing.",
+      "in_cut_coded": true,
+      "status": "added",
+      "note": "Same office."
+    },
+    {
+      "a": "Rufus",
+      "b": "Harry",
+      "types": [
+        "work"
+      ],
+      "description": "The jewellery counter: Rufus gift-wraps the necklace so elaborately that Harry nearly gets caught buying it.",
+      "in_cut_coded": true,
+      "status": "added",
+      "note": "The jewellery counter: Rufus gift-wraps the necklace."
+    },
+    {
+      "a": "Rufus",
+      "b": "Sam",
+      "types": [
+        "friendship"
+      ],
+      "description": "Airport security: Rufus creates the distraction that lets Sam run to Joanna's gate.",
+      "in_cut_coded": true,
+      "status": "added",
+      "note": "A helping hand at airport security."
+    },
+    {
+      "a": "Rufus",
+      "b": "Daniel",
+      "types": [
+        "friendship"
+      ],
+      "description": "A helping hand at the airport while Sam makes his run to the gate.",
+      "in_cut_coded": true,
+      "status": "added",
+      "note": "A helping hand while Sam makes his run."
+    },
+    {
+      "a": "Sarah",
+      "b": "Michael",
+      "types": [
+        "family"
+      ],
+      "description": "Siblings; his illness and her care for him are why Sarah keeps leaving Karl.",
+      "in_cut_coded": true,
+      "status": "added",
+      "note": "Her brother, who lives in care — the call that ends the Karl night."
+    },
+    {
+      "a": "Karen",
+      "b": "Bernie",
+      "types": [
+        "family"
+      ],
+      "description": "Mother and son — one of the two children whose Christmas Karen keeps normal while her marriage cracks.",
+      "in_cut_coded": true,
+      "status": "added",
+      "note": "Karen and Harry's son."
+    },
+    {
+      "a": "Harry",
+      "b": "Bernie",
+      "types": [
+        "family"
+      ],
+      "description": "Father and son; Bernie is part of what Harry stands to lose, whether he has reckoned with it or not.",
+      "in_cut_coded": true,
+      "status": "added",
+      "note": "Karen and Harry's son."
+    },
+    {
+      "a": "Karen",
+      "b": "Daisy",
+      "types": [
+        "family"
+      ],
+      "description": "Mother and daughter; Daisy is part of the family Christmas Karen protects even after the necklace.",
+      "in_cut_coded": true,
+      "status": "added",
+      "note": "Karen and Harry's daughter."
+    },
+    {
+      "a": "Harry",
+      "b": "Daisy",
+      "types": [
+        "family"
+      ],
+      "description": "Father and daughter; Daisy is part of what his flirtation with Mia puts at risk.",
+      "in_cut_coded": true,
+      "status": "added",
+      "note": "Karen and Harry's daughter."
+    },
+    {
+      "a": "Bernie",
+      "b": "Daisy",
+      "types": [
+        "family"
+      ],
+      "description": "Brother and sister, Harry and Karen's children, mostly seen through school runs and the nativity play.",
+      "in_cut_coded": true,
+      "status": "added",
+      "note": "Siblings."
+    },
+    {
+      "a": "David",
+      "b": "Annie",
+      "types": [
+        "work"
+      ],
+      "description": "Annie runs the Downing Street household; she is the one who tells David where Natalie lives.",
+      "in_cut_coded": true,
+      "status": "added",
+      "note": "Annie runs the Downing Street household staff."
+    },
+    {
+      "a": "Natalie",
+      "b": "Annie",
+      "types": [
+        "work"
+      ],
+      "description": "Annie is Natalie's boss at Downing Street, and later the person who helps David find her.",
+      "in_cut_coded": true,
+      "status": "added",
+      "note": "Annie is Natalie's boss."
+    },
+    {
+      "a": "David",
+      "b": "President",
+      "types": [
+        "work"
+      ],
+      "description": "The state visit: David finally stands up to the President in public, after seeing him with Natalie.",
+      "in_cut_coded": true,
+      "status": "added",
+      "note": "The state visit."
+    },
+    {
+      "a": "Natalie",
+      "b": "President",
+      "types": [
+        "flirtation"
+      ],
+      "description": "One-sided, from the President: his pass at Natalie is what David walks in on, and she wants none of it.",
+      "in_cut_coded": true,
+      "status": "added",
+      "directed_from": "President",
+      "note": "One-sided, from the President — Natalie wants none of it."
+    },
+    {
+      "a": "Jamie",
+      "b": "Jamie's ex",
+      "types": [
+        "romance"
+      ],
+      "description": "Ended before his story starts: Jamie finds her with his own brother, which is why he flees to France.",
+      "in_cut_coded": true,
+      "status": "added",
+      "note": "Ended: Jamie finds her with his brother."
+    },
+    {
+      "a": "Colin",
+      "b": "Stacey",
+      "types": [
+        "romance"
+      ],
+      "description": "Wisconsin, as prophesied: Colin flies to America on a theory about his accent and Stacey proves him right.",
+      "in_cut_coded": true,
+      "status": "added",
+      "note": "Wisconsin, as prophesied."
+    }
+  ],
+  "summary": {
+    "characters": 30,
+    "edges": 41,
+    "baseline": 24,
+    "added": 17,
+    "changed": 4
+  }
+}

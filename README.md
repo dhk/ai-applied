@@ -24,6 +24,12 @@ The dataset behind the matrix: 22 characters and 24 typed relationships as a gri
 
 [Read the map](love-actually-relationship-map/) · [Deleted-scene extras](love-actually-relationship-map/extras/) · [Explorer](love-actually-relationship-map/explorer/)
 
+### [Film pipeline](film-pipeline/)
+
+The Love Actually build, turned into a fixed instrument: a versioned codebook, schemas and a validator, and an eval harness that measures the model doing the coding against blind human codes. Each new film becomes data entry.
+
+[Read the pipeline](film-pipeline/README.md) · [Codebook 0.9.0](film-pipeline/codebook/CODEBOOK.md) · [Eval harness](film-pipeline/docs/eval-harness.md)
+
 ## Record what you learned
 
 Keep a private note with four answers. What did you expect? What did you try? What evidence changed your mind? What will you do differently next time?

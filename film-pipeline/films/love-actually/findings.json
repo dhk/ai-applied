@@ -1,0 +1,64 @@
+{
+  "film_id": "love-actually",
+  "note": "Each claim is one the exhibit already makes. The checks are this build's reading of those claims, for Dave to confirm or reword.",
+  "findings": [
+    {
+      "id": "F1",
+      "claim": "The funeral is the river's coldest water: no other scene carries as much grief.",
+      "source": "Exhibit annotation 'The funeral: grief floods in' and scene 8's verdict",
+      "operationalized_by": "Claude Code, 2026-12-26: scene 8 has strictly the highest grief, averaged over start, turn and end. Approved by Dave 2026-12-25.",
+      "check": {
+        "kind": "peak",
+        "scene_id": 8,
+        "emotion": "grief",
+        "phase": "mean"
+      },
+      "caveat": "Fragile at the scale ceiling: a +1 shift ties the funeral with Karen confronting Harry at 5. Kept as a headline by Dave's decision on 2026-12-25."
+    },
+    {
+      "id": "F2",
+      "claim": "The betrayal is the film's sharpest drop.",
+      "source": "Scene 11's verdict",
+      "operationalized_by": "Claude Code, 2026-12-26, approved by Dave 2026-12-25: scene 11 loses the largest share of joy + love + hope + humour from start to end. A drop in points was tried first and failed: scene 37 falls further in points.",
+      "check": {
+        "kind": "top_k_relative_drop",
+        "scene_id": 11,
+        "emotions": [
+          "joy",
+          "love",
+          "hope",
+          "humour"
+        ],
+        "k": 1
+      }
+    },
+    {
+      "id": "F3",
+      "claim": "At the necklace discovery the river turns cold.",
+      "source": "Exhibit annotation 'Necklace discovery: the river turns cold'",
+      "operationalized_by": "Claude Code, 2026-12-26: scene 46 is among the three largest falls in joy + love + hope + humour from start to end.",
+      "check": {
+        "kind": "top_k_drop",
+        "scene_id": 46,
+        "emotions": [
+          "joy",
+          "love",
+          "hope",
+          "humour"
+        ],
+        "k": 3
+      }
+    },
+    {
+      "id": "F4",
+      "claim": "Harry, Karen and Mia is the most strained storyline.",
+      "source": "Exhibit storyline lanes (tension by storyline)",
+      "operationalized_by": "Claude Code, 2026-12-26: the harry storyline has strictly the highest mean tension.",
+      "check": {
+        "kind": "storyline_mean_max",
+        "field": "tension",
+        "storyline": "harry"
+      }
+    }
+  ]
+}
