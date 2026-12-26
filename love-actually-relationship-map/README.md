@@ -23,7 +23,7 @@ Each pair gets one primary type. Shared events (the wedding, the school pageant,
 
 ## What it shows
 
-Four closed loops: the wedding circle (Juliet, Peter, Mark, Jamie), Harry's office (Harry, Sarah, Karl), Karen's family (Karen, Harry, David), and the film set (John, Judy, Tony).
+Four cyclic storyline groups (six independent cycles in total; the wedding four form a complete graph): the wedding circle (Juliet, Peter, Mark, Jamie), Harry's office (Harry, Sarah, Karl), Karen's family (Karen, Harry, David), and the film set (John, Judy, Tony).
 
 Four disconnected clusters: Karen's web (11 characters), wedding and France (5), Colin and the film set (4), and Billy and Joe (2).
 
@@ -33,4 +33,4 @@ Edge types are one reader's judgment, and some settings are assigned (Jamie sits
 
 ## Run it
 
-Open `index.html` in a browser (it loads D3 from a CDN). For figures: `pip install matplotlib networkx` then `python build_figures.py`.
+Serve this folder over HTTP and open the localhost URL — `python -m http.server`, then http://localhost:8000/ — because the page fetches `relationships.json`, which browsers block under `file://`. It also loads D3 from a CDN. For figures: `pip install matplotlib networkx` then `python build_figures.py`.
