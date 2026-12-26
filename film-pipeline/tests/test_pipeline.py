@@ -80,6 +80,15 @@ class Validator(unittest.TestCase):
     def test_love_actually_passes(self):
         errors, warnings = validate.validate_film("love-actually")
         self.assertEqual(errors, [])
+        self.assertFalse(any("tolerance_seconds" in w for w in warnings))
+
+    def test_missing_tolerance_warns(self):
+        p = self.base / "film.json"
+        d = load_json(p)
+        d["tolerance_seconds"] = None
+        write_json(p, d)
+        errors, warnings = validate.validate_film("love-actually", self.base)
+        self.assertEqual(errors, [])
         self.assertTrue(any("tolerance_seconds" in w for w in warnings))
 
     def test_timestamps_must_be_monotonic(self):
