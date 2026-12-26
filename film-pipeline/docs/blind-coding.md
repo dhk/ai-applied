@@ -11,4 +11,4 @@ LLM suggestions anchor human labels: annotators shown model output largely adopt
 
 ## Love Actually is a special case
 
-Dave built the Love Actually exhibit and has seen its published scores, so his codes on its sample cannot be fully blind. The sample is drawn and committed (20 scenes, all nine storylines), and `human_review.blind` stays false. Die Hard is the first film where a truly blind sample is possible. How to count Love Actually toward the 40-scene gold set is Dave's call.
+Dave built the Love Actually exhibit and has seen its published scores, so his codes on its sample cannot be blind. His decision (2026-12-25): he codes the 20 sampled scenes as a calibration check, with `coder.blind` false, and they stay out of the gold set. Gold starts with Die Hard, the first film he can code truly blind; the first 40 gold scenes come from Die Hard and the third film.

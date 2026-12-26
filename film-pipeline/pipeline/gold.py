@@ -1,7 +1,8 @@
 """Gold set bookkeeping: how many gold scenes each film owes, and when to rerun the eval.
 
-Policy (handoff, 2026-12-25): about 40 gold scenes across films 1 and 2, then
-about 20 more per film. Gold scenes are Dave's blind codes: a calibration
+Policy (handoff, 2026-12-25): about 40 gold scenes across the first two films,
+then about 20 more per film. Dave decided the same day that Love Actually is a
+calibration check, not gold, so the first two gold films are Die Hard and film 3. Gold scenes are Dave's blind codes: a calibration
 anchor, not ground truth. Rerun the eval on any change of model id, prompt
 hash or codebook version/hash.
 """

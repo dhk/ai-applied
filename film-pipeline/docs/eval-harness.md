@@ -33,7 +33,7 @@ On Love Actually today, three of four findings survive. F1 (the funeral carries 
 
 ## Gold set: `python3 -m pipeline gold [--codes PASS]`
 
-About 40 gold scenes across films 1 and 2, then about 20 more per film. Gold scenes are Dave's blind codes: a calibration anchor, not ground truth. Rerun the eval when the model id, prompt hash, codebook version or codebook hash changes; `--codes` says whether a pass triggers one. Practitioner guidance of 300+ gold items per rubric is out of reach here, and reports should say so.
+About 40 gold scenes across the first two films Dave can code blind (Die Hard and the third film), then about 20 more per film. Love Actually's sample is a calibration check, not gold, because Dave had seen its scores. Gold scenes are Dave's blind codes: a calibration anchor, not ground truth. Rerun the eval when the model id, prompt hash, codebook version or codebook hash changes; `--codes` says whether a pass triggers one. Practitioner guidance of 300+ gold items per rubric is out of reach here, and reports should say so.
 
 ## Model-version diff: `python3 -m pipeline diff OLD NEW [--gold GOLD] [--film FILM] --out diff.md`
 

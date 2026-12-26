@@ -51,7 +51,7 @@
     ],
     "blind": false,
     "sample_seed": 20261225,
-    "notes": "Sample pre-registered 2026-12-26 (20 of 64, stratified by storyline). Dave has already seen this film's published scores, so his codes on it cannot be fully blind; see docs/blind-coding.md."
+    "notes": "Sample pre-registered 2026-12-26 (20 of 64, stratified by storyline). Dave's decision 2026-12-25: he codes it as a calibration check, flagged not blind, outside the gold set, because he had already seen the published scores."
   },
   "timestamp_method": "Interpretive coding (0-5) from scene synopses and a nine-part timestamp index of the film, spot-checked against key scenes. Timestamps are approximate; editions vary. Descriptions are original summaries; no dialogue is reproduced.",
   "tolerance_seconds": null,

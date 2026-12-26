@@ -1,12 +1,50 @@
 {
   "policy": {
     "initial_target": 40,
-    "initial_films": ["love-actually", "die-hard"],
+    "initial_films": [
+      "die-hard",
+      "film 3 (not chosen yet)"
+    ],
     "per_film_after": 20,
     "what_counts": "A scene Dave coded blind, before seeing any agent scores, drawn by the storyline-stratified sample.",
-    "rerun_on": ["model_id", "prompt_hash", "codebook_version", "codebook_hash"],
-    "note": "Gold codes are a calibration anchor, not ground truth. Practitioner guidance of 300+ gold items per rubric is out of reach at this scale; reports state that limit."
+    "rerun_on": [
+      "model_id",
+      "prompt_hash",
+      "codebook_version",
+      "codebook_hash"
+    ],
+    "note": "Gold codes are a calibration anchor, not ground truth. Practitioner guidance of 300+ gold items per rubric is out of reach at this scale; reports state that limit.",
+    "decided": "2026-12-25 (Dave): Love Actually is coded as a calibration check, flagged not blind, and kept out of the gold set, because Dave had already seen its published scores. Gold starts with Die Hard."
   },
   "films": [],
-  "last_eval": null
+  "last_eval": null,
+  "calibration": [
+    {
+      "film_id": "love-actually",
+      "scene_ids": [
+        5,
+        7,
+        9,
+        10,
+        12,
+        14,
+        17,
+        25,
+        26,
+        27,
+        31,
+        32,
+        34,
+        35,
+        43,
+        51,
+        53,
+        57,
+        61,
+        63
+      ],
+      "blind": false,
+      "reason": "Dave had seen the published scores before coding."
+    }
+  ]
 }
