@@ -13,7 +13,7 @@
 | prompt_id | p1 | p1 |
 | prompt_hash | sha256:196d6a9759d3cb4e069c89370f836ba0b3610f383858c910d313d80b7192502b | sha256:196d6a9759d3cb4e069c89370f836ba0b3610f383858c910d313d80b7192502b |
 | codebook_version | 0.9.0 | 0.9.0 |
-| codebook_hash | sha256:b6e506326a201a4b4b58e96a5f27e028f6ce20ee38ff96928cb992c959319de8 | sha256:b6e506326a201a4b4b58e96a5f27e028f6ce20ee38ff96928cb992c959319de8 |
+| codebook_hash | sha256:e5645adfe6cbc38060fd09116add62a7de368fe6aca7e30e4e9a46a3152f3e55 | sha256:e5645adfe6cbc38060fd09116add62a7de368fe6aca7e30e4e9a46a3152f3e55 |
 
 Changed: model_id.
 
@@ -109,6 +109,6 @@ Relationship types (nominal α, primary type): 0.785, agreement 0.829.
 | Finding | Old | New | Effect |
 |---|---|---|---|
 | F1: The funeral is the river's coldest water: no other scene carries as much grief. | holds | fails | lost |
-| F2: The betrayal is the film's sharpest drop. | fails | fails | unchanged |
+| F2: The betrayal is the film's sharpest drop. | holds | holds | unchanged |
 | F3: At the necklace discovery the river turns cold. | holds | holds | unchanged |
 | F4: Harry, Karen and Mia is the most strained storyline. | holds | holds | unchanged |

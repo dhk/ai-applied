@@ -25,7 +25,7 @@ Every scene value where two passes differ by more than the tolerance (default 1)
 
 Each headline finding in `findings.json` is recomputed on the published scores, with every score +1 and −1 (clipped to 0–5; ties count against the claim), and with low-confidence scenes dropped. A finding survives only if it holds in all of them. The share of 500 independent ±1 jitter draws where it still holds is reported beside the verdict as a harsher test.
 
-On Love Actually today, two of four findings survive. F2 ("the betrayal is the film's sharpest drop") does not hold even on the published scores under this reading: scene 37 has the larger fall in positive emotion. Either the claim or its reading needs Dave's wording.
+On Love Actually today, three of four findings survive. F1 (the funeral carries the most grief) holds on the published scores but fails the +1 shift, because clipping at 5 ties it with scene 52; Dave kept it as a headline with that caveat. F2 (the betrayal is the sharpest drop) failed when measured in points, because scene 37 falls further; measured as the share of positive emotion lost, which Dave approved on 2026-12-25, it holds and survives.
 
 ## Retest: `python3 -m pipeline retest PASS...`
 

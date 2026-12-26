@@ -44,6 +44,20 @@ def holds(check, scenes, emotions):
         # worst-case rank: a tie counts against the claim
         worst_rank = 1 + sum(1 for sid, v in drop.items() if sid != check["scene_id"] and v <= tv)
         return worst_rank <= check["k"]
+    if kind == "top_k_relative_drop":
+        idx = [emotions.index(e) for e in check["emotions"]]
+
+        def share_lost(s):
+            start = sum(s["emotions_start"][i] for i in idx)
+            end = sum(s["emotions_end"][i] for i in idx)
+            return (start - end) / start if start else 0.0
+
+        lost = {s["id"]: share_lost(s) for s in scenes}
+        if check["scene_id"] not in lost:
+            return False
+        tv = lost[check["scene_id"]]
+        worst_rank = 1 + sum(1 for sid, v in lost.items() if sid != check["scene_id"] and v >= tv)
+        return worst_rank <= check["k"]
     if kind == "storyline_mean_max":
         f = check["field"]
         groups = {}
@@ -61,7 +75,7 @@ def fields_needed(check):
     if kind == "peak":
         ph = check.get("phase", "mean")
         return [f"emotions_{p}" for p in (PHASES if ph == "mean" else (ph,))]
-    if kind == "top_k_drop":
+    if kind in ("top_k_drop", "top_k_relative_drop"):
         return ["emotions_start", "emotions_end"]
     if kind == "storyline_mean_max":
         return [check["field"]]

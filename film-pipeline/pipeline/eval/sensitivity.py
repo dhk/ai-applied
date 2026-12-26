@@ -55,7 +55,7 @@ def run(findings, scenes, emotions, draws=500, seed=11, survive_share=0.95, skip
                             "jitter_share": None, "drop_low": None, "survives": None, "robust_to_jitter": None,
                             "note": "not evaluable: the coding pass does not cover every scene this finding needs"})
             continue
-        r = {"id": f["id"], "claim": f["claim"],
+        r = {"id": f["id"], "claim": f["claim"], "caveat": f.get("caveat"),
              "base": holds(c, scenes, emotions),
              "shift_up": holds(c, up, emotions),
              "shift_down": holds(c, down, emotions),
@@ -83,4 +83,7 @@ def to_markdown(rep, title):
     for r in rep["findings"]:
         lines.append(f"| {r['id']}: {r['claim']} | {yn(r['base'])} | {yn(r['shift_up'])} | {yn(r['shift_down'])} | "
                      f"{yn(r['drop_low'])} | **{yn(r['survives'])}** | {'n/a' if r['jitter_share'] is None else format(r['jitter_share'], '.0%')} |")
+    notes = [f"- {r['id']}: {r['caveat']}" for r in rep["findings"] if r.get("caveat")]
+    if notes:
+        lines += ["", "Caveats:", *notes]
     return "\n".join(lines) + "\n"

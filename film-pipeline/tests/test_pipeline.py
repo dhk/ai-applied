@@ -287,6 +287,15 @@ class SecondReviewFixes(unittest.TestCase):
         self.assertTrue(any("1 run(s)" in g for g in rep["gaps"]))
 
 
+class RelativeDrop(unittest.TestCase):
+    def test_betrayal_loses_largest_share_but_not_most_points(self):
+        from pipeline.eval.findings import holds
+        scenes = load_json(FILM / "scenes.json")["scenes"]
+        pos = ["joy", "love", "hope", "humour"]
+        self.assertTrue(holds({"kind": "top_k_relative_drop", "scene_id": 11, "emotions": pos, "k": 1}, scenes, EMO))
+        self.assertFalse(holds({"kind": "top_k_drop", "scene_id": 11, "emotions": pos, "k": 1}, scenes, EMO))
+
+
 class Disagreements(unittest.TestCase):
     def test_tolerance(self):
         a, b = la_codes(cid="a"), la_codes(cid="b")
@@ -305,7 +314,7 @@ class Sensitivity(unittest.TestCase):
         scenes = load_json(FILM / "scenes.json")["scenes"]
         rep = sensitivity.run(load_json(FILM / "findings.json"), scenes, EMO, draws=50)
         by = {r["id"]: r for r in rep["findings"]}
-        self.assertFalse(by["F2"]["base"])  # scene 37's drop is larger than the betrayal's
+        self.assertTrue(by["F2"]["base"])  # largest share of positive emotion lost
         self.assertTrue(by["F3"]["survives"])
         self.assertIsNone(by["F1"]["drop_low"])
         self.assertFalse(rep["drop_low_ran"])
