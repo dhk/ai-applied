@@ -18,6 +18,12 @@ What happens when a curiosity becomes a project? A relationship matrix grew a ti
 
 [Play with it](https://love-actually.dhk.io) · [Read the method](love-actually/README.md)
 
+### [Love Actually relationship map](love-actually-relationship-map/)
+
+The dataset behind the matrix: 22 characters and 24 typed relationships as a grid, a cycle graph and a D3 cluster view — then an expanded cut adding deleted-scene characters, with the origin and confidence of every change, and an explorer that walks the reader from the original map to questioning its sources.
+
+[Read the map](love-actually-relationship-map/) · [Deleted-scene extras](love-actually-relationship-map/extras/) · [Explorer](love-actually-relationship-map/explorer/)
+
 ## Record what you learned
 
 Keep a private note with four answers. What did you expect? What did you try? What evidence changed your mind? What will you do differently next time?

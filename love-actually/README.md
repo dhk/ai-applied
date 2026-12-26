@@ -15,7 +15,7 @@ Contact: email@dhk.io · www.dhk.io
 - [x] Relationship Matrix: Original (22) | Expanded (30) | Diff, hover/click describes every relationship
 - [x] Emotion river + timeline player, 64 scenes, nine storyline lanes, couple pops to the top
 - [x] Dataset downloads, share card, poster view
-- [ ] Deployed to love-actually.dhk.io (Vercel + DNS)
+- [x] Deployed to love-actually.dhk.io (Vercel + DNS)
 - [ ] Posted: Instagram @davehk8 and @dhkondataandai, LinkedIn, Substack
 
 ## Method, honestly
