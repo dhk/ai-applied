@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who connects Love Actually?</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1190px;padding:24px 3vw;background:#faf8f3;color:#202f2c;font:15px/1.52 system-ui}
+header,nav,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{font:italic 29px Georgia}small,b{font:700 11px system-ui;text-transform:uppercase;letter-spacing:1.7px;color:#9c3041}
+nav{margin:20px 0;border-bottom:1px solid #cdcfc9;gap:0}
+button,select{font:inherit;cursor:pointer;color:inherit;background:none;border:0;padding:8px}
+nav button{flex:1;border-bottom:3px solid transparent;padding:13px 0}
+nav [aria-pressed=true]{color:#992739;border-color:currentColor;font-weight:bold}
+h1,h2{font:normal clamp(32px,4vw,52px)/1.1 Georgia;margin:14px 0;letter-spacing:-.035em}
+h2{font-size:26px}
+p{margin:10px 0 16px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:24px;margin:18px 0}
+article,aside{background:white;border:1px solid #dedfd9;border-radius:12px;padding:16px;min-width:0}
+aside{align-self:start;padding:22px}
+
+svg{display:block;width:100%;height:auto;touch-action:manipulation}
+text{fill:#243531;font:13px system-ui}
+[data-id],.node{cursor:pointer}
+[data-id]:hover,.node:hover rect{stroke:#121b18;stroke-width:2}
+#legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin-top:8px}
+i{display:inline-block;border-radius:3px;width:11px;height:11px;margin-right:5px}
+select,.tool{border:1px solid #ced5d0;border-radius:6px;font-size:14px}
+aside button{display:block;text-align:left;font-size:14px;padding:5px 0}
+aside button:hover,a{color:#932336;text-decoration:underline}
+hr{border:0;border-top:1px solid #ddd;margin:18px 0}
+#detail{font-size:14px}
+footer{border-top:1px solid #ccc;padding:15px 0}
+#next{background:#173e36;color:white;border-radius:7px;padding:11px 20px}
+#prev:disabled{opacity:.35;cursor:default}
+#note{font-size:13px;color:#55645e}
+@media(max-width:820px){main{grid-template-columns:1fr}nav button{flex:0 0 50%}article{padding:8px}header small{font-size:9px}}
+button,select,summary{min-height:44px}
+:focus-visible{outline:3px solid #225992;outline-offset:2px}
+#detail:empty{display:none}
+aside{min-width:0;overflow-wrap:anywhere}
+#filter{background:#fff3dc;padding:12px;border-left:4px solid #ab501b}
+#filter label,summary{cursor:pointer;font-weight:650}
+#filter label{display:flex;align-items:center;gap:8px;min-height:44px}
+input{width:20px;height:20px}
+#key{margin:8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;background:white;font-size:14px}
+caption{text-align:left;font:24px Georgia;margin:12px 0}
+td,th{padding:12px;text-align:left;vertical-align:top;border-bottom:1px solid #ddd}
+thead{background:#e4ebe6}
+td a{display:block;margin-bottom:6px}
+tr.highlight{background:#fff3dc}
+#evidence{margin:18px 0}
+summary{padding:12px;background:#e4ebe6}
+#scroll{overflow:visible}
+#scroll svg{touch-action:pan-y pinch-zoom}
+@media(max-width:820px){
+ main{display:flex;flex-direction:column;gap:10px}
+ article{display:contents}
+ .row{order:0}#key{order:1}#mobileFilter{order:2}#scroll{order:3}
+ #legend{order:4}aside{order:5;padding:14px}
+ #detail{scroll-margin-top:16px}
+ select{max-width:100%;flex:auto}
+ caption,table,tbody,tr,th,td{display:block}
+ thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ tbody th{background:#eef1ee;font-size:17px}
+ td:before{content:attr(data-label);display:block;font-weight:650}
+ td{padding:7px 12px}
+ td a{padding:8px 0}
+}
+</style>
+<header>Love Actually <small>Field notes &nbsp; / &nbsp; Relationships</small></header>
+<nav aria-label="Chapters">
+<button>01　Original matrix</button><button>02　Expanded matrix</button>
+<button>03　Diff</button><button>04　D3 navigation</button>
+</nav>
+<h1 tabindex="-1"></h1><p id="intro"></p>
+<main>
+<article>
+<div class="row"><select aria-label="Explore a character" id="person"></select>
+<select id="pair" aria-label="Inspect a relationship"></select>
+<div id="tools"><button class="tool" id="minus" aria-label="Zoom out">−</button>
+<button class="tool" id="plus" aria-label="Zoom in">+</button>
+<button class="tool" id="reset">Reset</button></div></div>
+<div id="key"></div>
+<div id="mobileFilter"></div>
+<div id="scroll"><svg role="img" aria-describedby="key" viewBox="0 0 710 700"></svg></div>
+<div id="legend"></div>
+</article>
+<aside>
+<b id="count"></b><h2 id="headline"></h2><p id="story"></p>
+<div id="desktopFilter"><div id="filter"><label><input type="checkbox" checked> Include fan edits</label><div id="bridge" role="status"></div></div></div>
+<hr><div id="detail" tabindex="-1" aria-live="polite"></div>
+<hr><b>Another way to see it</b><p id="alternate"></p>
+</aside>
+</main>
+<details id="evidence"><summary></summary><div id="rows"></div></details>
+<footer><button id="prev">← Back</button><button id="next"></button></footer>
+<div id="note">One interpretation of the film, with one category per pair. Shared events alone don’t count.
+<a href="https://github.com/dhk/ai-applied/pull/5">Original data</a> · <a href="https://github.com/dhk/ai-applied/pull/6">Expanded data and sources</a></div>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script>
+const $ = id => document.getElementById(id)
+const chapters = [
+  ['Who knows whom?', 'Start with a familiar film. Find Harry on the left and follow his row across the cast.',
+   'Five ties lead to Harry', 'Harry connects the office to Karen’s family. But the empty squares only tell us what the first map recorded. Who didn’t get a row?',
+   'A ranked bar chart would make Harry’s five ties easy to compare, while hiding who connects him to each storyline.'],
+  ['Who was missing?', 'Keep the original order and append four names. The fine red rules mark the old boundary.',
+   'Two kinds of absence', 'Bernard and Michael were in the film but missing from the map. The Headmistress and Geraldine appear in cut material. Which additions change the story we can tell?',
+   'Two short cast lists, one for omissions and one for deleted scenes, would make the distinction obvious.'],
+  ['What actually changed?', 'Switch the colours from relationship type to evidence of change. Select a marked pair to read the source notes.',
+   'Six new to our map, four new to the story', 'Karen and Bernard, like Sarah and Michael, were family in the film. Both pairs get a square for the first time here. Extras deepen those two ties and introduce four others. Compare the evidence below.',
+   'Read the evidence table below to see which scenes changed our understanding of existing relationships.'],
+  ['Can one scene join two stories?', 'Follow the line from Mia to Mark. Try the zoom buttons or Ctrl/⌘ + scroll, then switch off fan edits.',
+   'A bridge worth questioning', 'A gallery scene links Harry’s office to the wedding group. That link rests on a fan edit. How much of the pattern comes from the film, and how much comes from what we chose to include?',
+   'Two networks side by side, with identical positions, would keep the missing bridge visible without asking readers to remember it.']
+]
+const tabs = [...document.querySelectorAll('nav button')]
+const key = e => [e.source,e.target].sort().join('|')
+const fanOnly = e => e.evidence?.length && e.evidence.every(v=>v.kind==='fan_edit')
+let original,expanded,ids,base,step=0,focus='',selection='',active=[],names=[]
+const statuses={theatrical:'#939f9a',enhanced:'#147a76',new:'#b53651'}
+let returned=false
+const narrow=matchMedia('(max-width:820px)')
+const include=$('filter').querySelector('input')
+const svg=document.querySelector('svg')
+function changeLabel(e){
+  return e.status==='new'?'New':e.status==='enhanced'?'Enhanced':'Unchanged'
+}
+function sources(e){
+  return (e.evidence||[]).map(v=>{
+    const src=expanded.sources.find(s=>s.id===v.source_id)
+    return '<a target="_blank" rel="noopener" href="'+src.url+'">'+v.kind.replaceAll('_',' ')+' · '+src.title+'</a>'
+  }).join('')
+}
+function evidence(){
+  const rows=step===2?active.filter(e=>e.status!=='theatrical'):active
+  $('evidence').querySelector('summary').textContent='Evidence table · '+rows.length+(step===2?' changed pairs':' relationships')
+  const headers=step?['Pair','Relationship','New to our map?','New to the story?','Scene or context','Sources and confidence']:['Pair','Relationship']
+  const row=e=>{
+    const cells=[e.type]
+    if(step) cells.push(base.has(key(e))?'No':'Yes',e.status==='new'?'Yes':'No · '+changeLabel(e),
+      e.what_it_adds||'In the theatrical cut',e.evidence?sources(e)+e.confidence+' confidence':'Theatrical baseline')
+    return '<tr role="row" class="'+(selection===e.id||[e.source,e.target].includes(focus)?'highlight':'')+'"><th role="rowheader" scope="row">'+e.source+' × '+e.target+'</th>'+cells.map((v,i)=>'<td role="cell" data-label="'+headers[i+1]+'">'+v+'</td>').join('')+'</tr>'
+  }
+  $('rows').innerHTML='<table role="table"><caption>'+ (step===2?'What did the extras add?':'Every visible tie, listed once')+'</caption><thead><tr>'+headers.map(t=>'<th scope="col">'+t+'</th>').join('')+'</tr></thead><tbody role="rowgroup">'+rows.map(row).join('')+'</tbody></table>'
+}
+function visibleEdges(){
+  if(step!==3||include.checked) return expanded.edges
+  return expanded.edges.flatMap(e=>{
+    if(!e.evidence) return [e]
+    const evidence=e.evidence.filter(v=>v.kind!=='fan_edit')
+    if(evidence.length) return [{...e,evidence}]
+    if(e.status==='new') return []
+    return [{id:e.id,source:e.source,target:e.target,type:e.type,status:'theatrical'}]
+  })
+}
+function showDetail(){
+  if(narrow.matches && (selection||focus)) $('detail').focus()
+}
+function choose(id){
+  const fromList=$('detail').contains(document.activeElement)
+  selection=id
+  focus=''
+  render()
+  if(!id) $('pair').focus()
+  else if(fromList) $('detail').focus()
+  else showDetail()
+}
+function inspect(name){
+  focus=name
+  selection=''
+  render()
+  showDetail()
+}
+function render(){
+  const chapter=chapters[step]
+  tabs.forEach((t,i)=>t.setAttribute('aria-pressed',i===step))
+  document.querySelector('h1').textContent=chapter[0]
+  ;['intro','headline','story','alternate'].forEach((id,i)=>$(id).textContent=chapter[i+1])
+  if(!step&&narrow.matches) $('intro').textContent='Choose Harry from the character menu to explore his connections.'
+  if(!step&&returned){
+    $('headline').textContent='What would you now add, remove or label differently?'
+    $('intro').textContent='Look again at the same 24 ties. Where would you put Bernard? Which connections depend on a scene you trust?'
+    $('story').textContent='A blank square can mean a scene was cut, a character went unrecorded, or nobody found a connection. Which gap would you investigate next?'
+  }
+  $('prev').disabled=!step
+  $('next').textContent=step===3?'Return to the original ↺':chapters[step+1][0]+' →'
+  $('tools').hidden=$('filter').hidden=step!==3
+  names=step?ids:original.nodes.map(n=>n.id)
+  active=step?visibleEdges():
+    original.links.map(e=>({...e,id:expanded.edges.find(v=>key(v)===key(e)).id}))
+  if(!names.includes(focus)) focus=''
+  if(!active.some(e=>e.id===selection)) selection=''
+  const selected=active.find(e=>e.id===selection)
+  const {theatrical,enhanced,new:added}=expanded.summary
+  $('count').textContent=step===2?theatrical+' unchanged · '+enhanced+' enhanced · '+added+' new':
+    names.length+' people · '+active.length+' ties'
+  $('person').replaceChildren(new Option('All characters',''),...names.map(n=>new Option(n,n)))
+  $('person').value=focus
+  $('pair').replaceChildren(new Option('Inspect a pair',''),...active.map(e=>new Option(e.source+' × '+e.target,e.id)))
+  $('pair').value=selection
+  $('key').textContent=step===3?(include.checked?'Mia × Mark · Look for the amber line between the two groups.':'Mia × Mark · No line connects the groups now.')+' Use the menus for keyboard navigation.':
+    step===2?'Colour now shows change. A plus means new to the story. A dot means enhanced. Each pair appears twice.':'Colour shows relationship type. Use either menu to explore a name or pair.'
+  $('bridge').textContent=include.checked?'30 ties · Mia and Mark link the office and wedding groups.':'29 ties · The gallery link is gone. The two groups are separate. Five existing ties lose extra context.'
+  const holder=$(narrow.matches?'mobileFilter':'desktopFilter')
+  if(!$('filter').parentElement.isSameNode(holder)) holder.append($('filter'))
+  evidence()
+  const palette=step===2?statuses:step?expanded.types:original.types
+  $('legend').innerHTML=Object.entries(palette).map(([t,c])=>'<span><i style="background:'+c+'"></i>'+({theatrical:'Unchanged',enhanced:'Enhanced •',new:'New to the story +'}[t]||t)+'</span>').join('')
+  if(step!==3) $('legend').innerHTML+='<span>Blank = no recorded tie</span>'
+  const detail=$('detail')
+  if(selected){
+    const e=selected
+    detail.innerHTML='<b>'+e.type+'</b><h2>'+e.source+' × '+e.target+'</h2>'
+    if(step) detail.innerHTML+='<p>'+(base.has(key(e))?'Mapped originally':'New to our map')+' · '+(e.status==='new'?'new to the story':changeLabel(e))+'</p>'
+    if(e.evidence){
+      detail.innerHTML+='<p>'+e.what_it_adds+'</p>'+e.confidence+' confidence'
+      for(const v of e.evidence){
+        const src=expanded.sources.find(s=>s.id===v.source_id)
+        detail.innerHTML+='<p>'+v.kind.replaceAll('_',' ')+' · <a target="_blank" rel="noopener" href="'+src.url+'">'+src.title+'</a></p>'
+      }
+    }
+    detail.innerHTML+='<button onclick="choose(\'\')">Clear pair ×</button>'
+  }else{
+    const list=focus?active.filter(e=>[e.source,e.target].includes(focus)):step===2?active.filter(e=>e.status!=='theatrical'):[]
+    detail.innerHTML=focus?'<b>'+focus+' · '+list.length+' ties</b>':step===2?'<b>Explore the 11 changes</b>':
+      step===3?(include.checked?'Mia and Mark connect two groups.':'The gallery link disappears. Mia still knows Harry.'):'Select a coloured square or choose a name above. Each pair appears twice, mirrored across the diagonal.'
+    for(const e of list) detail.innerHTML+='<button onclick="choose(\''+e.id+'\')">'+e.source+' × '+e.target+' · '+(step===2?(e.status==='new'?'New to the story':e.status):e.type)+'</button>'
+  }
+  detail.scrollTop=0
+  svg.replaceChildren()
+  // Keep D3 touch and wheel handlers off the matrices after a round trip.
+  if(window.d3) d3.select(svg).on('.zoom',null)
+  svg.style.touchAction='pan-y pinch-zoom'
+  svg.setAttribute('aria-label',chapter[0])
+  if(step===3) network()
+  else matrix(palette)
+  svg.querySelectorAll('[data-id],[data-name],.node').forEach(el=>el.setAttribute('aria-hidden','true'))
+}
+function matrix(palette){
+  const stepSize=594/names.length, offset=100
+  const pos=i=>offset+i*stepSize
+  let markup=''
+  names.forEach((n,i)=>{
+    const y=pos(i)+stepSize/2
+    markup+='<g data-name="'+n+'" style="cursor:pointer"><text x="94" y="'+(y+4)+'" text-anchor="end">'+n+'</text><text transform="translate('+y+' 94) rotate(-68)">'+n+'</text></g>'
+    names.forEach((m,j)=>{
+      const e=active.find(v=>key(v)===key({source:n,target:m}))
+      const color=e?palette[step===2?e.status:e.type]:i===j?'#d5d4cf':'#f4f4f1'
+      const dim=focus&&![n,m].includes(focus)||selection&&selection!==e?.id
+      const marked=e&&selection===e.id
+      markup+='<rect x="'+pos(j)+'" y="'+pos(i)+'" width="'+(stepSize-1)+'" height="'+(stepSize-1)+'" fill="'+color+'" opacity="'+(dim?.27:1)+'" '+(marked?'stroke="#222" stroke-width="2" ':'')+(e?'data-id="'+e.id+'"':'')+'><title>'+n+' × '+m+' · '+(e?(step===2?(e.status==='new'?'New to the story':e.status):e.type):i===j?'Self':'No recorded tie')+'</title></rect>'
+      if(step===2&&e&&e.status!=='theatrical') markup+='<text pointer-events="none" text-anchor="middle" style="fill:white;font-size:18px" x="'+(pos(j)+stepSize/2)+'" y="'+(y+5)+'">'+(e.status==='new'?'+':'•')+'</text>'
+    })
+  })
+  if(step) markup+='<path d="M100 '+pos(22)+'h594 M'+pos(22)+' 100v594" stroke="#a32d42"/>'
+  svg.innerHTML=markup
+  svg.querySelectorAll('[data-id]').forEach(el=>el.onclick=()=>choose(el.dataset.id))
+  svg.querySelectorAll('[data-name]').forEach(el=>el.onclick=()=>inspect(el.dataset.name))
+}
+// Fixed starting positions keep the evidence toggle from moving the cast.
+const positions=[
+  [76,235],[68,135],[248,192],[165,310],[286,370],[376,255],
+  [493,212],[630,220],[455,303],[65,393],[155,459],[476,470],
+  [628,470],[495,370],[615,370],[621,292],[268,552],[385,552],
+  [145,631],[326,638],[514,622],[630,622],[224,78],[74,540],
+  [394,85],[584,83]
+]
+let transform,points
+function network(){
+  if(!window.d3){
+    svg.innerHTML='<text x="15" y="90">D3 could not load. Check your connection and reload.</text>'
+    return
+  }
+  const canvas=d3.select(svg),layer=canvas.append('g')
+  const zoom=d3.zoom().filter(e=>{
+    if(e.type==='wheel') return e.ctrlKey||e.metaKey
+    if(e.type==='touchstart') return e.touches.length>1
+    return !e.button
+  }).scaleExtent([.55,4]).on('zoom',e=>{
+    transform=e.transform
+    layer.attr('transform',transform)
+  })
+  canvas.call(zoom).call(zoom.transform,transform||d3.zoomIdentity)
+  canvas.style('touch-action','pan-y')
+  $('plus').onclick=()=>canvas.call(zoom.scaleBy,1.25)
+  $('minus').onclick=()=>canvas.call(zoom.scaleBy,.8)
+  $('reset').onclick=()=>{transform=d3.zoomIdentity;points=null;inspect('')}
+  points??=Object.fromEntries(ids.map((name,i)=>[name,{name,x:positions[i][0],y:positions[i][1]}]))
+  layer.selectAll('line.bridge').data(active.filter(e=>e.id==='e30')).join('line')
+    .attr('class','bridge').attr('stroke','#ffdf93').attr('stroke-width',16).attr('stroke-linecap','round')
+  const lines=layer.selectAll('line.tie').data(active).join('line').attr('class','tie')
+    .attr('stroke',e=>expanded.types[e.type]).attr('stroke-width',e=>selection===e.id?8:4)
+    .attr('stroke-dasharray',e=>fanOnly(e)?'8 4':null)
+    .attr('opacity',e=>(selection&&selection!==e.id||focus&&![e.source,e.target].includes(focus))?.12:1)
+    .attr('data-id',e=>e.id).on('click',(_,e)=>choose(e.id))
+  lines.append('title').text(e=>e.source+' × '+e.target+' · '+e.type)
+  const nodes=layer.selectAll('g').data(Object.values(points)).join('g').attr('class','node')
+    .on('click',(_,p)=>inspect(focus===p.name?'':p.name))
+    .call(d3.drag().touchable(false).on('drag',(e,p)=>{p.x=e.x;p.y=e.y;draw()}))
+  nodes.append('rect').attr('x',p=>p.name==='Headmistress'?-53:-39)
+    .attr('width',p=>p.name==='Headmistress'?106:78).attr('height',34).attr('y',-17)
+    .attr('rx',16).attr('fill',p=>p.name===focus?'#fbdce2':'white').attr('stroke','#52685e')
+  nodes.append('text').attr('text-anchor','middle').attr('y',5).text(p=>p.name)
+  function draw(){
+    nodes.attr('transform',p=>'translate('+p.x+','+p.y+')')
+    layer.selectAll('line').attr('x1',e=>points[e.source].x).attr('y1',e=>points[e.source].y)
+      .attr('x2',e=>points[e.target].x).attr('y2',e=>points[e.target].y)
+  }
+  draw()
+  if(include.checked) $('legend').innerHTML+='<span>Dashed = extra scene supported only by a fan edit</span>'
+}
+async function start(){
+  [original,expanded]=window.datasets||await Promise.all(['../relationships.json','../extras/relationships.extended.json'].map(url=>fetch(url).then(r=>r.json())))
+  base=new Set(original.links.map(key))
+  ids=[...new Set([...original.nodes,...expanded.nodes].map(n=>n.id))]
+  function go(i){
+    returned=i===0&&step===3
+    if(returned){focus='';selection=''}
+    if(i===3){focus='';selection='';include.checked=true;transform=null;points=null}
+    step=i
+    $('evidence').open=i===2&&!narrow.matches
+    document.querySelector('h1').focus()
+    render()
+    $('scroll').scrollLeft=0
+    window.scrollTo(0,0)
+  }
+  tabs.forEach((t,i)=>t.onclick=()=>go(i))
+  $('prev').onclick=()=>go(step-1)
+  $('next').onclick=()=>go((step+1)%4)
+  $('pair').onchange=e=>choose(e.target.value)
+  $('person').onchange=e=>inspect(e.target.value)
+  narrow.addEventListener('change',render)
+  include.onchange=()=>{selection='';focus='';render()}
+  render()
+}
+start().catch(err=>{$('intro').textContent='Could not load the maps. Serve the project over HTTP and reload.';console.error(err)})
+</script>
+</html>
