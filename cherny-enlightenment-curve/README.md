@@ -21,7 +21,22 @@ Which tasks do you still do by hand because an AI assistant failed at them six m
 
 ## Or install the skill
 
-The [skill](../skills/cherny-enlightenment-curve/) runs the same retrospective without copying and pasting. It adds a script that applies the scoring rules and draws the curve the same way each time, and a guide to finding evidence in Git, GitHub and Claude Code. From a clone of this repository:
+The [skill](../skills/cherny-enlightenment-curve/) runs the same retrospective without copying and pasting. It adds a script that applies the scoring rules and draws the curve the same way each time, and a guide to finding evidence in Git, GitHub and Claude Code.
+
+Install it into Claude Code, Codex, Cursor or another supported agent with the skills CLI:
+
+```bash
+npx skills add dhk/ai-applied --skill cherny-enlightenment-curve
+```
+
+Or, inside Claude Code, add this repository as a plugin marketplace:
+
+```
+/plugin marketplace add dhk/ai-applied
+/plugin install cherny-enlightenment-curve@ai-applied
+```
+
+Or copy it by hand from a clone of this repository:
 
 ```bash
 mkdir -p ~/.claude/skills

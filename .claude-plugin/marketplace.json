@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "description": "Experiments that turn a piece of writing into something you can try, and a way to judge what happened.",
+    "version": "1.0.0"
+  },
+  "name": "ai-applied",
+  "owner": {
+    "name": "DHK"
+  },
+  "plugins": [
+    {
+      "description": "Evidence-based retrospective on how your work with AI coding agents has changed, comparing two periods of your own project history with the twelve practices Boris Cherny described for Claude Code. Ends with one experiment to run.",
+      "name": "cherny-enlightenment-curve",
+      "skills": [
+        "./skills/cherny-enlightenment-curve"
+      ],
+      "source": "./",
+      "strict": false
+    }
+  ]
+}
