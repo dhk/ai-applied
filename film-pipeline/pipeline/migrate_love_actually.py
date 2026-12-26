@@ -119,7 +119,7 @@ def build(data):
                          "sample_seed": None,
                          "notes": "No blind double-code yet. Draw one with: python3 -m pipeline blind-sample love-actually"},
         "timestamp_method": meta["method"],
-        "tolerance_seconds": None,
+        "tolerance_seconds": 120,  # Dave, 2026-12-25: one-minute resolution plus a minute for index error
         "storylines": {"structure": "ensemble",
                        "items": [{"key": k, "label": v["label"], "color": v["color"]}
                                  for k, v in meta["storylines"].items()]},

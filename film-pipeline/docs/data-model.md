@@ -28,6 +28,6 @@ Coding passes (agent runs, Dave's blind codes) use a fifth shape, `codes`, so an
 
 ## Love Actually as film 1
 
-`dataset_version` 1.2.0 is the published 1.1.0 exhibit data with the new fields added; `python3 -m pipeline migrate-love-actually` rebuilds it from `love-actually/index.html`, and a test checks the committed files still match. No score changed. Fields the original coding did not record are null, not guessed: `coder.model_id`, `coder.prompt_hash`, `coder.temperature`, `tolerance_seconds` and per-scene confidence. The exhibit at love-actually.dhk.io still serves 1.1.0.
+`dataset_version` 1.2.0 is the published 1.1.0 exhibit data with the new fields added; `python3 -m pipeline migrate-love-actually` rebuilds it from `love-actually/index.html`, and a test checks the committed files still match. No score changed. Fields the original coding did not record are null, not guessed: `coder.model_id`, `coder.prompt_hash`, `coder.temperature` and per-scene confidence. `tolerance_seconds` is 120, Dave's call on 2026-12-25: the data's one-minute resolution plus a minute for error in the index. The exhibit at love-actually.dhk.io still serves 1.1.0.
 
 The relationship file migrates the exhibit's matrices: the 22-character grid as baseline and the 30-character, 41-edge expansion, with the published diff (17 added, 4 changed) recomputed and checked. The deleted-scene and fan-edit graph stays in `love-actually-relationship-map/extras/` under its own validator.
