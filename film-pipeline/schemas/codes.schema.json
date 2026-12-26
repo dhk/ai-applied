@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dhk/ai-applied/film-pipeline/schemas/codes.schema.json",
+  "title": "One coding pass: one coder's scores for some or all scenes and edges of a film",
+  "description": "Agent runs, paraphrase runs and Dave's blind codes all use this shape, so the eval harness can compare any two.",
+  "type": "object",
+  "required": ["film_id", "codebook_version", "coder", "scenes"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "film_id": {"type": "string"},
+    "codebook_version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+    "codebook_hash": {"type": ["string", "null"], "pattern": "^sha256:[0-9a-f]{64}$"},
+    "synthetic": {"type": "boolean", "description": "True for test fixtures. Reports print a warning on synthetic data."},
+    "coder": {
+      "type": "object",
+      "required": ["kind", "id"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"enum": ["agent", "human"]},
+        "id": {"type": "string"},
+        "model_id": {"type": ["string", "null"]},
+        "prompt_id": {"type": ["string", "null"]},
+        "prompt_hash": {"type": ["string", "null"], "pattern": "^sha256:[0-9a-f]{64}$"},
+        "run_date": {"type": ["string", "null"], "format": "date"},
+        "temperature": {"type": ["number", "null"]},
+        "run_index": {"type": ["integer", "null"], "minimum": 1},
+        "paraphrase_id": {"type": ["string", "null"]},
+        "blind": {"type": ["boolean", "null"], "description": "Human coders only: true when coded before seeing any agent scores."},
+        "sample_file": {"type": ["string", "null"]}
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "integer", "minimum": 1},
+          "emotions_start": {"type": "array", "items": {"type": "integer", "minimum": 0, "maximum": 5}},
+          "emotions_turn": {"type": "array", "items": {"type": "integer", "minimum": 0, "maximum": 5}},
+          "emotions_end": {"type": "array", "items": {"type": "integer", "minimum": 0, "maximum": 5}},
+          "closeness": {"type": "integer", "minimum": 0, "maximum": 5},
+          "tension": {"type": "integer", "minimum": 0, "maximum": 5},
+          "relationship_state": {"type": "string"},
+          "expressed_sentiment": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0, "maximum": 5}},
+          "audience_sentiment": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0, "maximum": 5}},
+          "confidence": {"enum": ["high", "medium", "low", null]}
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["a", "b", "types"],
+        "additionalProperties": false,
+        "properties": {"a": {"type": "string"}, "b": {"type": "string"}, "types": {"type": "array", "minItems": 1, "maxItems": 2, "items": {"type": "string"}}}
+      }
+    }
+  }
+}

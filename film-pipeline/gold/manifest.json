@@ -1,0 +1,12 @@
+{
+  "policy": {
+    "initial_target": 40,
+    "initial_films": ["love-actually", "die-hard"],
+    "per_film_after": 20,
+    "what_counts": "A scene Dave coded blind, before seeing any agent scores, drawn by the storyline-stratified sample.",
+    "rerun_on": ["model_id", "prompt_hash", "codebook_version", "codebook_hash"],
+    "note": "Gold codes are a calibration anchor, not ground truth. Practitioner guidance of 300+ gold items per rubric is out of reach at this scale; reports state that limit."
+  },
+  "films": [],
+  "last_eval": null
+}

@@ -1,0 +1,81 @@
+{
+  "codebook_version": "0.9.0",
+  "status": "pre-release: the Love Actually instrument as published, documented for reuse. Freeze 1.0.0 after film 2 and a blind double-code (decision 3, 2026-12-25).",
+  "unit": {
+    "name": "scene",
+    "definition": "A continuous stretch of the film in one storyline and one dramatic situation. A new unit starts when the storyline, the location or the dramatic question changes. Intercut sequences are split by storyline.",
+    "expected_per_feature": [55, 70],
+    "timestamp": "Approximate start in minutes from the first frame of the cut coded. A unit ends where the next one starts, or at the runtime."
+  },
+  "phases": [
+    {"key": "start", "definition": "The emotional state as the scene opens, before its turn."},
+    {"key": "turn", "definition": "The scene's pivot: the moment its situation changes or is revealed."},
+    {"key": "end", "definition": "The state the scene leaves behind as it cuts away."}
+  ],
+  "scale": {
+    "name": "intensity",
+    "min": 0,
+    "max": 5,
+    "level": "ordinal",
+    "anchors": {
+      "0": "absent",
+      "1": "a trace: present at the edge of the scene",
+      "2": "noticeable but secondary",
+      "3": "clearly present, shares the scene",
+      "4": "dominant",
+      "5": "overwhelming: the scene is about this"
+    },
+    "anchors_status": "drafted in this build from how the Love Actually scores read; not part of the original coding and not yet reviewed by Dave"
+  },
+  "emotions": [
+    {"key": "joy", "label": "Joy", "definition": "Happiness, delight or celebration felt in the scene."},
+    {"key": "love", "label": "Love / longing", "definition": "Romantic, familial or platonic love, including love that is wanted and not had."},
+    {"key": "hope", "label": "Hope", "definition": "Expectation that something good may happen."},
+    {"key": "humour", "label": "Humour", "definition": "Comedy the scene is built to produce, in-world or for the audience."},
+    {"key": "grief", "label": "Grief", "definition": "Loss, sorrow or mourning."},
+    {"key": "anger", "label": "Anger / tension", "definition": "Hostility, conflict or strain between characters."},
+    {"key": "shame", "label": "Shame / guilt", "definition": "Embarrassment, guilt or a secret that a character carries."},
+    {"key": "fear", "label": "Fear / anxiety", "definition": "Worry, dread or threat."}
+  ],
+  "relationship_scales": [
+    {"key": "closeness", "min": 0, "max": 5, "level": "ordinal", "definition": "How close the scene's central pair or group is at this point in the story. 0 = strangers or estranged, 5 = intimate."},
+    {"key": "tension", "min": 0, "max": 5, "level": "ordinal", "definition": "How much unresolved conflict or risk the relationship carries in this scene. 0 = none, 5 = breaking point."}
+  ],
+  "relationship_state": {
+    "level": "free_text",
+    "definition": "A short phrase for where the central relationship stands, such as 'Longing, unspoken'. Coded per scene so progressions can be read along a storyline."
+  },
+  "sentiment": {
+    "expressed": {"definition": "The strongest sentiments characters express in the scene: one to three labels, each scored on the intensity scale.", "labels": "free_text", "max_labels": 3},
+    "audience": {"definition": "What the audience is invited to feel: one to three labels, each scored on the intensity scale. Coded separately from expressed sentiment, because its reliability is an open question.", "labels": "free_text", "max_labels": 3}
+  },
+  "relationship_types": [
+    {"key": "romance", "label": "Romance / marriage"},
+    {"key": "family", "label": "Family"},
+    {"key": "work", "label": "Work"},
+    {"key": "friendship", "label": "Friendship"},
+    {"key": "unrequited", "label": "Unrequited love"},
+    {"key": "flirtation", "label": "Flirtation / affair"}
+  ],
+  "relationship_rules": [
+    "An edge joins two characters who share at least one scene or whose relationship drives a scene.",
+    "Each edge has a primary type and at most one secondary type, in that order.",
+    "Each edge carries a one-sentence description in original words.",
+    "An edge that does not come from the cut coded (a deleted scene, an extra, a fan edit) carries evidence: a kind, a source and a confidence.",
+    "A one-sided relationship names the side it comes from in directed_from."
+  ],
+  "coding_rules": [
+    "Code from the timestamp index and scene summaries. Never store or quote film dialogue, and never use stills or poster art.",
+    "Write every summary, note and description in original words, one sentence each.",
+    "Scores are interpretive. Record a per-scene confidence: high, medium or low.",
+    "Code the emotions in the order of this codebook's emotions list.",
+    "A recode makes a new dataset version and a diff; it never overwrites the old version."
+  ],
+  "versioning": {
+    "scheme": "semver",
+    "major": "an emotion, scale, phase or relationship type is removed or redefined",
+    "minor": "an optional field, label or category is added",
+    "patch": "wording is clarified without changing what is coded",
+    "note": "SemVer applied to a codebook is an analogy; no published precedent was found (Perplexity findings, 2026-12-25)."
+  }
+}

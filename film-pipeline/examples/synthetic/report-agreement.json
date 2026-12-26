@@ -1,0 +1,181 @@
+{
+  "coders": [
+    "synthetic-human",
+    "synthetic-model-a/p1/r1"
+  ],
+  "shared_scenes": 20,
+  "emotions": {
+    "joy": {
+      "metric": "ordinal",
+      "units": 60,
+      "alpha": 0.822,
+      "alpha_ci95": [
+        0.679,
+        0.882
+      ],
+      "within_1": 0.983,
+      "within_1_ci95": [
+        0.95,
+        1.0
+      ],
+      "mean_signed_bias": -0.05
+    },
+    "love": {
+      "metric": "ordinal",
+      "units": 60,
+      "alpha": 0.882,
+      "alpha_ci95": [
+        0.797,
+        0.916
+      ],
+      "within_1": 0.983,
+      "within_1_ci95": [
+        0.95,
+        1.0
+      ],
+      "mean_signed_bias": 0.05
+    },
+    "hope": {
+      "metric": "ordinal",
+      "units": 60,
+      "alpha": 0.898,
+      "alpha_ci95": [
+        0.821,
+        0.929
+      ],
+      "within_1": 0.983,
+      "within_1_ci95": [
+        0.95,
+        1.0
+      ],
+      "mean_signed_bias": 0.017
+    },
+    "humour": {
+      "metric": "ordinal",
+      "units": 60,
+      "alpha": 0.891,
+      "alpha_ci95": [
+        0.775,
+        0.936
+      ],
+      "within_1": 0.983,
+      "within_1_ci95": [
+        0.95,
+        1.0
+      ],
+      "mean_signed_bias": -0.017
+    },
+    "grief": {
+      "metric": "ordinal",
+      "units": 60,
+      "alpha": 0.858,
+      "alpha_ci95": [
+        0.702,
+        0.93
+      ],
+      "within_1": 0.983,
+      "within_1_ci95": [
+        0.95,
+        1.0
+      ],
+      "mean_signed_bias": -0.017
+    },
+    "anger": {
+      "metric": "ordinal",
+      "units": 60,
+      "alpha": 0.585,
+      "alpha_ci95": [
+        0.207,
+        0.794
+      ],
+      "within_1": 1.0,
+      "within_1_ci95": [
+        1.0,
+        1.0
+      ],
+      "mean_signed_bias": -0.067
+    },
+    "shame": {
+      "metric": "ordinal",
+      "units": 60,
+      "alpha": 0.76,
+      "alpha_ci95": [
+        0.571,
+        0.867
+      ],
+      "within_1": 1.0,
+      "within_1_ci95": [
+        1.0,
+        1.0
+      ],
+      "mean_signed_bias": -0.05
+    },
+    "fear": {
+      "metric": "ordinal",
+      "units": 60,
+      "alpha": 0.866,
+      "alpha_ci95": [
+        0.757,
+        0.923
+      ],
+      "within_1": 0.967,
+      "within_1_ci95": [
+        0.917,
+        1.0
+      ],
+      "mean_signed_bias": 0.133
+    }
+  },
+  "scales": {
+    "closeness": {
+      "metric": "ordinal",
+      "units": 20,
+      "alpha": 0.91,
+      "alpha_ci95": [
+        0.766,
+        0.957
+      ],
+      "within_1": 1.0,
+      "within_1_ci95": [
+        1.0,
+        1.0
+      ],
+      "mean_signed_bias": 0.15
+    },
+    "tension": {
+      "metric": "ordinal",
+      "units": 20,
+      "alpha": 0.764,
+      "alpha_ci95": [
+        0.479,
+        0.888
+      ],
+      "within_1": 1.0,
+      "within_1_ci95": [
+        1.0,
+        1.0
+      ],
+      "mean_signed_bias": -0.15
+    }
+  },
+  "relationship_types": {
+    "metric": "nominal",
+    "units": 41,
+    "alpha": 0.969,
+    "alpha_ci95": [
+      0.875,
+      1.0
+    ],
+    "percent_agreement": 0.976
+  },
+  "sentiment_overlap": {
+    "expressed_sentiment": {
+      "scenes": 20,
+      "mean_jaccard": 1.0
+    },
+    "audience_sentiment": {
+      "scenes": 20,
+      "mean_jaccard": 0.725
+    }
+  }
+}

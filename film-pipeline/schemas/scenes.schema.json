@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dhk/ai-applied/film-pipeline/schemas/scenes.schema.json",
+  "title": "Coded scenes for one film",
+  "type": "object",
+  "required": ["film_id", "dataset_version", "codebook_version", "uncertainty_notice", "scenes"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "film_id": {"type": "string"},
+    "dataset_version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+    "codebook_version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+    "uncertainty_notice": {"type": "string", "minLength": 20},
+    "scenes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/scene"}}
+  },
+  "$defs": {
+    "score": {"type": "integer", "minimum": 0, "maximum": 5},
+    "emotion_vector": {"type": "array", "items": {"$ref": "#/$defs/score"}, "minItems": 1},
+    "sentiment": {"type": "object", "minProperties": 1, "maxProperties": 3, "additionalProperties": {"$ref": "#/$defs/score"}},
+    "scene": {
+      "type": "object",
+      "required": ["id", "title", "storyline", "start_min", "normalized_time", "characters", "description", "relationship_state", "closeness", "tension", "emotions_start", "emotions_turn", "emotions_end", "expressed_sentiment", "audience_sentiment", "confidence"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "integer", "minimum": 1},
+        "title": {"type": "string", "maxLength": 60},
+        "storyline": {"type": "string"},
+        "start_min": {"type": "number", "minimum": 0},
+        "normalized_time": {"type": "number", "minimum": 0, "maximum": 1, "description": "start_min / runtime_minutes, for comparing films of different lengths."},
+        "characters": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "description": {"type": "string", "maxLength": 200, "description": "One sentence, original words."},
+        "relationship_state": {"type": "string", "maxLength": 60},
+        "closeness": {"$ref": "#/$defs/score"},
+        "tension": {"$ref": "#/$defs/score"},
+        "emotions_start": {"$ref": "#/$defs/emotion_vector"},
+        "emotions_turn": {"$ref": "#/$defs/emotion_vector"},
+        "emotions_end": {"$ref": "#/$defs/emotion_vector"},
+        "expressed_sentiment": {"$ref": "#/$defs/sentiment"},
+        "audience_sentiment": {"$ref": "#/$defs/sentiment"},
+        "arc_note": {"type": "string", "maxLength": 200},
+        "verdict": {"type": "string", "maxLength": 200},
+        "confidence": {
+          "type": "object",
+          "required": ["level", "basis"],
+          "additionalProperties": false,
+          "properties": {
+            "level": {"enum": ["high", "medium", "low", null]},
+            "basis": {"type": "string"}
+          }
+        }
+      }
+    }
+  }
+}

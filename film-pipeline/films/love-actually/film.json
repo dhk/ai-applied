@@ -1,0 +1,132 @@
+{
+  "film_id": "love-actually",
+  "title": "Love Actually",
+  "year": 2003,
+  "director": "Richard Curtis",
+  "runtime_minutes": 134,
+  "cut_coded": "theatrical",
+  "script_source_version": {
+    "kind": "timestamp_index",
+    "description": "Nine-part timestamp index of the film. Metadata only; no script text is stored.",
+    "version": null,
+    "parts": 9,
+    "line_count": null,
+    "part_ranges": []
+  },
+  "codebook_version": "0.9.0",
+  "schema_version": "0.9.0",
+  "dataset_version": "1.2.0",
+  "coder": {
+    "kind": "agent_with_human_spot_checks",
+    "model_id": null,
+    "prompt_hash": null,
+    "run_date": "2026-12-25",
+    "temperature": null,
+    "runs": 1,
+    "notes": "Model id, prompt and temperature were not recorded for dataset 1.1.0. The method note says the coding was spot-checked against key scenes."
+  },
+  "human_review": {
+    "status": "blind_sample_drawn",
+    "sampled_scene_ids": [
+      5,
+      7,
+      9,
+      10,
+      12,
+      14,
+      17,
+      25,
+      26,
+      27,
+      31,
+      32,
+      34,
+      35,
+      43,
+      51,
+      53,
+      57,
+      61,
+      63
+    ],
+    "blind": false,
+    "sample_seed": 20261225,
+    "notes": "Sample pre-registered 2026-12-26 (20 of 64, stratified by storyline). Dave has already seen this film's published scores, so his codes on it cannot be fully blind; see docs/blind-coding.md."
+  },
+  "timestamp_method": "Interpretive coding (0-5) from scene synopses and a nine-part timestamp index of the film, spot-checked against key scenes. Timestamps are approximate; editions vary. Descriptions are original summaries; no dialogue is reproduced.",
+  "tolerance_seconds": null,
+  "storylines": {
+    "structure": "ensemble",
+    "items": [
+      {
+        "key": "billy",
+        "label": "Billy Mack & Joe",
+        "color": "#9a6b1f"
+      },
+      {
+        "key": "colin",
+        "label": "Colin",
+        "color": "#dd7434"
+      },
+      {
+        "key": "daniel",
+        "label": "Daniel · Sam · Joanna",
+        "color": "#3f7a5e"
+      },
+      {
+        "key": "david",
+        "label": "David & Natalie",
+        "color": "#e0a02e"
+      },
+      {
+        "key": "harry",
+        "label": "Harry · Karen · Mia",
+        "color": "#b02a1e"
+      },
+      {
+        "key": "jamie",
+        "label": "Jamie & Aurelia",
+        "color": "#c94f6d"
+      },
+      {
+        "key": "john",
+        "label": "John & Judy",
+        "color": "#8a7a63"
+      },
+      {
+        "key": "mark",
+        "label": "Mark · Juliet · Peter",
+        "color": "#7a4a8c"
+      },
+      {
+        "key": "sarah",
+        "label": "Sarah · Karl · Michael",
+        "color": "#353bb0"
+      }
+    ]
+  },
+  "license": {
+    "code": "MIT",
+    "data": "MIT",
+    "note": "Data currently ships under the repository's MIT license. Choose a data license before the first DOI."
+  },
+  "release_doi": null,
+  "counts": {
+    "scenes": 64,
+    "characters": 30,
+    "edges": 41
+  },
+  "uncertainty_notice": "Scores are interpretive coding on a 0-5 scale, not measurements of the film. Timestamps are approximate and editions vary. Per-scene confidence was not recorded for this dataset, and no blind double-code has been done yet.",
+  "files": {
+    "scenes": "scenes.json",
+    "relationships": "relationships.json",
+    "findings": "findings.json"
+  },
+  "related_datasets": [
+    {
+      "path": "../../../love-actually-relationship-map/extras/relationships.extended.json",
+      "description": "Theatrical cut plus deleted scenes and a fan edit, with evidence per edge."
+    }
+  ],
+  "commercial_use": false
+}

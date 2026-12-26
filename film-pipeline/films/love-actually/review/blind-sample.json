@@ -1,0 +1,68 @@
+{
+  "film_id": "love-actually",
+  "n": 20,
+  "seed": 20261225,
+  "sampled_scene_ids": [
+    5,
+    7,
+    9,
+    10,
+    12,
+    14,
+    17,
+    25,
+    26,
+    27,
+    31,
+    32,
+    34,
+    35,
+    43,
+    51,
+    53,
+    57,
+    61,
+    63
+  ],
+  "by_storyline": {
+    "billy": [
+      31,
+      57
+    ],
+    "colin": [
+      9,
+      34
+    ],
+    "daniel": [
+      17,
+      27,
+      63
+    ],
+    "david": [
+      7,
+      25,
+      26
+    ],
+    "harry": [
+      5,
+      35
+    ],
+    "jamie": [
+      53,
+      61
+    ],
+    "john": [
+      10,
+      32
+    ],
+    "mark": [
+      12,
+      43
+    ],
+    "sarah": [
+      14,
+      51
+    ]
+  },
+  "instructions": "Code these scenes in blind-sheet.csv before opening any agent run. Then set coder.blind to true in your codes file."
+}
