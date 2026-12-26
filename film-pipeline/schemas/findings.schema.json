@@ -24,7 +24,7 @@
             "oneOf": [
               {"type": "object", "required": ["kind", "scene_id", "emotion"], "additionalProperties": false, "properties": {"kind": {"const": "peak"}, "scene_id": {"type": "integer"}, "emotion": {"type": "string"}, "phase": {"enum": ["start", "turn", "end", "mean"]}}},
               {"type": "object", "required": ["kind", "scene_id", "emotions", "k"], "additionalProperties": false, "properties": {"kind": {"const": "top_k_drop"}, "scene_id": {"type": "integer"}, "emotions": {"type": "array", "minItems": 1, "items": {"type": "string"}}, "k": {"type": "integer", "minimum": 1}}},
-              {"type": "object", "required": ["kind", "field", "storyline"], "additionalProperties": false, "properties": {"kind": {"const": "storyline_mean_max"}, "field": {"type": "string"}, "storyline": {"type": "string"}}}
+              {"type": "object", "required": ["kind", "field", "storyline"], "additionalProperties": false, "properties": {"kind": {"const": "storyline_mean_max"}, "field": {"enum": ["closeness", "tension"]}, "storyline": {"type": "string"}}}
             ]
           }
         }

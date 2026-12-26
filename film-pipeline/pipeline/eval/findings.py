@@ -56,5 +56,32 @@ def holds(check, scenes, emotions):
     raise ValueError(f"unknown finding kind {kind}")
 
 
+def fields_needed(check):
+    kind = check["kind"]
+    if kind == "peak":
+        ph = check.get("phase", "mean")
+        return [f"emotions_{p}" for p in (PHASES if ph == "mean" else (ph,))]
+    if kind == "top_k_drop":
+        return ["emotions_start", "emotions_end"]
+    if kind == "storyline_mean_max":
+        return [check["field"]]
+    raise ValueError(f"unknown finding kind {kind}")
+
+
+def covered(check, film_scenes, codes):
+    """True when the pass scores every field the finding needs on every scene of the film."""
+    by = {s["id"]: s for s in codes["scenes"]}
+    need = fields_needed(check)
+    return all(s["id"] in by and all(f in by[s["id"]] for f in need) for s in film_scenes)
+
+
 def evaluate(findings, scenes, emotions):
     return {f["id"]: holds(f["check"], scenes, emotions) for f in findings["findings"]}
+
+
+def evaluate_pass(findings, film_scenes, codes, emotions):
+    """Findings on one coding pass. None where the pass does not cover what the finding needs,
+    so published scores never stand in for a pass's missing ones."""
+    scenes = overlay(film_scenes, codes)
+    return {f["id"]: (holds(f["check"], scenes, emotions) if covered(f["check"], film_scenes, codes) else None)
+            for f in findings["findings"]}

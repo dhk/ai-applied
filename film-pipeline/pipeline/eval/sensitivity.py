@@ -36,7 +36,9 @@ def _perturb(scenes, fn):
     return out
 
 
-def run(findings, scenes, emotions, draws=500, seed=11, survive_share=0.95):
+def run(findings, scenes, emotions, draws=500, seed=11, survive_share=0.95, skip=None):
+    """skip: finding ids that cannot be evaluated (e.g. a coding pass that does not cover them)."""
+    skip = set(skip or ())
     rng = random.Random(seed)
     up = _perturb(scenes, lambda v: v + 1)
     down = _perturb(scenes, lambda v: v - 1)
@@ -48,6 +50,11 @@ def run(findings, scenes, emotions, draws=500, seed=11, survive_share=0.95):
     results = []
     for f in findings["findings"]:
         c = f["check"]
+        if f["id"] in skip:
+            results.append({"id": f["id"], "claim": f["claim"], "base": None, "shift_up": None, "shift_down": None,
+                            "jitter_share": None, "drop_low": None, "survives": None, "robust_to_jitter": None,
+                            "note": "not evaluable: the coding pass does not cover every scene this finding needs"})
+            continue
         r = {"id": f["id"], "claim": f["claim"],
              "base": holds(c, scenes, emotions),
              "shift_up": holds(c, up, emotions),
@@ -75,5 +82,5 @@ def to_markdown(rep, title):
     yn = lambda v: "n/a" if v is None else ("yes" if v else "no")
     for r in rep["findings"]:
         lines.append(f"| {r['id']}: {r['claim']} | {yn(r['base'])} | {yn(r['shift_up'])} | {yn(r['shift_down'])} | "
-                     f"{yn(r['drop_low'])} | **{yn(r['survives'])}** | {r['jitter_share']:.0%} |")
+                     f"{yn(r['drop_low'])} | **{yn(r['survives'])}** | {'n/a' if r['jitter_share'] is None else format(r['jitter_share'], '.0%')} |")
     return "\n".join(lines) + "\n"

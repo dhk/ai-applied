@@ -8,7 +8,7 @@ from . import blind_sample, gold, migrate_love_actually, validate
 from .hashes import file_hash
 from .io import CODEBOOK_PATH, codebook, emotion_keys, film_dir, load_json, write_json, schema
 from .eval import diff_report, disagreements, metrics, retest, sensitivity
-from .eval.findings import overlay
+from .eval.findings import covered, overlay
 
 SYNTHETIC_BANNER = "WARNING: synthetic fixture data. These numbers test the harness, not any coder."
 
@@ -17,6 +17,12 @@ def _load_codes(path):
     from jsonschema import Draft202012Validator
     data = load_json(path)
     errs = [e.message for e in Draft202012Validator(schema("codes")).iter_errors(data)]
+    n = len(emotion_keys())
+    for sc in data.get("scenes", []) if not errs else []:
+        for ph in ("start", "turn", "end"):
+            v = sc.get(f"emotions_{ph}")
+            if v is not None and len(v) != n:
+                errs.append(f"scene {sc['id']}: emotions_{ph} has {len(v)} scores, codebook has {n} emotions")
     if errs:
         raise SystemExit(f"{path}: not a valid codes file: {errs[:3]}")
     return data
@@ -69,11 +75,14 @@ def cmd_disagreements(a):
 def cmd_sensitivity(a):
     base = film_dir(a.film_id)
     scenes = load_json(base / "scenes.json")["scenes"]
+    findings = load_json(base / "findings.json")
+    skip = []
     if a.codes:
         c = _load_codes(a.codes)
         _warn_synthetic(c)
+        skip = [f["id"] for f in findings["findings"] if not covered(f["check"], scenes, c)]
         scenes = overlay(scenes, c)
-    rep = sensitivity.run(load_json(base / "findings.json"), scenes, emotion_keys(), draws=a.draws)
+    rep = sensitivity.run(findings, scenes, emotion_keys(), draws=a.draws, skip=skip)
     title = load_json(base / "film.json")["title"]
     _out(sensitivity.to_markdown(rep, title) if (a.out or "").endswith(".md") or not a.json else rep, a.out)
 

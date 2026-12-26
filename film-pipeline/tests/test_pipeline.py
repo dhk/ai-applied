@@ -198,6 +198,64 @@ class Metrics(unittest.TestCase):
         self.assertLessEqual(lo, hi)
 
 
+class ReviewFixes(unittest.TestCase):
+    """Codex review on PR 8."""
+
+    def test_partial_pass_does_not_borrow_published_scores(self):
+        from pipeline.eval.findings import evaluate_pass
+        scenes = load_json(FILM / "scenes.json")["scenes"]
+        part = {"film_id": "love-actually", "codebook_version": "0.9.0", "coder": {"kind": "agent", "id": "x"},
+                "scenes": [{"id": 1}]}
+        res = evaluate_pass(load_json(FILM / "findings.json"), scenes, part, EMO)
+        self.assertTrue(all(v is None for v in res.values()))
+
+    def test_sensitivity_cli_marks_partial_pass_unevaluable(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "part.json"
+            write_json(p, la_codes(ids={1, 2, 3}))
+            r = subprocess.run([sys.executable, "-m", "pipeline", "sensitivity", "love-actually", "--codes", str(p),
+                                "--json", "--draws", "5"], cwd=ROOT, capture_output=True, text=True)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertTrue(all(f["survives"] is None for f in json.loads(r.stdout)["findings"]))
+
+    def test_codes_loader_rejects_short_vectors(self):
+        with tempfile.TemporaryDirectory() as d:
+            a, b = Path(d) / "a.json", Path(d) / "b.json"
+            bad = la_codes(cid="a")
+            bad["scenes"][0]["emotions_turn"] = [1]
+            write_json(a, bad)
+            write_json(b, la_codes(cid="b"))
+            r = subprocess.run([sys.executable, "-m", "pipeline", "agreement", str(a), str(b), "--boot", "5"],
+                               cwd=ROOT, capture_output=True, text=True)
+            self.assertNotEqual(r.returncode, 0)
+            self.assertIn("codebook has 8 emotions", r.stdout + r.stderr)
+
+    def test_units_with_two_ratings_are_kept(self):
+        full = la_codes(cid="x")
+        def subset(ids, cid):
+            c = copy.deepcopy(full)
+            c["coder"]["id"] = cid
+            c["scenes"] = [s for s in c["scenes"] if s["id"] in ids]
+            c["edges"] = []
+            return c
+        rep = metrics.agreement([subset({1, 3}, "a"), subset({1, 2}, "b"), subset({2, 3}, "c")], EMO, n_boot=0)
+        self.assertEqual(rep["scenes_with_two_or_more_passes"], 3)
+        self.assertEqual(rep["emotions"]["joy"]["alpha"], 1.0)
+
+    def test_finding_field_must_be_a_score(self):
+        tmp = Path(tempfile.mkdtemp())
+        try:
+            shutil.copytree(FILM, tmp / "love-actually")
+            p = tmp / "love-actually" / "findings.json"
+            d = load_json(p)
+            d["findings"][3]["check"]["field"] = "tensoin"
+            write_json(p, d)
+            errors = validate.validate_film("love-actually", tmp / "love-actually")[0]
+            self.assertTrue(any("findings" in e for e in errors))
+        finally:
+            shutil.rmtree(tmp)
+
+
 class Disagreements(unittest.TestCase):
     def test_tolerance(self):
         a, b = la_codes(cid="a"), la_codes(cid="b")

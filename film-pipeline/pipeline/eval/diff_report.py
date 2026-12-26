@@ -9,7 +9,7 @@ Contents, as the handoff lists them:
   - the effect on each headline finding
 """
 from .disagreements import find
-from .findings import evaluate, overlay
+from .findings import evaluate_pass
 from .metrics import agreement
 
 
@@ -31,11 +31,16 @@ def build(old, new, emotions, film_scenes=None, findings=None, gold=None, n_boot
     rep["scene_changes_beyond_1"] = [r for r in d["rows"] if r["kind"] != "edge"]
     rep["relationship_type_flips"] = [r for r in d["rows"] if r["kind"] == "edge"]
     if film_scenes is not None and findings is not None:
-        fo = evaluate(findings, overlay(film_scenes, old), emotions)
-        fn = evaluate(findings, overlay(film_scenes, new), emotions)
+        fo = evaluate_pass(findings, film_scenes, old, emotions)
+        fn = evaluate_pass(findings, film_scenes, new, emotions)
+
+        def effect(o, n):
+            if o is None or n is None:
+                return "not evaluable: a pass does not cover every scene this finding needs"
+            return "unchanged" if o == n else ("lost" if o else "gained")
+
         rep["findings"] = [{"id": f["id"], "claim": f["claim"], "old": fo[f["id"]], "new": fn[f["id"]],
-                            "effect": "unchanged" if fo[f["id"]] == fn[f["id"]] else ("lost" if fo[f["id"]] else "gained")}
-                           for f in findings["findings"]]
+                            "effect": effect(fo[f["id"]], fn[f["id"]])} for f in findings["findings"]]
     return rep
 
 
@@ -81,6 +86,6 @@ def to_markdown(rep, emotions, title="Model-version diff"):
         L.append("None.")
     if "findings" in rep:
         L += ["", "## Effect on headline findings", "", "| Finding | Old | New | Effect |", "|---|---|---|---|"]
-        yn = lambda v: "holds" if v else "fails"
+        yn = lambda v: "n/a" if v is None else ("holds" if v else "fails")
         L += [f"| {f['id']}: {f['claim']} | {yn(f['old'])} | {yn(f['new'])} | {f['effect']} |" for f in rep["findings"]]
     return "\n".join(L) + "\n"

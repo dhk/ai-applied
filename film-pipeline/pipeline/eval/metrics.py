@@ -119,15 +119,17 @@ def sentiment_overlap(a, b, field, scene_ids):
 
 
 def shared_scene_ids(code_sets):
-    ids = [set(_index(c)) for c in code_sets]
-    return sorted(set.intersection(*ids)) if ids else []
+    """Scenes coded by at least two passes. Units with fewer than two values drop out in alpha."""
+    from collections import Counter
+    counts = Counter(sid for c in code_sets for sid in _index(c))
+    return sorted(sid for sid, n in counts.items() if n >= 2)
 
 
 def agreement(code_sets, emotions, n_boot=DEFAULT_BOOT, seed=7):
     """Full agreement table for two or more coding passes over their shared scenes."""
     scene_ids = shared_scene_ids(code_sets)
     pairwise = len(code_sets) == 2
-    report = {"coders": [c["coder"]["id"] for c in code_sets], "shared_scenes": len(scene_ids),
+    report = {"coders": [c["coder"]["id"] for c in code_sets], "scenes_with_two_or_more_passes": len(scene_ids),
               "emotions": {}, "scales": {}}
     for i, e in enumerate(emotions):
         report["emotions"][e] = summarize(emotion_units(code_sets, i, scene_ids), "ordinal", n_boot, seed + i, pairwise)
