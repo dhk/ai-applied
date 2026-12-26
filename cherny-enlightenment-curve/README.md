@@ -14,6 +14,12 @@ Which tasks do you still do by hand because an AI assistant failed at them six m
 
 ![The abstract shape of the Cherny Enlightenment Curve. Left, capability versus habit: what AI can do rises in steps while what you ask of it stays flat after a task fails on an older model; the gap between them is capability you never ask for, until Cherny's practices expose the gap and retrying closes some of it. Right, the five-level maturity rubric from 1 assistance to 5 sustained responsibility, scored per practice from evidence; unknown is not a low score.](abstract-curve.png)
 
+## A worked example: my run
+
+![My run of the Cherny Enlightenment Curve, scored from my own project history. Median today is Level 3, outcome delegation, up from Level 2 in spring 2026; 7 of 8 comparable practices moved up, recurring work stayed at 2, and December was a partial step back after a November turning point. Where to next: hear about silence, decision briefs with a map, and a routine merge lane.](my-run.jpg)
+
+The full assessment — interview, scores, evidence and the three experiments — is in the [worked example report](https://github.com/dhk/computational-experiments/blob/main/worked-examples/enlightenment-curve/report.md).
+
 ## Run the retrospective
 
 1. Pick a project you know well and two periods with comparable work. An earlier release and a recent one make a useful pair.
