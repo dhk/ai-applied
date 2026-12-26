@@ -25,7 +25,7 @@ Each scene is scored three times: at its **start**, at its **turn** (the moment 
 
 ## The 0–5 scale
 
-0 absent · 1 a trace · 2 noticeable but secondary · 3 clearly present · 4 dominant · 5 overwhelming. These anchors were drafted in this build from how the Love Actually scores read; Dave has not reviewed them yet.
+0 absent · 1 a trace · 2 noticeable but secondary · 3 clearly present · 4 dominant · 5 overwhelming. These anchors and the emotion definitions were drafted in this build from how the Love Actually scores read, and Dave approved them on 2026-12-25. Humour overlaps with audience sentiment, and anger / tension overlaps with the tension scale; the double-code should test both before 1.0.0.
 
 ## Relationship scores
 
