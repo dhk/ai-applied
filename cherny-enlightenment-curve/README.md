@@ -12,6 +12,8 @@ Which tasks do you still do by hand because an AI assistant failed at them six m
 - **Enlightenment:** a small joke. It’s a grand word for retrying something you gave up on and finding that it works now. Cherny’s last tip makes a similar point: people keep using AI the way they did when they started.
 - **Curve:** the result is your own path over time, with flat stretches and setbacks.
 
+![The abstract shape of the Cherny Enlightenment Curve. Left, capability versus habit: what AI can do rises in steps while what you ask of it stays flat after a task fails on an older model; the gap between them is capability you never ask for, until Cherny's practices expose the gap and retrying closes some of it. Right, the five-level maturity rubric from 1 assistance to 5 sustained responsibility, scored per practice from evidence; unknown is not a low score.](abstract-curve.png)
+
 ## Run the retrospective
 
 1. Pick a project you know well and two periods with comparable work. An earlier release and a recent one make a useful pair.
