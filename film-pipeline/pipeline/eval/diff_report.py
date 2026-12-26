@@ -14,6 +14,9 @@ from .metrics import agreement
 
 
 def build(old, new, emotions, film_scenes=None, findings=None, gold=None, n_boot=500):
+    films = {c["film_id"] for c in (old, new, gold) if c}
+    if len(films) > 1:
+        raise ValueError(f"passes come from different films: {sorted(films)}")
     rep = {"passes": {}, "synthetic": bool(old.get("synthetic") or new.get("synthetic") or (gold or {}).get("synthetic"))}
     for label, c in (("old", old), ("new", new)):
         k = c["coder"]

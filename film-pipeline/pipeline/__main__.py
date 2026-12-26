@@ -41,6 +41,14 @@ def _out(obj, path):
         print(obj if isinstance(obj, str) else json.dumps(obj, indent=2, ensure_ascii=False))
 
 
+def _same_film(codes, film_id=None):
+    films = {c["film_id"] for c in codes}
+    if film_id is not None:
+        films.add(film_id)
+    if len(films) > 1:
+        raise SystemExit(f"passes come from different films: {sorted(films)}; scene ids only match within one film")
+
+
 def _warn_synthetic(*codes):
     if any(c.get("synthetic") for c in codes):
         print(SYNTHETIC_BANNER, file=sys.stderr)
@@ -56,6 +64,7 @@ def _warn_blind(*codes):
 
 def cmd_agreement(a):
     sets = [_load_codes(p) for p in a.codes]
+    _same_film(sets)
     _warn_synthetic(*sets)
     _warn_blind(*sets)
     _out(metrics.agreement(sets, emotion_keys(), n_boot=a.boot), a.out)
@@ -63,6 +72,7 @@ def cmd_agreement(a):
 
 def cmd_disagreements(a):
     x, y = _load_codes(a.a), _load_codes(a.b)
+    _same_film([x, y])
     _warn_synthetic(x, y)
     res = disagreements.find(x, y, emotion_keys(), a.tolerance)
     if a.out and a.out.endswith(".csv"):
@@ -79,6 +89,7 @@ def cmd_sensitivity(a):
     skip = []
     if a.codes:
         c = _load_codes(a.codes)
+        _same_film([c], a.film_id)
         _warn_synthetic(c)
         skip = [f["id"] for f in findings["findings"] if not covered(f["check"], scenes, c)]
         scenes = overlay(scenes, c)
@@ -89,6 +100,7 @@ def cmd_sensitivity(a):
 
 def cmd_retest(a):
     sets = [_load_codes(p) for p in a.codes]
+    _same_film(sets)
     _warn_synthetic(*sets)
     _out(retest.run(sets, emotion_keys()), a.out)
 
@@ -96,6 +108,7 @@ def cmd_retest(a):
 def cmd_diff(a):
     old, new = _load_codes(a.old), _load_codes(a.new)
     g = _load_codes(a.gold) if a.gold else None
+    _same_film([old, new] + ([g] if g else []), a.film)
     _warn_synthetic(old, new, *([g] if g else []))
     scenes = findings = None
     if a.film:

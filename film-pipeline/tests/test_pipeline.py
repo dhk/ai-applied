@@ -256,6 +256,37 @@ class ReviewFixes(unittest.TestCase):
             shutil.rmtree(tmp)
 
 
+class SecondReviewFixes(unittest.TestCase):
+    """Second Codex review on PR 8."""
+
+    def test_cli_rejects_passes_from_different_films(self):
+        with tempfile.TemporaryDirectory() as d:
+            a, b = Path(d) / "a.json", Path(d) / "b.json"
+            write_json(a, la_codes(cid="a"))
+            other = la_codes(cid="b")
+            other["film_id"] = "die-hard"
+            write_json(b, other)
+            r = subprocess.run([sys.executable, "-m", "pipeline", "agreement", str(a), str(b), "--boot", "5"],
+                               cwd=ROOT, capture_output=True, text=True)
+            self.assertNotEqual(r.returncode, 0)
+            self.assertIn("different films", r.stdout + r.stderr)
+            r = subprocess.run([sys.executable, "-m", "pipeline", "sensitivity", "love-actually", "--codes", str(b)],
+                               cwd=ROOT, capture_output=True, text=True)
+            self.assertNotEqual(r.returncode, 0)
+
+    def test_duplicate_runs_do_not_count(self):
+        passes = []
+        for para in ("p1", "p2", "p3"):
+            for _ in range(5):
+                c = la_codes(cid=f"{para}")
+                c["coder"].update(model_id="m", run_index=1, paraphrase_id=para)
+                passes.append(c)
+        rep = retest.run(passes, EMO)
+        self.assertEqual(rep["passes"], 3)
+        self.assertTrue(any("more than once" in g for g in rep["gaps"]))
+        self.assertTrue(any("1 run(s)" in g for g in rep["gaps"]))
+
+
 class Disagreements(unittest.TestCase):
     def test_tolerance(self):
         a, b = la_codes(cid="a"), la_codes(cid="b")
