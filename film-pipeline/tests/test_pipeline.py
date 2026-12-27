@@ -335,6 +335,15 @@ class Sensitivity(unittest.TestCase):
         self.assertIsNone(by["F1"]["drop_low"])
         self.assertFalse(rep["drop_low_ran"])
 
+    def test_uncoded_spine_not_evaluable(self):
+        scenes = load_json(ROOT / "films" / "die-hard" / "scenes.json")["scenes"]
+        rep = sensitivity.run(load_json(ROOT / "films" / "die-hard" / "findings.json"), scenes, EMO, draws=5)
+        self.assertEqual(rep["findings"], [])
+        self.assertIn("uncoded", rep["note"])
+        # Layer-switch anchor: 1:11:24 falls inside chapter 32.
+        self.assertLess(scenes[31]["start_min"], 71.4)
+        self.assertGreater(scenes[32]["start_min"], 71.4)
+
     def test_drop_low_runs_when_confidence_recorded(self):
         scenes = copy.deepcopy(load_json(FILM / "scenes.json")["scenes"])
         for s in scenes:

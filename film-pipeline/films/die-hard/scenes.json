@@ -779,8 +779,8 @@
       "id": 33,
       "title": "LAPD RV",
       "storyline": "command",
-      "start_min": 68,
-      "normalized_time": 0.5152,
+      "start_min": 72,
+      "normalized_time": 0.5455,
       "characters": [
         "Dwayne T. Robinson",
         "Al Powell"
@@ -803,8 +803,8 @@
       "id": 34,
       "title": "Chair Bomb",
       "storyline": "mcclane",
-      "start_min": 71,
-      "normalized_time": 0.5379,
+      "start_min": 75,
+      "normalized_time": 0.5682,
       "characters": [
         "John McClane",
         "Hans Gruber"
@@ -827,8 +827,8 @@
       "id": 35,
       "title": "Contract Negotiations",
       "storyline": "hostages",
-      "start_min": 74,
-      "normalized_time": 0.5606,
+      "start_min": 78,
+      "normalized_time": 0.5909,
       "characters": [
         "Harry Ellis",
         "Hans Gruber",
@@ -852,8 +852,8 @@
       "id": 36,
       "title": "Issuing Demands",
       "storyline": "gruber",
-      "start_min": 77,
-      "normalized_time": 0.5833,
+      "start_min": 81,
+      "normalized_time": 0.6136,
       "characters": [
         "Hans Gruber",
         "Harry Ellis",
@@ -877,8 +877,8 @@
       "id": 37,
       "title": "Hostage Terrorist, Terrorist Hostage",
       "storyline": "powell",
-      "start_min": 81,
-      "normalized_time": 0.6136,
+      "start_min": 85,
+      "normalized_time": 0.6439,
       "characters": [
         "John McClane",
         "Al Powell"
@@ -901,8 +901,8 @@
       "id": 38,
       "title": "Johnson & Johnson",
       "storyline": "command",
-      "start_min": 84,
-      "normalized_time": 0.6364,
+      "start_min": 88,
+      "normalized_time": 0.6667,
       "characters": [
         "Big Johnson",
         "Little Johnson",
@@ -926,8 +926,8 @@
       "id": 39,
       "title": "Cat and Mouse",
       "storyline": "gruber",
-      "start_min": 87,
-      "normalized_time": 0.6591,
+      "start_min": 91,
+      "normalized_time": 0.6894,
       "characters": [
         "John McClane",
         "Hans Gruber"
@@ -950,8 +950,8 @@
       "id": 40,
       "title": "Shoot the Glass",
       "storyline": "mcclane",
-      "start_min": 90,
-      "normalized_time": 0.6818,
+      "start_min": 94,
+      "normalized_time": 0.7121,
       "characters": [
         "John McClane",
         "Karl Vreski"
@@ -974,8 +974,8 @@
       "id": 41,
       "title": "Powell's Confession",
       "storyline": "powell",
-      "start_min": 93,
-      "normalized_time": 0.7045,
+      "start_min": 97,
+      "normalized_time": 0.7348,
       "characters": [
         "Al Powell",
         "John McClane"
@@ -998,8 +998,8 @@
       "id": 42,
       "title": "Merry Christmas From the FBI",
       "storyline": "command",
-      "start_min": 95,
-      "normalized_time": 0.7197,
+      "start_min": 99,
+      "normalized_time": 0.75,
       "characters": [
         "Big Johnson",
         "Little Johnson",
@@ -1023,8 +1023,8 @@
       "id": 43,
       "title": "McClane's Confession",
       "storyline": "marriage",
-      "start_min": 98,
-      "normalized_time": 0.7424,
+      "start_min": 102,
+      "normalized_time": 0.7727,
       "characters": [
         "John McClane",
         "Al Powell"
@@ -1047,8 +1047,8 @@
       "id": 44,
       "title": "Nightly Hours",
       "storyline": "media",
-      "start_min": 100,
-      "normalized_time": 0.7576,
+      "start_min": 104,
+      "normalized_time": 0.7879,
       "characters": [
         "Richard Thornburg",
         "Lucy McClane"
@@ -1071,8 +1071,8 @@
       "id": 45,
       "title": "Vendetta",
       "storyline": "gruber",
-      "start_min": 102,
-      "normalized_time": 0.7727,
+      "start_min": 106,
+      "normalized_time": 0.803,
       "characters": [
         "Karl Vreski",
         "John McClane"
@@ -1095,8 +1095,8 @@
       "id": 46,
       "title": "Meeting Mrs. McClane",
       "storyline": "hostages",
-      "start_min": 104,
-      "normalized_time": 0.7879,
+      "start_min": 108,
+      "normalized_time": 0.8182,
       "characters": [
         "Hans Gruber",
         "Holly Gennaro-McClane"
@@ -1119,8 +1119,8 @@
       "id": 47,
       "title": "Choppers Up the Ass",
       "storyline": "command",
-      "start_min": 106,
-      "normalized_time": 0.803,
+      "start_min": 110,
+      "normalized_time": 0.8333,
       "characters": [
         "Big Johnson",
         "Little Johnson"
@@ -1143,8 +1143,8 @@
       "id": 48,
       "title": "The Roof",
       "storyline": "hostages",
-      "start_min": 108,
-      "normalized_time": 0.8182,
+      "start_min": 112,
+      "normalized_time": 0.8485,
       "characters": [
         "Hans Gruber",
         "Holly Gennaro-McClane"
@@ -1167,8 +1167,8 @@
       "id": 49,
       "title": "Escape Plan Foiled",
       "storyline": "mcclane",
-      "start_min": 110,
-      "normalized_time": 0.8333,
+      "start_min": 114,
+      "normalized_time": 0.8636,
       "characters": [
         "John McClane"
       ],
@@ -1190,8 +1190,8 @@
       "id": 50,
       "title": "Showdown",
       "storyline": "marriage",
-      "start_min": 113,
-      "normalized_time": 0.8561,
+      "start_min": 117,
+      "normalized_time": 0.8864,
       "characters": [
         "John McClane",
         "Hans Gruber",
@@ -1216,8 +1216,8 @@
       "id": 51,
       "title": "Happy Trails, Hans",
       "storyline": "marriage",
-      "start_min": 116,
-      "normalized_time": 0.8788,
+      "start_min": 120,
+      "normalized_time": 0.9091,
       "characters": [
         "John McClane",
         "Holly Gennaro-McClane",
@@ -1241,8 +1241,8 @@
       "id": 52,
       "title": "Partners Meet",
       "storyline": "powell",
-      "start_min": 118,
-      "normalized_time": 0.8939,
+      "start_min": 122,
+      "normalized_time": 0.9242,
       "characters": [
         "John McClane",
         "Holly Gennaro-McClane",
@@ -1266,8 +1266,8 @@
       "id": 53,
       "title": "Powell's Comeback",
       "storyline": "powell",
-      "start_min": 120,
-      "normalized_time": 0.9091,
+      "start_min": 124,
+      "normalized_time": 0.9394,
       "characters": [
         "Al Powell",
         "Karl Vreski",
@@ -1291,8 +1291,8 @@
       "id": 54,
       "title": "Let It Snow",
       "storyline": "marriage",
-      "start_min": 122,
-      "normalized_time": 0.9242,
+      "start_min": 126,
+      "normalized_time": 0.9545,
       "characters": [
         "John McClane",
         "Holly Gennaro-McClane",
@@ -1316,8 +1316,8 @@
       "id": 55,
       "title": "End Credits",
       "storyline": "marriage",
-      "start_min": 125,
-      "normalized_time": 0.947,
+      "start_min": 129,
+      "normalized_time": 0.9773,
       "characters": [
         "John McClane",
         "Holly Gennaro-McClane"
