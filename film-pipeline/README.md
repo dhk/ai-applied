@@ -14,7 +14,8 @@ Every score here is interpretive and every timestamp approximate. The pipeline's
 - [x] Blind sample for Love Actually drawn and pre-registered (20 of 64 scenes, every storyline)
 - [ ] Dave's blind codes on the sample
 - [ ] First real agent passes (5 runs × 3 prompt paraphrases)
-- [ ] Die Hard as film 2, then freeze codebook 1.0.0
+- [x] Die Hard spine as film 2 (55 chapters, 7 lanes, roster with roles; coding is step 2)
+- [ ] Die Hard coded + blind double-code, then freeze codebook 1.0.0
 - [ ] Codebook, schemas and data split into their own repo before the first DOI
 - [ ] Cross-film comparison view (waits for three films)
 

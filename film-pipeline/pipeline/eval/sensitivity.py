@@ -30,15 +30,29 @@ def _perturb(scenes, fn):
     out = copy.deepcopy(scenes)
     for s in out:
         for ph in PHASES:
-            s[f"emotions_{ph}"] = [_clip(fn(v)) for v in s[f"emotions_{ph}"]]
+            vec = s[f"emotions_{ph}"]
+            s[f"emotions_{ph}"] = None if vec is None else [_clip(fn(v)) for v in vec]
         for f in SCORED:
-            s[f] = _clip(fn(s[f]))
+            s[f] = None if s[f] is None else _clip(fn(s[f]))
     return out
 
 
 def run(findings, scenes, emotions, draws=500, seed=11, survive_share=0.95, skip=None):
     """skip: finding ids that cannot be evaluated (e.g. a coding pass that does not cover them)."""
     skip = set(skip or ())
+    uncoded = [s["id"] for s in scenes
+               if any(s[f"emotions_{ph}"] is None for ph in PHASES)
+               or any(s[f] is None for f in SCORED)]
+    if uncoded or not findings["findings"]:
+        note = (f"Not evaluable: {len(uncoded)} of {len(scenes)} scenes are uncoded (null scores); "
+                "sensitivity waits for the coding pass." if uncoded
+                else "Not evaluable: no findings recorded yet.")
+        return {"draws": draws, "seed": seed, "survive_share": survive_share,
+                "drop_low_ran": False, "note": note,
+                "findings": [{"id": f["id"], "claim": f["claim"], "base": None, "shift_up": None,
+                              "shift_down": None, "jitter_share": None, "drop_low": None,
+                              "survives": None, "robust_to_jitter": None, "note": note}
+                             for f in findings["findings"]]}
     rng = random.Random(seed)
     up = _perturb(scenes, lambda v: v + 1)
     down = _perturb(scenes, lambda v: v - 1)

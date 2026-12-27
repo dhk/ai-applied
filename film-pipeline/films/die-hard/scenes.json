@@ -1,0 +1,1340 @@
+{
+  "film_id": "die-hard",
+  "dataset_version": "0.1.0",
+  "codebook_version": "0.9.0",
+  "uncertainty_notice": "Spine only: scenes, lanes, roster and edges are in place, but no emotion, sentiment, closeness or tension coding has been done yet (null fields). Timestamps are approximate chapter starts for the theatrical cut and editions vary.",
+  "scenes": [
+    {
+      "id": 1,
+      "title": "Landing in L.A.",
+      "storyline": "mcclane",
+      "start_min": 0,
+      "normalized_time": 0.0,
+      "characters": [
+        "John McClane"
+      ],
+      "description": "A New York detective lands in Los Angeles on Christmas Eve, uneasy about flying and about the reunion ahead.",
+      "relationship_state": "Estranged, hopeful",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 2,
+      "title": "Festival Night",
+      "storyline": "hostages",
+      "start_min": 2.7,
+      "normalized_time": 0.0205,
+      "characters": [
+        "Holly Gennaro-McClane",
+        "Harry Ellis",
+        "Ginny"
+      ],
+      "description": "At the Nakatomi Christmas party, Holly fends off Ellis and sends her pregnant assistant to join the celebration.",
+      "relationship_state": "Workplace pressure",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 3,
+      "title": "McClane Residence",
+      "storyline": "marriage",
+      "start_min": 3.9,
+      "normalized_time": 0.0295,
+      "characters": [
+        "Holly Gennaro-McClane",
+        "Lucy McClane",
+        "Paulina"
+      ],
+      "description": "Holly phones home, learns John has not called, and quietly has the spare bedroom made up just in case.",
+      "relationship_state": "Apart, uncertain",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 4,
+      "title": "Argyle",
+      "storyline": "marriage",
+      "start_min": 5.4,
+      "normalized_time": 0.0409,
+      "characters": [
+        "John McClane",
+        "Argyle"
+      ],
+      "description": "A first-time limo driver collects McClane at the airport and starts asking the questions McClane avoids.",
+      "relationship_state": "Strangers, warming",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 5,
+      "title": "The Limo",
+      "storyline": "marriage",
+      "start_min": 6.8,
+      "normalized_time": 0.0515,
+      "characters": [
+        "John McClane",
+        "Argyle"
+      ],
+      "description": "On the drive in, Argyle draws out the six-month separation and offers to wait in the garage as insurance.",
+      "relationship_state": "Confiding in a stranger",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 6,
+      "title": "Nakatomi Plaza",
+      "storyline": "mcclane",
+      "start_min": 9.3,
+      "normalized_time": 0.0705,
+      "characters": [
+        "John McClane"
+      ],
+      "description": "McClane finds his wife listed under her maiden name, rides up to the party floor, and steps into her world.",
+      "relationship_state": "Outsider arriving",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 7,
+      "title": "Takagi & Ellis",
+      "storyline": "hostages",
+      "start_min": 12,
+      "normalized_time": 0.0909,
+      "characters": [
+        "John McClane",
+        "Joseph Takagi",
+        "Harry Ellis"
+      ],
+      "description": "Takagi welcomes McClane warmly while Ellis performs success and shows off the watch Holly earned.",
+      "relationship_state": "Rivalry under manners",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 8,
+      "title": "Reunited",
+      "storyline": "marriage",
+      "start_min": 14.2,
+      "normalized_time": 0.1076,
+      "characters": [
+        "John McClane",
+        "Holly Gennaro-McClane"
+      ],
+      "description": "Alone in her office, the couple nearly reconnect before the argument about her name and career reopens.",
+      "relationship_state": "Tender, then raw",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 9,
+      "title": "Uninvited Guests",
+      "storyline": "gruber",
+      "start_min": 17,
+      "normalized_time": 0.1288,
+      "characters": [
+        "Hans Gruber",
+        "Theo",
+        "Karl Vreski"
+      ],
+      "description": "A truck and a team of armed men arrive at the plaza and begin sealing the building floor by floor.",
+      "relationship_state": "Threat assembling",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 10,
+      "title": "Separation Anxiety",
+      "storyline": "marriage",
+      "start_min": 18.5,
+      "normalized_time": 0.1402,
+      "characters": [
+        "John McClane",
+        "Holly Gennaro-McClane"
+      ],
+      "description": "Holly returns to the party; McClane, barefoot in the bathroom, rehearses an apology to the mirror.",
+      "relationship_state": "Apart at the wrong moment",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 11,
+      "title": "Hostile Takeover",
+      "storyline": "gruber",
+      "start_min": 20,
+      "normalized_time": 0.1515,
+      "characters": [
+        "Hans Gruber",
+        "Karl Vreski",
+        "Tony Vreski"
+      ],
+      "description": "The crew storms the party floor, kills the guards, and herds the guests together at gunpoint.",
+      "relationship_state": "Control seized",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 12,
+      "title": "Disconnected Parties",
+      "storyline": "mcclane",
+      "start_min": 21.5,
+      "normalized_time": 0.1629,
+      "characters": [
+        "John McClane",
+        "Theo"
+      ],
+      "description": "Phone lines are cut as McClane slips away upstairs with his gun and no shoes.",
+      "relationship_state": "Cut off, alone",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 13,
+      "title": "Party Crashers",
+      "storyline": "hostages",
+      "start_min": 22.8,
+      "normalized_time": 0.1727,
+      "characters": [
+        "Hans Gruber",
+        "Holly Gennaro-McClane",
+        "Harry Ellis"
+      ],
+      "description": "The hostages are gathered and searched while McClane watches from hiding and takes stock.",
+      "relationship_state": "Captives and witness",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 14,
+      "title": "Meet Hans Gruber",
+      "storyline": "gruber",
+      "start_min": 23.8,
+      "normalized_time": 0.1803,
+      "characters": [
+        "Hans Gruber",
+        "Joseph Takagi"
+      ],
+      "description": "Gruber introduces himself with polished menace and asks Takagi for the vault code.",
+      "relationship_state": "Courtesy as threat",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 15,
+      "title": "Industrialization and Men's Fashions",
+      "storyline": "gruber",
+      "start_min": 25,
+      "normalized_time": 0.1894,
+      "characters": [
+        "Hans Gruber",
+        "Joseph Takagi"
+      ],
+      "description": "Gruber lectures Takagi on suits and empires while the demand for the code turns final.",
+      "relationship_state": "Ideology as cover",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 16,
+      "title": "Fill in the Blanks",
+      "storyline": "gruber",
+      "start_min": 27.2,
+      "normalized_time": 0.2061,
+      "characters": [
+        "Hans Gruber",
+        "Joseph Takagi",
+        "John McClane"
+      ],
+      "description": "Takagi refuses and is murdered; McClane, watching, understands these are not ordinary terrorists.",
+      "relationship_state": "Witness to murder",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 17,
+      "title": "The Vault",
+      "storyline": "gruber",
+      "start_min": 28.8,
+      "normalized_time": 0.2182,
+      "characters": [
+        "Theo",
+        "Hans Gruber"
+      ],
+      "description": "Theo works the vault locks one by one while Gruber keeps the hostages and the clock in hand.",
+      "relationship_state": "Heist proceeding",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 18,
+      "title": "False Alarm",
+      "storyline": "mcclane",
+      "start_min": 29.8,
+      "normalized_time": 0.2258,
+      "characters": [
+        "John McClane",
+        "Hans Gruber"
+      ],
+      "description": "McClane pulls a fire alarm to summon help; Gruber calmly has it cancelled as a false alarm.",
+      "relationship_state": "First countermove fails",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 19,
+      "title": "I Promise I Won't Hurt You",
+      "storyline": "mcclane",
+      "start_min": 31,
+      "normalized_time": 0.2348,
+      "characters": [
+        "John McClane",
+        "Tony Vreski"
+      ],
+      "description": "McClane fights Tony in a stairwell and kills him, taking his weapon, radio and shoes that do not fit.",
+      "relationship_state": "First kill",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 20,
+      "title": "Ho Ho Ho",
+      "storyline": "gruber",
+      "start_min": 34.5,
+      "normalized_time": 0.2614,
+      "characters": [
+        "Hans Gruber",
+        "Karl Vreski"
+      ],
+      "description": "Tony's body arrives in the elevator wearing a Santa hat, and Gruber learns someone is fighting back.",
+      "relationship_state": "Message received",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 21,
+      "title": "Blood Lust",
+      "storyline": "gruber",
+      "start_min": 35.5,
+      "normalized_time": 0.2689,
+      "characters": [
+        "Karl Vreski",
+        "Hans Gruber"
+      ],
+      "description": "Karl wants revenge for his brother; Gruber insists the plan and the vault come first.",
+      "relationship_state": "Grief against discipline",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 22,
+      "title": "Mayday",
+      "storyline": "mcclane",
+      "start_min": 36.5,
+      "normalized_time": 0.2765,
+      "characters": [
+        "John McClane"
+      ],
+      "description": "On the roof, McClane radios a mayday and is brushed off by a dispatcher who thinks it is a prank.",
+      "relationship_state": "Unheard",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 23,
+      "title": "Twinkie Patrol",
+      "storyline": "powell",
+      "start_min": 39,
+      "normalized_time": 0.2955,
+      "characters": [
+        "Al Powell"
+      ],
+      "description": "Sergeant Powell, snacking on duty, is sent to check the plaza and finds nothing obviously wrong.",
+      "relationship_state": "Routine, unsuspecting",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 24,
+      "title": "The Shaft",
+      "storyline": "mcclane",
+      "start_min": 41,
+      "normalized_time": 0.3106,
+      "characters": [
+        "John McClane",
+        "Marco"
+      ],
+      "description": "McClane moves through shafts and unfinished floors, evading and then killing Marco.",
+      "relationship_state": "Hunted in the walls",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 25,
+      "title": "Not a Creature Stirring",
+      "storyline": "powell",
+      "start_min": 44,
+      "normalized_time": 0.3333,
+      "characters": [
+        "Al Powell",
+        "Eddie"
+      ],
+      "description": "Powell is waved off by a fake guard at the desk and reports the building quiet.",
+      "relationship_state": "Deceived, departing",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 26,
+      "title": "Welcome to the Party, Pal",
+      "storyline": "powell",
+      "start_min": 46,
+      "normalized_time": 0.3485,
+      "characters": [
+        "John McClane",
+        "Al Powell"
+      ],
+      "description": "McClane drops a body onto Powell's patrol car, and the siege finally becomes undeniable outside.",
+      "relationship_state": "Alarm raised",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 27,
+      "title": "Dick Thornburg",
+      "storyline": "media",
+      "start_min": 48,
+      "normalized_time": 0.3636,
+      "characters": [
+        "Richard Thornburg",
+        "Gail Wallens"
+      ],
+      "description": "A TV reporter smells a story and pushes his station to get cameras to the plaza.",
+      "relationship_state": "Ambition scenting blood",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 28,
+      "title": "Mr. Mystery Guest",
+      "storyline": "powell",
+      "start_min": 50,
+      "normalized_time": 0.3788,
+      "characters": [
+        "John McClane",
+        "Al Powell"
+      ],
+      "description": "McClane and Powell talk by radio, trade first names, and begin the partnership that carries the night.",
+      "relationship_state": "Trust forming",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 29,
+      "title": "KFLW News",
+      "storyline": "media",
+      "start_min": 53,
+      "normalized_time": 0.4015,
+      "characters": [
+        "Richard Thornburg"
+      ],
+      "description": "Thornburg broadcasts from outside the plaza, turning the siege into live television.",
+      "relationship_state": "Spectacle begins",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 30,
+      "title": "Missing Detonators",
+      "storyline": "gruber",
+      "start_min": 55,
+      "normalized_time": 0.4167,
+      "characters": [
+        "Hans Gruber",
+        "Karl Vreski",
+        "John McClane"
+      ],
+      "description": "Gruber realizes the detonators are missing; McClane, holding them, becomes the plan's central problem.",
+      "relationship_state": "Leverage shifts",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 31,
+      "title": "L.A.'s Finest",
+      "storyline": "command",
+      "start_min": 58,
+      "normalized_time": 0.4394,
+      "characters": [
+        "Dwayne T. Robinson",
+        "Al Powell"
+      ],
+      "description": "Deputy Chief Robinson arrives, takes command, and immediately distrusts Powell's radio friend.",
+      "relationship_state": "Command contested",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 32,
+      "title": "Going In",
+      "storyline": "command",
+      "start_min": 63,
+      "normalized_time": 0.4773,
+      "characters": [
+        "Dwayne T. Robinson",
+        "John McClane"
+      ],
+      "description": "A SWAT team assaults the lobby and is driven back by heavy fire while McClane watches helplessly.",
+      "relationship_state": "Force fails",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 33,
+      "title": "LAPD RV",
+      "storyline": "command",
+      "start_min": 72,
+      "normalized_time": 0.5455,
+      "characters": [
+        "Dwayne T. Robinson",
+        "Al Powell"
+      ],
+      "description": "In the command vehicle, Robinson and Powell argue over who McClane is and whether he helps or harms.",
+      "relationship_state": "Institution against instinct",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 34,
+      "title": "Chair Bomb",
+      "storyline": "mcclane",
+      "start_min": 75,
+      "normalized_time": 0.5682,
+      "characters": [
+        "John McClane",
+        "Hans Gruber"
+      ],
+      "description": "McClane sends an explosive-laden chair down an elevator shaft, killing crew members and enraging Gruber.",
+      "relationship_state": "Escalation",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 35,
+      "title": "Contract Negotiations",
+      "storyline": "hostages",
+      "start_min": 78,
+      "normalized_time": 0.5909,
+      "characters": [
+        "Harry Ellis",
+        "Hans Gruber",
+        "Holly Gennaro-McClane"
+      ],
+      "description": "Ellis tries to negotiate his way out by offering up McClane, and Holly cannot stop him.",
+      "relationship_state": "Betrayal offered",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 36,
+      "title": "Issuing Demands",
+      "storyline": "gruber",
+      "start_min": 81,
+      "normalized_time": 0.6136,
+      "characters": [
+        "Hans Gruber",
+        "Harry Ellis",
+        "John McClane"
+      ],
+      "description": "Gruber makes his theatrical demands, then executes Ellis when McClane will not surrender the detonators.",
+      "relationship_state": "Negotiation as execution",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 37,
+      "title": "Hostage Terrorist, Terrorist Hostage",
+      "storyline": "powell",
+      "start_min": 85,
+      "normalized_time": 0.6439,
+      "characters": [
+        "John McClane",
+        "Al Powell"
+      ],
+      "description": "McClane and Powell compare notes by radio as the press and police both misread who he is.",
+      "relationship_state": "Partners, mislabelled",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 38,
+      "title": "Johnson & Johnson",
+      "storyline": "command",
+      "start_min": 88,
+      "normalized_time": 0.6667,
+      "characters": [
+        "Big Johnson",
+        "Little Johnson",
+        "Dwayne T. Robinson"
+      ],
+      "description": "Two FBI agents with the same surname arrive and take over with a colder calculus about hostages.",
+      "relationship_state": "Federal takeover",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 39,
+      "title": "Cat and Mouse",
+      "storyline": "gruber",
+      "start_min": 91,
+      "normalized_time": 0.6894,
+      "characters": [
+        "John McClane",
+        "Hans Gruber"
+      ],
+      "description": "Gruber, posing as an escaped hostage, talks with McClane face to face until the disguise slips.",
+      "relationship_state": "Enemies unmasked",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 40,
+      "title": "Shoot the Glass",
+      "storyline": "mcclane",
+      "start_min": 94,
+      "normalized_time": 0.7121,
+      "characters": [
+        "John McClane",
+        "Karl Vreski"
+      ],
+      "description": "Karl's team shoots out the glass partitions and McClane crawls through shards on bare feet.",
+      "relationship_state": "Wounded, still moving",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 41,
+      "title": "Powell's Confession",
+      "storyline": "powell",
+      "start_min": 97,
+      "normalized_time": 0.7348,
+      "characters": [
+        "Al Powell",
+        "John McClane"
+      ],
+      "description": "Powell confesses why he no longer draws his gun, and McClane trusts him with a message for Holly.",
+      "relationship_state": "Confession exchanged",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 42,
+      "title": "Merry Christmas From the FBI",
+      "storyline": "command",
+      "start_min": 99,
+      "normalized_time": 0.75,
+      "characters": [
+        "Big Johnson",
+        "Little Johnson",
+        "Theo"
+      ],
+      "description": "The FBI cuts the building's power, which is exactly what Theo needs to open the final vault lock.",
+      "relationship_state": "Help that harms",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 43,
+      "title": "McClane's Confession",
+      "storyline": "marriage",
+      "start_min": 102,
+      "normalized_time": 0.7727,
+      "characters": [
+        "John McClane",
+        "Al Powell"
+      ],
+      "description": "Bleeding in a bathroom, McClane admits his failures as a husband and asks Powell to tell Holly he is sorry.",
+      "relationship_state": "Apology rehearsed",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 44,
+      "title": "Nightly Hours",
+      "storyline": "media",
+      "start_min": 104,
+      "normalized_time": 0.7879,
+      "characters": [
+        "Richard Thornburg",
+        "Lucy McClane"
+      ],
+      "description": "Thornburg tracks down the McClane children and puts Lucy on television, endangering Holly.",
+      "relationship_state": "Family exposed",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 45,
+      "title": "Vendetta",
+      "storyline": "gruber",
+      "start_min": 106,
+      "normalized_time": 0.803,
+      "characters": [
+        "Karl Vreski",
+        "John McClane"
+      ],
+      "description": "Karl hunts McClane through the building, grief and rage overriding Gruber's timetable.",
+      "relationship_state": "Revenge unleashed",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 46,
+      "title": "Meeting Mrs. McClane",
+      "storyline": "hostages",
+      "start_min": 108,
+      "normalized_time": 0.8182,
+      "characters": [
+        "Hans Gruber",
+        "Holly Gennaro-McClane"
+      ],
+      "description": "Gruber learns who Holly is and takes her as his personal insurance for the escape.",
+      "relationship_state": "Identity weaponized",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 47,
+      "title": "Choppers Up the Ass",
+      "storyline": "command",
+      "start_min": 110,
+      "normalized_time": 0.8333,
+      "characters": [
+        "Big Johnson",
+        "Little Johnson"
+      ],
+      "description": "FBI helicopters circle the tower as the agents prepare an assault Gruber has already planned for.",
+      "relationship_state": "Force massing",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 48,
+      "title": "The Roof",
+      "storyline": "hostages",
+      "start_min": 112,
+      "normalized_time": 0.8485,
+      "characters": [
+        "Hans Gruber",
+        "Holly Gennaro-McClane"
+      ],
+      "description": "The hostages are herded to the roof, wired with explosives, as Gruber's escape plan nears completion.",
+      "relationship_state": "Trap set",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 49,
+      "title": "Escape Plan Foiled",
+      "storyline": "mcclane",
+      "start_min": 114,
+      "normalized_time": 0.8636,
+      "characters": [
+        "John McClane"
+      ],
+      "description": "McClane reaches the roof, drives the hostages back inside, and rides the explosion down on a fire hose.",
+      "relationship_state": "Sacrifice improvised",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 50,
+      "title": "Showdown",
+      "storyline": "marriage",
+      "start_min": 117,
+      "normalized_time": 0.8864,
+      "characters": [
+        "John McClane",
+        "Hans Gruber",
+        "Holly Gennaro-McClane",
+        "Eddie"
+      ],
+      "description": "McClane, taped gun in hand, faces Gruber and Eddie with Holly as the shield between them.",
+      "relationship_state": "Marriage at gunpoint",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 51,
+      "title": "Happy Trails, Hans",
+      "storyline": "marriage",
+      "start_min": 120,
+      "normalized_time": 0.9091,
+      "characters": [
+        "John McClane",
+        "Holly Gennaro-McClane",
+        "Hans Gruber"
+      ],
+      "description": "Gruber falls, taking Holly's watch and the last symbol of the career that separated them with him.",
+      "relationship_state": "Letting go",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 52,
+      "title": "Partners Meet",
+      "storyline": "powell",
+      "start_min": 122,
+      "normalized_time": 0.9242,
+      "characters": [
+        "John McClane",
+        "Holly Gennaro-McClane",
+        "Al Powell"
+      ],
+      "description": "Outside at last, McClane and Powell meet face to face and Holly punches Thornburg for endangering her family.",
+      "relationship_state": "Partners and spouses",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 53,
+      "title": "Powell's Comeback",
+      "storyline": "powell",
+      "start_min": 124,
+      "normalized_time": 0.9394,
+      "characters": [
+        "Al Powell",
+        "Karl Vreski",
+        "John McClane"
+      ],
+      "description": "Karl rises for one last shot and Powell, gun drawn at last, saves the McClanes.",
+      "relationship_state": "Redemption completed",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 54,
+      "title": "Let It Snow",
+      "storyline": "marriage",
+      "start_min": 126,
+      "normalized_time": 0.9545,
+      "characters": [
+        "John McClane",
+        "Holly Gennaro-McClane",
+        "Argyle"
+      ],
+      "description": "Argyle crashes out of the garage, bearer bonds drift down like snow, and the couple rides away together.",
+      "relationship_state": "Reunited",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    },
+    {
+      "id": 55,
+      "title": "End Credits",
+      "storyline": "marriage",
+      "start_min": 129,
+      "normalized_time": 0.9773,
+      "characters": [
+        "John McClane",
+        "Holly Gennaro-McClane"
+      ],
+      "description": "Credits roll over the couple's departure and the Christmas song the night has earned.",
+      "relationship_state": "Aftermath",
+      "closeness": null,
+      "tension": null,
+      "emotions_start": null,
+      "emotions_turn": null,
+      "emotions_end": null,
+      "expressed_sentiment": null,
+      "audience_sentiment": null,
+      "confidence": {
+        "level": null,
+        "basis": "spine only; coding is step 2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "film_id": "die-hard",
+  "title": "Die Hard",
+  "year": 1988,
+  "director": "John McTiernan",
+  "runtime_minutes": 132,
+  "cut_coded": "theatrical",
+  "script_source_version": {
+    "kind": "timestamp_index",
+    "description": "Chapter spine from the Five Star Collection DVD scene selection (55 named chapters); start minutes approximated against a public timestamped transcript index (snip.ninja, 1,281 lines, 21 scene markers) and the DVD layer-switch anchor (1:11:24, inside chapter 32; chapter 33 therefore starts at 72 min, and chapters 33-55 were shifted +4 min to honour the anchor and the 132-minute runtime). Metadata only; no script or transcript text is stored. TV edit, PAL speedup and the branching extended scene are excluded.",
+    "version": null,
+    "parts": 21,
+    "line_count": 1281,
+    "part_ranges": []
+  },
+  "codebook_version": "0.9.0",
+  "schema_version": "0.9.0",
+  "dataset_version": "0.1.0",
+  "coder": {
+    "kind": "agent",
+    "model_id": null,
+    "prompt_hash": null,
+    "run_date": "2026-12-27",
+    "temperature": null,
+    "runs": null,
+    "notes": "Spine only (step 1): scenes, lanes, roster, edges. No emotion or sentiment coding yet; coded fields are null until step 2."
+  },
+  "human_review": {
+    "status": "none",
+    "sampled_scene_ids": [],
+    "blind": true,
+    "sample_seed": null,
+    "notes": "Blind sample is drawn after coding exists; Dave codes it before seeing agent scores."
+  },
+  "timestamp_method": "Approximate chapter start minutes for the theatrical cut, derived from public timestamped transcript markers and DVD chapter order. Descriptions are original summaries; no dialogue is reproduced. Chapter 33 onward reconciled to the layer-switch anchor (see script_source_version).",
+  "tolerance_seconds": 120,
+  "storylines": {
+    "structure": "ensemble",
+    "items": [
+      {
+        "key": "mcclane",
+        "label": "McClane alone",
+        "color": "#353bb0"
+      },
+      {
+        "key": "marriage",
+        "label": "McClane & Holly",
+        "color": "#c94f6d"
+      },
+      {
+        "key": "gruber",
+        "label": "Gruber & crew",
+        "color": "#b02a1e"
+      },
+      {
+        "key": "hostages",
+        "label": "Hostages",
+        "color": "#e0a02e"
+      },
+      {
+        "key": "powell",
+        "label": "Powell",
+        "color": "#3f7a5e"
+      },
+      {
+        "key": "command",
+        "label": "LAPD/FBI command",
+        "color": "#7a4a8c"
+      },
+      {
+        "key": "media",
+        "label": "Thornburg/media",
+        "color": "#dd7434"
+      }
+    ]
+  },
+  "license": {
+    "code": "MIT",
+    "data": "MIT",
+    "note": "Data currently ships under the repository's MIT license. Choose a data license before the first DOI."
+  },
+  "release_doi": null,
+  "counts": {
+    "scenes": 55,
+    "characters": 24,
+    "edges": 34
+  },
+  "uncertainty_notice": "Spine only: scenes, lanes, roster and edges are in place, but no emotion, sentiment, closeness or tension coding has been done yet (null fields). Timestamps are approximate chapter starts for the theatrical cut and editions vary.",
+  "files": {
+    "scenes": "scenes.json",
+    "relationships": "relationships.json",
+    "findings": "findings.json"
+  },
+  "commercial_use": false
+}

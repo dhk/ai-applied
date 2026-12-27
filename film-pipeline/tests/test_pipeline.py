@@ -77,6 +77,13 @@ class Validator(unittest.TestCase):
         write_json(p, d)
         return validate.validate_film("love-actually", self.base)[0]
 
+    def test_die_hard_spine_passes_uncoded(self):
+        errors, warnings = validate.validate_film("die-hard")
+        self.assertEqual(errors, [])
+        self.assertTrue(any("uncoded" in w for w in warnings))
+        rels = load_json(ROOT / "films" / "die-hard" / "relationships.json")
+        self.assertTrue(all(c.get("role") for c in rels["characters"]))
+
     def test_love_actually_passes(self):
         errors, warnings = validate.validate_film("love-actually")
         self.assertEqual(errors, [])
@@ -327,6 +334,15 @@ class Sensitivity(unittest.TestCase):
         self.assertTrue(by["F3"]["survives"])
         self.assertIsNone(by["F1"]["drop_low"])
         self.assertFalse(rep["drop_low_ran"])
+
+    def test_uncoded_spine_not_evaluable(self):
+        scenes = load_json(ROOT / "films" / "die-hard" / "scenes.json")["scenes"]
+        rep = sensitivity.run(load_json(ROOT / "films" / "die-hard" / "findings.json"), scenes, EMO, draws=5)
+        self.assertEqual(rep["findings"], [])
+        self.assertIn("uncoded", rep["note"])
+        # Layer-switch anchor: 1:11:24 falls inside chapter 32.
+        self.assertLess(scenes[31]["start_min"], 71.4)
+        self.assertGreater(scenes[32]["start_min"], 71.4)
 
     def test_drop_low_runs_when_confidence_recorded(self):
         scenes = copy.deepcopy(load_json(FILM / "scenes.json")["scenes"])
