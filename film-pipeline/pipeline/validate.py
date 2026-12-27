@@ -112,9 +112,11 @@ def validate_film(film_id, base=None):
     if unused:
         warnings.append(f"film.json: storylines with no scenes: {unused}")
 
-    # 6. emotion vectors
+    # 6. emotion vectors (null = spine, not yet coded)
     for s in scenes:
         for ph in ("start", "turn", "end"):
+            if s[f"emotions_{ph}"] is None:
+                continue
             if len(s[f"emotions_{ph}"]) != n_emotions:
                 errors.append(f"scene {s['id']}: emotions_{ph} has {len(s[f'emotions_{ph}'])} scores, codebook has {n_emotions} emotions")
 
@@ -179,6 +181,9 @@ def validate_film(film_id, base=None):
         warnings.append("film.json: coder.model_id was not recorded")
     if not film["human_review"]["blind"]:
         warnings.append("film.json: no blind human sample yet")
+    uncoded = [s["id"] for s in scenes if s["emotions_start"] is None]
+    if uncoded:
+        warnings.append(f"scenes: {len(uncoded)} of {len(scenes)} scenes uncoded (spine only); coding is the next step")
     if all(s["confidence"]["level"] is None for s in scenes):
         warnings.append("scenes: per-scene confidence not recorded; the drop-low-confidence check cannot run")
     if film["release_doi"] is None:

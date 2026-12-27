@@ -1,0 +1,564 @@
+{
+  "film_id": "die-hard",
+  "dataset_version": "0.1.0",
+  "codebook_version": "0.9.0",
+  "baseline_note": "Baseline is the spine roster as first built Dec 27, 2026. All characters appear in the theatrical cut. Relationship types are limited to the codebook 0.9.0 set, so antagonists carry the work type; a hostility type is a candidate change before the 1.0.0 freeze.",
+  "characters": [
+    {
+      "id": "John McClane",
+      "role": "New York detective, Holly's husband",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "mcclane"
+    },
+    {
+      "id": "Holly Gennaro-McClane",
+      "role": "Nakatomi executive, John's wife",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "marriage"
+    },
+    {
+      "id": "Hans Gruber",
+      "role": "heist leader posing as a terrorist",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "gruber"
+    },
+    {
+      "id": "Karl Vreski",
+      "role": "Gruber's enforcer, Tony's brother",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "gruber"
+    },
+    {
+      "id": "Tony Vreski",
+      "role": "Gruber's henchman, Karl's brother",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "gruber"
+    },
+    {
+      "id": "Theo",
+      "role": "Gruber's computer and vault specialist",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "gruber"
+    },
+    {
+      "id": "Eddie",
+      "role": "Gruber's henchman at the desk and vault",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "gruber"
+    },
+    {
+      "id": "Marco",
+      "role": "Gruber's henchman",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "gruber"
+    },
+    {
+      "id": "Heinrich",
+      "role": "Gruber's explosives man",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "gruber"
+    },
+    {
+      "id": "Fritz",
+      "role": "Gruber's henchman",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "gruber"
+    },
+    {
+      "id": "Al Powell",
+      "role": "LAPD sergeant, McClane's radio partner",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "powell"
+    },
+    {
+      "id": "Dwayne T. Robinson",
+      "role": "LAPD deputy chief in command",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "command"
+    },
+    {
+      "id": "Big Johnson",
+      "role": "FBI agent, the taller Johnson",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "command"
+    },
+    {
+      "id": "Little Johnson",
+      "role": "FBI agent, the other Johnson",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "command"
+    },
+    {
+      "id": "Richard Thornburg",
+      "role": "TV news reporter",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "media"
+    },
+    {
+      "id": "Gail Wallens",
+      "role": "TV news anchor",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "media"
+    },
+    {
+      "id": "Argyle",
+      "role": "the limo driver",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "marriage"
+    },
+    {
+      "id": "Harry Ellis",
+      "role": "Holly's colleague who wants her job and her",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "hostages"
+    },
+    {
+      "id": "Joseph Takagi",
+      "role": "president of Nakatomi Trading",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "hostages"
+    },
+    {
+      "id": "Ginny",
+      "role": "Holly's pregnant assistant",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "hostages"
+    },
+    {
+      "id": "Lucy McClane",
+      "role": "John and Holly's daughter",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "marriage"
+    },
+    {
+      "id": "Paulina",
+      "role": "the McClanes' housekeeper",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "marriage"
+    },
+    {
+      "id": "Uli",
+      "role": "Gruber's henchman",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "gruber"
+    },
+    {
+      "id": "Franco",
+      "role": "Gruber's henchman",
+      "in_baseline": true,
+      "in_cut_coded": true,
+      "storyline": "gruber"
+    }
+  ],
+  "sources": [],
+  "edges": [
+    {
+      "a": "John McClane",
+      "b": "Holly Gennaro-McClane",
+      "types": [
+        "romance",
+        "family"
+      ],
+      "description": "Estranged spouses whose marriage is the film's real hostage negotiation.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "John McClane",
+      "b": "Lucy McClane",
+      "types": [
+        "family"
+      ],
+      "description": "Father and daughter, separated by his job and her mother's move west.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Holly Gennaro-McClane",
+      "b": "Lucy McClane",
+      "types": [
+        "family"
+      ],
+      "description": "Mother and daughter; Holly's phone call home sets the stakes.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Holly Gennaro-McClane",
+      "b": "Paulina",
+      "types": [
+        "work"
+      ],
+      "description": "Employer and housekeeper who quietly prepares for John's return.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "John McClane",
+      "b": "Argyle",
+      "types": [
+        "friendship"
+      ],
+      "description": "Driver and passenger who become unlikely allies over one night.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "John McClane",
+      "b": "Al Powell",
+      "types": [
+        "friendship",
+        "work"
+      ],
+      "description": "Radio partners who save each other before they ever meet.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Al Powell",
+      "b": "Dwayne T. Robinson",
+      "types": [
+        "work"
+      ],
+      "description": "Sergeant and deputy chief who disagree about McClane all night.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Dwayne T. Robinson",
+      "b": "Big Johnson",
+      "types": [
+        "work"
+      ],
+      "description": "Local command displaced by federal command.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Big Johnson",
+      "b": "Little Johnson",
+      "types": [
+        "work"
+      ],
+      "description": "FBI partners sharing a surname and a cold hostage calculus.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "John McClane",
+      "b": "Hans Gruber",
+      "types": [
+        "work"
+      ],
+      "description": "Antagonists who understand each other better than their own sides do.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Hans Gruber",
+      "b": "Karl Vreski",
+      "types": [
+        "work"
+      ],
+      "description": "Leader and enforcer, split by Karl's grief for his brother.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Karl Vreski",
+      "b": "Tony Vreski",
+      "types": [
+        "family",
+        "work"
+      ],
+      "description": "Brothers in Gruber's crew; Tony's death drives Karl's vendetta.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "John McClane",
+      "b": "Tony Vreski",
+      "types": [
+        "work"
+      ],
+      "description": "McClane's first kill, and the source of his radio and weapon.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "John McClane",
+      "b": "Karl Vreski",
+      "types": [
+        "work"
+      ],
+      "description": "Hunter and hunted through the building's unfinished floors.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Hans Gruber",
+      "b": "Theo",
+      "types": [
+        "work"
+      ],
+      "description": "Planner and technician; the vault is their shared clock.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Hans Gruber",
+      "b": "Eddie",
+      "types": [
+        "work"
+      ],
+      "description": "Leader and henchman posted at the desk and the vault.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Hans Gruber",
+      "b": "Marco",
+      "types": [
+        "work"
+      ],
+      "description": "Leader and henchman sent to find the man in the walls.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "John McClane",
+      "b": "Marco",
+      "types": [
+        "work"
+      ],
+      "description": "McClane kills Marco and takes his bag and the detonators.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Hans Gruber",
+      "b": "Heinrich",
+      "types": [
+        "work"
+      ],
+      "description": "Leader and explosives man wiring the roof.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Hans Gruber",
+      "b": "Fritz",
+      "types": [
+        "work"
+      ],
+      "description": "Leader and henchman on the vault and roof teams.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Hans Gruber",
+      "b": "Uli",
+      "types": [
+        "work"
+      ],
+      "description": "Leader and henchman holding the hostage floor.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Hans Gruber",
+      "b": "Franco",
+      "types": [
+        "work"
+      ],
+      "description": "Leader and henchman in the crew's inner circle.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Hans Gruber",
+      "b": "Joseph Takagi",
+      "types": [
+        "work"
+      ],
+      "description": "Robber and victim; Takagi's refusal costs him his life.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Hans Gruber",
+      "b": "Holly Gennaro-McClane",
+      "types": [
+        "work"
+      ],
+      "description": "Captor and the hostage whose identity becomes his insurance.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Holly Gennaro-McClane",
+      "b": "Harry Ellis",
+      "types": [
+        "work",
+        "unrequited"
+      ],
+      "description": "Colleagues; Ellis wants Holly and her career, in that order.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Holly Gennaro-McClane",
+      "b": "Joseph Takagi",
+      "types": [
+        "work"
+      ],
+      "description": "Executive and the president who trusts her with the deal.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Harry Ellis",
+      "b": "Joseph Takagi",
+      "types": [
+        "work"
+      ],
+      "description": "Ambitious subordinate performing for his president.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Holly Gennaro-McClane",
+      "b": "Ginny",
+      "types": [
+        "work"
+      ],
+      "description": "Boss who sends her pregnant assistant to enjoy the party.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Harry Ellis",
+      "b": "Hans Gruber",
+      "types": [
+        "work"
+      ],
+      "description": "Ellis tries to bargain with Gruber and is executed for it.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Richard Thornburg",
+      "b": "Gail Wallens",
+      "types": [
+        "work"
+      ],
+      "description": "Reporter and anchor turning a siege into a broadcast.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Richard Thornburg",
+      "b": "Holly Gennaro-McClane",
+      "types": [
+        "work"
+      ],
+      "description": "Reporter whose broadcast exposes Holly's identity to Gruber.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Richard Thornburg",
+      "b": "Lucy McClane",
+      "types": [
+        "work"
+      ],
+      "description": "Reporter who puts a child on television to get his story.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "Al Powell",
+      "b": "Karl Vreski",
+      "types": [
+        "work"
+      ],
+      "description": "Powell's final shot ends Karl's vendetta and his own exile from the gun.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    },
+    {
+      "a": "John McClane",
+      "b": "Dwayne T. Robinson",
+      "types": [
+        "work"
+      ],
+      "description": "The man inside and the commander who keeps misreading him.",
+      "status": "baseline",
+      "in_cut_coded": true,
+      "confidence": "high"
+    }
+  ],
+  "summary": {
+    "characters": 24,
+    "edges": 34,
+    "baseline": 34,
+    "added": 0,
+    "changed": 0
+  }
+}

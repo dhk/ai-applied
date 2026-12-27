@@ -77,6 +77,13 @@ class Validator(unittest.TestCase):
         write_json(p, d)
         return validate.validate_film("love-actually", self.base)[0]
 
+    def test_die_hard_spine_passes_uncoded(self):
+        errors, warnings = validate.validate_film("die-hard")
+        self.assertEqual(errors, [])
+        self.assertTrue(any("uncoded" in w for w in warnings))
+        rels = load_json(ROOT / "films" / "die-hard" / "relationships.json")
+        self.assertTrue(all(c.get("role") for c in rels["characters"]))
+
     def test_love_actually_passes(self):
         errors, warnings = validate.validate_film("love-actually")
         self.assertEqual(errors, [])
