@@ -72,7 +72,7 @@ summary{padding:12px;background:#e4ebe6}
 <header>Love Actually <small>Field notes &nbsp; / &nbsp; Relationships</small></header>
 <nav aria-label="Chapters">
 <button>01　Original matrix</button><button>02　Expanded matrix</button>
-<button>03　Diff</button><button>04　D3 navigation</button>
+<button>03　What changed</button><button>04　Test the bridge</button>
 </nav>
 <h1 tabindex="-1"></h1><p id="intro"></p>
 <main>
@@ -97,7 +97,8 @@ summary{padding:12px;background:#e4ebe6}
 <details id="evidence"><summary></summary><div id="rows"></div></details>
 <footer><button id="prev">← Back</button><button id="next"></button></footer>
 <div id="note">One interpretation of the film, with one category per pair. Shared events alone don’t count.
-<a href="../">Original data</a> · <a href="../extras/">Expanded data and sources</a></div>
+<a href="../">Original data</a> · <a href="../extras/">Expanded data and sources</a>
+<br>This explorer adds what cut scenes and a fan edit change: 26 people, 30 ties. The <a href="https://love-actually.dhk.io">full exhibit</a> starts from the same 24 ties but adds more people from the film itself: 30 people, 41 ties.</div>
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script>
 const $ = id => document.getElementById(id)
@@ -179,6 +180,7 @@ function render(){
   document.querySelector('h1').textContent=chapter[0]
   ;['intro','headline','story','alternate'].forEach((id,i)=>$(id).textContent=chapter[i+1])
   if(!step&&narrow.matches) $('intro').textContent='Choose Harry from the character menu to explore his connections.'
+  if(step===3&&narrow.matches) $('intro').textContent='Follow the line from Mia to Mark. Use the + and − buttons to zoom, then switch off fan edits.'
   if(!step&&returned){
     $('headline').textContent='What would you now add, remove or label differently?'
     $('intro').textContent='Look again at the same 24 ties. Where would you put Bernard? Which connections depend on a scene you trust?'
